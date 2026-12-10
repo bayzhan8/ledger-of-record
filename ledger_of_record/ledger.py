@@ -70,7 +70,7 @@ def validate_claim(row):
 
 
 def check(events):
-    claims, known, superseded, judgments = {}, set(), set(), {}
+    claims, known, superseded, judgments, withdrawn = {}, set(), set(), {}, set()
     for event in events:
         if set(event) != {"kind", "recorded_at", "payload", "sha256"}:
             raise ValueError("Invalid event envelope")
@@ -86,18 +86,25 @@ def check(events):
                 if set(record) != {"claim", "replaces", "reason"} or not record["reason"].strip():
                     raise ValueError("A revision requires the replacement claim and a reason")
                 previous = record["replaces"]
-                if previous not in claims or previous in superseded:
-                    raise ValueError("Revision must reference an earlier, unrevised claim")
-                superseded.add(previous)
+                if previous not in claims or previous in superseded or previous in withdrawn:
+                    raise ValueError("Revision must reference an earlier, unrevised and unretracted claim")
+                if claim != claims[previous]:
+                    superseded.add(previous)
             validate_claim(claim)
             if day(claim["published_on"]) > at.date():
                 raise ValueError("Publication cannot follow the ledger timestamp")
             claims[code] = claim
+        elif kind == "retraction":
+            fields(record, {"claim", "reason"})
+            target = record["claim"]
+            if target not in claims or target in withdrawn:
+                raise ValueError("Retraction must reference a known, unretracted claim")
+            withdrawn.add(target)
         elif kind == "judgment":
             fields(record, {"claim", "verdict", "judge", "evidence_url", "reason"}, {"replaces"})
             target, previous = record["claim"], record.get("replaces")
-            if target not in claims or record["verdict"] not in VERDICTS:
-                raise ValueError("Judgment requires a known claim and a supported verdict")
+            if target not in claims or target in withdrawn or record["verdict"] not in VERDICTS:
+                raise ValueError("Judgment requires a known, unretracted claim and a supported verdict")
             if at.date() <= day(claims[target]["target_on"]):
                 raise ValueError("Judgments cannot be recorded before the target date has ended (UTC)")
             public_url(record["evidence_url"])
@@ -127,7 +134,10 @@ def append(path, drafts, *, recorded_at=None):
         event = dict(kind=kind, recorded_at=recorded_at or now(), payload=payload)
         additions.append({**event, "sha256": fingerprint(event)})
         seen.add(key)
-    check(old + additions)
+    claims = check(old + additions)
+    if any(event["kind"] == "revision" and event["payload"]["claim"] == claims[event["payload"]["replaces"]]
+           for event in additions):
+        raise ValueError("A revision must change the claim")
     if additions:
         with path.open("a+b") as stream:
             if stream.seek(0, 2):
@@ -145,8 +155,12 @@ def by_speaker(events):
         code, record = event["sha256"], event["payload"]
         if event["kind"] == "judgment":
             latest[record["claim"]] = event
-        elif event["kind"] == "revision":
+        elif event["kind"] == "revision" and record["claim"] != claims[record["replaces"]]:
             replaced[record["replaces"]] = code
     for code, claim in sorted(claims.items(), key=lambda pair: pair[1]["published_on"], reverse=True):
         groups[claim["speaker"]].append((code, claim, latest.get(code), replaced.get(code)))
     return dict(sorted(groups.items(), key=lambda pair: pair[0].casefold()))
+
+
+def retractions(events):
+    return {e["payload"]["claim"]: e["payload"]["reason"] for e in events if e["kind"] == "retraction"}

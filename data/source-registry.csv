@@ -1,16 +1,21 @@
 name,medium,url
-Dwarkesh Podcast,podcast,https://www.dwarkesh.com/
-Ali Partovi / Neo,podcast and VC,https://neo.com/
-a16z Show,podcast,https://a16z.com/podcasts/
-Acquired,podcast,https://www.acquired.fm/episodes
-Lex Fridman Podcast,podcast,https://lexfridman.com/podcast/
-20VC,podcast,https://www.thetwentyminutevc.com/
-Invest Like the Best,podcast,https://www.joincolossus.com/
-No Priors,podcast,https://no-priors.com/
-Hard Fork,podcast,https://www.nytimes.com/column/hard-fork
-TBPN,podcast,https://www.tbpn.com/
-BG2,podcast,https://bg2pod.com/
-All-In,podcast,https://www.allin.com/
+Paul Graham,founder essays,https://paulgraham.com/articles.html
+Marc Andreessen and Ben Horowitz,investor theses,https://a16z.com/
+Chris Dixon,investor essays,https://cdixon.org/
+Andreessen Horowitz Big Ideas,investor essays,https://a16z.com/newsletter/big-ideas-2026-part-1/
+Lightspeed Generative Now,partner interviews,https://newsletter.lsvp.com/p/meetup-now-podcast-introducing-generative-now
+Lightspeed,partner theses,https://lsvp.com/stories/
+David Cahn and Sequoia,investor essays,https://sequoiacap.com/articles/
+Bill Gurley (Benchmark),investor essays,https://abovethecrowd.com/
+Founders Fund,investor theses,https://foundersfund.com/
+Khosla Ventures,investor theses,https://www.khoslaventures.com/
+Patrick Collison,founder essays,https://patrickcollison.com/
+Elad Gil,investor essays,https://blog.eladgil.com/
+Dario Amodei,lab executive essays,https://darioamodei.com/
+Sam Altman,lab executive essays,https://blog.samaltman.com/
+Andrej Karpathy,researcher essays,https://karpathy.ai/
+Google DeepMind,research and lab leadership,https://deepmind.google/blog/
+Gurobi,operations research releases,https://www.gurobi.com/company/newsroom/
 Latent Space,podcast and newsletter,https://www.latent.space/
 Lenny's Newsletter,newsletter,https://www.lennysnewsletter.com/
 Stratechery,newsletter,https://stratechery.com/
@@ -29,9 +34,7 @@ Exponential View,newsletter,https://www.exponentialview.co/
 Pirate Wires,newsletter,https://www.piratewires.com/
 Big Technology,newsletter,https://www.bigtechnology.com/
 Sourcery,newsletter,https://www.sourcery.vc/
-Andreessen Horowitz Big Ideas,VC theses,https://a16z.com/big-ideas-in-tech-2024/
 Fred Wilson,VC blog,https://avc.com/
-Sequoia,VC theses,https://sequoiacap.com/articles/
 Y Combinator,accelerator,https://www.ycombinator.com/blog
 Edge Annual Questions,scientists and futurists,https://www.edge.org/annual-questions
 Long Now talks,futurists and independent experts,https://longnow.org/seminars/
@@ -57,4 +60,31 @@ Anthropic,company,https://www.anthropic.com/news
 Microsoft,company,https://blogs.microsoft.com/
 Meta AI,company,https://ai.meta.com/blog/
 OpenAI,company,https://openai.com/news/
+HiGHS,open-source project,https://highs.dev/
+IBM Quantum,company,https://www.ibm.com/quantum
+Hyundai Motor Group,company,https://www.hyundai.com/worldwide/en/newsroom
+TSMC,company,https://investor.tsmc.com/english/annual-reports
+ITER Organization,intergovernmental research,https://www.iter.org/
+ClinicalTrials.gov,trial registry,https://clinicaltrials.gov/
+Berkeley Lab,public research lab,https://www.lbl.gov/
+Google Keyword,company blog,https://blog.google/
+NVIDIA,company blog,https://blogs.nvidia.com/
+FDA,agency,https://www.fda.gov/
+Samsung Newsroom,company,https://news.samsung.com/global/
+Boeing,company,https://www.boeing.com/
+Commonwealth Fusion Systems,company,https://www.cfs.energy/news-and-media/
+Stripe Newsroom,company,https://stripe.com/newsroom
+Orbit Fab,company,https://www.orbitfab.com/news/
+INFORMS Open Forum,professional society,https://connect.informs.org/
+AMD,company,https://ir.amd.com/news-events/press-releases
+About Amazon AWS,company,https://www.aboutamazon.com/news/aws
+Figure,company,https://www.figure.ai/news
+MIT News,university newsroom,https://news.mit.edu/
+Joby Aviation,company,https://www.jobyaviation.com/news/
+NIST,agency,https://www.nist.gov/news-events
+Lilly newsroom,company,https://investor.lilly.com/news-releases
 X,public posts,https://x.com/
+Dwarkesh Podcast,secondary discovery,https://www.dwarkesh.com/
+Acquired,secondary discovery,https://www.acquired.fm/episodes
+Lex Fridman Podcast,secondary discovery,https://lexfridman.com/podcast/
+Neo newsletter,secondary discovery,https://neo.substack.com/
