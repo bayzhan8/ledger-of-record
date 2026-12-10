@@ -2,7 +2,9 @@
 
 What did someone predict, when did they say it, and what happened? Keep the exact words and a public link, then append an evidence-linked judgment when the target date passes. If a prediction or judgment needs correcting, preserve the earlier version. [Balaji's proposal and its limits](docs/balaji-accountability.md) explain the inspiration.
 
-Browse the [static speaker timeline](timeline.html), [published JSONL events](data/events.jsonl), or [source registry](data/source-registry.csv). See the [collection notes](docs/collection.md) for what the initial sample includes and how to extend it.
+Browse the ledger directly on GitHub: [overview](views/README.md), [by speaker](views/by-speaker.md), [by topic](views/by-topic.md), [by status](views/by-status.md), [upcoming and unresolved](views/upcoming.md), or [by year](views/by-year.md).
+
+Open the [live HTML timeline](https://bayzhan8.github.io/ledger-of-record/) after GitHub Pages is configured, or download [timeline.html](timeline.html) for offline use. The [raw JSONL events](data/events.jsonl), [source registry](data/source-registry.csv), and [collection notes](docs/collection.md) are also available.
 
 ## Run locally
 
@@ -12,10 +14,13 @@ Python 3.11+, no runtime dependencies, no model key needed. From this repository
 python -m ledger_of_record verify
 python -m ledger_of_record speakers
 python -m ledger_of_record render timeline.html
+python -m ledger_of_record views
 python -m ledger_of_record --ledger data/events.jsonl append drafts.jsonl
 ```
 
 Open the generated HTML locally. Use one writer at a time. `verify` checks formatting, content hashes, dates and references; it cannot verify whether an excerpt is faithful or a verdict is right.
+
+After appending events, regenerate both the HTML timeline and Markdown views. To publish the HTML, a repository maintainer selects **Settings → Pages → Build and deployment → Source → GitHub Actions**. The Pages workflow deploys the checked-in timeline from `main`; it can also be dispatched manually from `main`.
 
 ## Editorial rules
 

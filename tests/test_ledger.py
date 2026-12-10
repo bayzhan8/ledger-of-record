@@ -6,6 +6,7 @@ import pytest
 from ledger_of_record.__main__ import main
 from ledger_of_record.ledger import append, by_speaker, check, read
 from ledger_of_record.timeline import render
+from ledger_of_record.views import render_views
 
 CLAIM = dict(speaker="A < B", speaker_type="scientist", source_url="https://example.org/source",
              published_on="2020-01-01", target_on="2021-01-01", quote="I give it a 60% chance.",
@@ -67,6 +68,9 @@ def test_claim_revision_preserves_original_judgment(tmp_path):
     assert old[3] == new[0]
     page = render(events)
     assert all(text in page for text in ("A &lt; B", "partial", "pending", "60% stated probability"))
+    assert 'data-status="partial" data-year="2020" data-speaker="A &lt; B"' in page
+    assert 'id="filter-form"' in page
+    assert 'id="search"' in page
 
 
 def test_judgment_requires_the_full_utc_target_day_to_pass(tmp_path):
@@ -98,6 +102,49 @@ def test_published_ledger_and_timeline_agree():
     speakers = by_speaker(events)
     assert any(judgment is None for claims in speakers.values() for _, _, judgment, _ in claims)
     assert (root / "timeline.html").read_text(encoding="utf-8") == render(events)
+    for name, body in render_views(events).items():
+        assert (root / "views" / name).read_text(encoding="utf-8") == body
+
+
+def test_views_group_claims_and_preserve_evidence(tmp_path):
+    path = tmp_path / "events.jsonl"
+    late, judged, early = append(path, [
+        ("claim", {**CLAIM, "statement": "The AI solver launches.", "target_on": "2030-02-01"}),
+        ("claim", CLAIM),
+        ("claim", {**CLAIM, "statement": "Expansion launches.", "target_on": "2029-02-01"}),
+    ], recorded_at=STAMP)
+    append(path, [("judgment", dict(claim=judged["sha256"], verdict="true", judge="Editor",
+                                   evidence_url="https://example.org/release", reason="Released."))],
+           recorded_at=STAMP)
+    output = tmp_path / "views"
+    assert main(["--ledger", str(path), "views", str(output)]) == 0
+    topics = (output / "by-topic.md").read_text()
+    assert f'#ai-{late["sha256"]}' in topics
+    assert f'#operations-research-{late["sha256"]}' in topics
+    statuses = (output / "by-status.md").read_text()
+    assert "## True (1)" in statuses
+    assert "**✅ true**" in statuses
+    assert "<details>" in statuses
+    assert '[Permalink](#' + judged["sha256"] + ')' in statuses
+    assert '<a href="https://example.org/release">Evidence</a>' in statuses
+    upcoming = (output / "upcoming.md").read_text()
+    assert judged["sha256"] not in upcoming
+    assert upcoming.index(early["sha256"]) < upcoming.index(late["sha256"])
+    year = (output / "by-year.md").read_text()
+    assert "## Target year\n\n### 2021 (1)" in year
+    assert "## Publication year\n\n### 2020 (3)" in year
+    assert "A &#60; B" in year
+
+
+def test_views_refuses_to_overwrite_input_ledger(tmp_path, capsys):
+    path = tmp_path / "by-year.md"
+    append(path, [("claim", CLAIM)], recorded_at=STAMP)
+    original = path.read_bytes()
+    with pytest.raises(SystemExit, match="2"):
+        main(["--ledger", str(path), "views", str(tmp_path)])
+    assert "Views output must not overwrite the input ledger" in capsys.readouterr().err
+    assert path.read_bytes() == original
+    assert not (tmp_path / "README.md").exists()
 
 
 def test_render_refuses_to_overwrite_input_ledger(tmp_path, capsys):

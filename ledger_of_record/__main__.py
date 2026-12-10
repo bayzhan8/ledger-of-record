@@ -5,6 +5,7 @@ from pathlib import Path
 from .ledger import append, by_speaker, check, read
 from .suggest import suggest
 from .timeline import render
+from .views import render_views
 
 
 def main(argv=None):
@@ -17,6 +18,8 @@ def main(argv=None):
     ingest.add_argument("drafts", type=Path)
     html = commands.add_parser("render", help="build an offline HTML timeline")
     html.add_argument("output", type=Path)
+    markdown = commands.add_parser("views", help="build GitHub-readable Markdown views")
+    markdown.add_argument("output", type=Path, nargs="?", default=Path("views"))
     draft = commands.add_parser("suggest", help="suggest claims from a local public excerpt (no automatic appending)")
     draft.add_argument("excerpt", type=Path)
     draft.add_argument("--model", required=True)
@@ -37,6 +40,15 @@ def main(argv=None):
             print(f"{len(events)} valid events; {len(check(events))} claim versions")
         elif args.command == "speakers":
             print(json.dumps(by_speaker(events), ensure_ascii=False, indent=2))
+        elif args.command == "views":
+            pages = render_views(events)
+            outputs = {args.output / name: body for name, body in pages.items()}
+            if any(path.exists() and path.samefile(args.ledger) for path in outputs):
+                raise ValueError("Views output must not overwrite the input ledger")
+            args.output.mkdir(parents=True, exist_ok=True)
+            for path, body in outputs.items():
+                path.write_text(body, encoding="utf-8")
+            print(f"{len(outputs)} Markdown views written to {args.output}")
         else:
             if args.output.exists() and args.output.samefile(args.ledger):
                 raise ValueError("Render output must not overwrite the input ledger")
