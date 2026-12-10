@@ -69,6 +69,17 @@ def test_claim_revision_preserves_original_judgment(tmp_path):
     assert all(text in page for text in ("A &lt; B", "partial", "pending", "60% stated probability"))
 
 
+def test_judgment_requires_the_full_utc_target_day_to_pass(tmp_path):
+    path = tmp_path / "events.jsonl"
+    item, = append(path, [("claim", CLAIM)], recorded_at="2020-12-31T00:00:00Z")
+    judgment = dict(claim=item["sha256"], verdict="false", judge="Editor",
+                    evidence_url="https://example.org/release", reason="Deadline passed.")
+    with pytest.raises(ValueError, match="target date has ended"):
+        append(path, [("judgment", judgment)], recorded_at="2021-01-02T00:30:00+01:00")
+    assert read(path) == [item]
+    assert len(append(path, [("judgment", judgment)], recorded_at="2021-01-02T00:00:00Z")) == 1
+
+
 def test_cli_rejects_unquoted_probability_and_keyless_suggestions(tmp_path, monkeypatch):
     path, drafts = tmp_path / "events.jsonl", tmp_path / "drafts.jsonl"
     drafts.write_text(json.dumps({"kind": "claim", "payload": {**CLAIM, "probability_pct": 85}}))

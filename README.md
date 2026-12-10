@@ -30,6 +30,6 @@ Drafts are JSONL with `kind` and `payload`. The CLI adds a UTC recording timesta
 
 - **claim:** `speaker`, `speaker_type`, `source_url`, `published_on`, `target_on`, `quote` (maximum 280 characters), `statement`, `resolution_rule`, and `kind` (`forecast`, `target`, or `projection`). Optional: `target_basis` and a paired `probability_pct` and `probability_quote`.
 - **revision:** `replaces` (prior claim hash), a complete replacement `claim`, and `reason`. Old verdicts remain attached to the version they judged.
-- **judgment:** `claim` (claim hash), `verdict` (`true`, `false`, `partial`, or `unresolvable`), `judge`, `evidence_url`, and `reason`. A revised judgment also supplies `replaces` (the latest judgment hash). No judgment means pending, even after the target date.
+- **judgment:** `claim` (claim hash), `verdict` (`true`, `false`, `partial`, or `unresolvable`), `judge`, `evidence_url`, and `reason`. Record judgments only after the target day ends in UTC. A revised judgment also supplies `replaces` (the latest judgment hash). No judgment means pending, even after the target date.
 
 An optional `suggest` command sends a local public excerpt to a model you specify via OpenRouter only if `OPENROUTER_API_KEY` is set. It returns draft notes, never writes the ledger, and requires manual fact checking.

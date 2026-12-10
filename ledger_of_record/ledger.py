@@ -98,8 +98,8 @@ def check(events):
             target, previous = record["claim"], record.get("replaces")
             if target not in claims or record["verdict"] not in VERDICTS:
                 raise ValueError("Judgment requires a known claim and a supported verdict")
-            if at.date() < day(claims[target]["target_on"]):
-                raise ValueError("Judgments cannot be recorded before the target date")
+            if at.date() <= day(claims[target]["target_on"]):
+                raise ValueError("Judgments cannot be recorded before the target date has ended (UTC)")
             public_url(record["evidence_url"])
             prior = judgments.get(target)
             if previous != prior:
