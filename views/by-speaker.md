@@ -3358,7 +3358,7 @@ Sam Altman · 2025-01-05 · target 2025-12-31 · forecast · **Partial** · [Per
 
 **Resolution rule:** Look for evidence of company deployments completing employee workflows in production with measured changes in output&#46; An agent product release or benchmark alone demonstrates capability, not business impact&#46;
 
-<a href="https://openai.com/index/introducing-chatgpt-agent/">Evidence</a> · An agent that could execute multistep work tasks became available in 2025&#46; The release reports task evaluations, not independently measured changes in company output, so it substantiates the capability milestone but not the broader impact claim&#46; — Ledger editor (partial)
+<a href="https://opusresearch.net/2025/10/17/dreamforce-2025-salesforce-stakes-its-future-on-agentforce/">Evidence</a> · 1&#45;800Accountant deployed Agentforce in January 2025&#46; Its CTO reported that it autonomously handled up to 70% of tax&#45;season chat inquiries, evidence of measured production output in one workflow&#46; This is company&#45;reported, not an independent audit or proof of an effect across companies&#46; — Ledger editor (partial)
 
 </details>
 
