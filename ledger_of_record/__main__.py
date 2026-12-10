@@ -2,7 +2,7 @@ import argparse
 import json
 from pathlib import Path
 
-from .ledger import append, by_speaker, check, read
+from .ledger import append, by_speaker, check, read, retractions
 from .suggest import suggest
 from .timeline import render
 from .views import GENERATED, render_views
@@ -13,7 +13,7 @@ def main(argv=None):
     parser.add_argument("--ledger", type=Path, default=Path("data/events.jsonl"))
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("verify", help="check hashes and references")
-    commands.add_parser("speakers", help="print per-speaker records")
+    commands.add_parser("speakers", help="print per-speaker records, excluding retractions")
     ingest = commands.add_parser("append", help="append manually reviewed JSONL drafts")
     ingest.add_argument("drafts", type=Path)
     html = commands.add_parser("render", help="build an offline HTML timeline")
@@ -39,7 +39,13 @@ def main(argv=None):
         if args.command == "verify":
             print(f"{len(events)} valid events; {len(check(events))} claim versions")
         elif args.command == "speakers":
-            print(json.dumps(by_speaker(events), ensure_ascii=False, indent=2))
+            withdrawn = retractions(events)
+            speakers = {}
+            for speaker, claims in by_speaker(events).items():
+                visible = [row for row in claims if row[0] not in withdrawn]
+                if visible:
+                    speakers[speaker] = visible
+            print(json.dumps(speakers, ensure_ascii=False, indent=2))
         elif args.command == "views":
             pages = render_views(events)
             outputs = {args.output / name: body for name, body in pages.items()}

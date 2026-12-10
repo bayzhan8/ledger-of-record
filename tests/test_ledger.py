@@ -116,6 +116,22 @@ def test_retractions_preserve_history_and_hide_default_records(tmp_path):
     assert code not in speaker and code in archive and "Retraction reason:" in archive
 
 
+def test_speakers_export_excludes_retracted_versions(tmp_path, capsys):
+    path = tmp_path / "events.jsonl"
+    active, withdrawn, only_withdrawn = append(path, [
+        ("claim", CLAIM),
+        ("claim", dict(CLAIM, statement="A withdrawn claim.")),
+        ("claim", dict(CLAIM, speaker="Only withdrawn")),
+    ], recorded_at=STAMP)
+    append(path, [("retraction", {"claim": item["sha256"], "reason": "Out of scope."})
+                  for item in (withdrawn, only_withdrawn)], recorded_at=STAMP)
+
+    assert main(["--ledger", str(path), "speakers"]) == 0
+    speakers = json.loads(capsys.readouterr().out)
+    assert list(speakers) == [CLAIM["speaker"]]
+    assert [row[0] for row in speakers[CLAIM["speaker"]]] == [active["sha256"]]
+
+
 def test_cli_rejects_unquoted_probability_and_keyless_suggestions(tmp_path, monkeypatch):
     path, drafts = tmp_path / "events.jsonl", tmp_path / "drafts.jsonl"
     drafts.write_text(json.dumps({"kind": "claim", "payload": {**CLAIM, "probability_pct": 85}}))
