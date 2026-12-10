@@ -5,7 +5,7 @@
 
 Find the record for a person or institution. These are selected claims, not a scorecard.
 
-**204 claim versions** · True 30 · Partial 8 · False 3 · Pending 162 · Unresolvable 1
+**211 claim versions** · True 31 · Partial 9 · False 4 · Pending 166 · Unresolvable 1
 
 ## Adrian Radu (1)
 
@@ -266,6 +266,27 @@ AWS · 2026-08-26 · target 2028-12-31 · target · **Pending** · [Permalink](#
 <a href="https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai">Original source</a>
 
 **Resolution rule:** Count incremental deployed units in the stated period; do not count orders or GPU equivalents&#46;
+
+</details>
+
+## Bill Gurley (1)
+
+<a name="eb1adb2d58c28cb6ff14150c5f71b48df0de1f0977036dc756d893dd4cb1eeb2"></a>
+
+### Gurley expects local businesses to adopt online systems that automate interactions with customers within five years&#46;
+
+Bill Gurley · 2012-06-25 · target 2017-06-25 · forecast · **Partial** · [Permalink](#eb1adb2d58c28cb6ff14150c5f71b48df0de1f0977036dc756d893dd4cb1eeb2)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Over the next five years, this massive opportunity will come into focus as local businesses embrace the Internet and adopt new interactive technologies that increasingly automate the connections between their customers and themselves&#46;
+
+<a href="https://abovethecrowd.com/2012/06/25/social-mobile-local-local-will-be-the-biggest-of-the-three/">Original source</a>
+
+**Resolution rule:** Look for representative U&#46;S&#46; small&#45;business adoption data on customer&#45;facing online tools&#46; Distinguish basic online presence from booking, commerce, and payment automation&#46;
+
+<a href="https://news.gallup.com/opinion/polling-matters/221768/small-business-use-social-media-commerce.aspx">Evidence</a> · A late&#45;2017 survey found 53% with a Facebook presence but limited e&#45;commerce activity&#58; fewer than a quarter invested in mobile optimization or apps, and about a quarter offered direct online ordering or payments&#46; It supports online presence more clearly than widespread automation&#46; — Ledger editor (partial)
 
 </details>
 
@@ -769,7 +790,7 @@ Connie Chan · 2022-12-15 · target 2023-12-31 · forecast · **True** · [Perma
 
 </details>
 
-## Dario Amodei (1)
+## Dario Amodei (2)
 
 <a name="28b6bf8418b4d0f95b7fdf3946b74166f75f0a02779d435fa34301290ac120cd"></a>
 
@@ -785,6 +806,23 @@ Dario Amodei · 2026-06-10 · target 2028-06-10 · forecast · **Pending** · [P
 <a href="https://darioamodei.com/post/policy-on-the-ai-exponential">Original source</a>
 
 **Resolution rule:** Assess the stated scaling premise, then seek independent evidence of AI systems performing expert&#45;level science and engineering across disciplines at scale&#46; Vendor labels are not enough&#46;
+
+</details>
+
+<a name="033d7bcae3dc6498f93e908fddacd7b5556545019defcea16434509ff8a2dab4"></a>
+
+### Amodei treats 2026 as a possible early arrival date for his definition of powerful AI, not as a central or certain forecast&#46;
+
+Dario Amodei · 2024-10-31 · target 2026-12-31 · forecast · **Pending** · [Permalink](#033d7bcae3dc6498f93e908fddacd7b5556545019defcea16434509ff8a2dab4)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> I think it could come as early as 2026, though there are also ways it could take much longer&#46;
+
+<a href="https://darioamodei.com/essay/machines-of-loving-grace">Original source</a>
+
+**Resolution rule:** Check for independently replicated evidence of super&#45;expert performance across multiple fields, sustained autonomous work, and the range of digital interfaces specified in the essay&#46; No arrival in 2026 would not falsify the longer scenarios&#46;
 
 </details>
 
@@ -838,6 +876,25 @@ David Cahn · 2025-12-03 · target 2026-12-31 · forecast · **Pending** · [Per
 <a href="https://sequoiacap.com/article/ai-in-2026-the-tale-of-two-ais">Original source</a>
 
 **Resolution rule:** Check originally announced 2026 start dates against actual start of operations for large AI data centers&#46; Separately compare contemporaneous dates forecast in comparable, public AGI forecasts; judge the two parts independently before assigning the verdict&#46;
+
+</details>
+
+## David George and Santiago Rodriguez (1)
+
+<a name="fe648770d9a67f92274ffebc9ab0ff034630c8eae9aa498dc11ba27c265eed58"></a>
+
+### George and Rodriguez report a projection of more than $3 trillion in cumulative investment in AI compute capacity by 2030&#46;
+
+David George and Santiago Rodriguez · 2025-09-08 · target 2030-12-31 · forecast · **Pending** · [Permalink](#fe648770d9a67f92274ffebc9ab0ff034630c8eae9aa498dc11ba27c265eed58)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> But that number keeps climbing up every time we check it&#58; the cumulative investment in AI computing capacity is now expected to exceed $3T by 2030&#46;
+
+<a href="https://a16z.com/ai-will-supercharge-modelbusters/">Original source</a>
+
+**Resolution rule:** Use disclosed capex and transparent aggregate estimates of investment specifically allocated to AI compute infrastructure; do not count total enterprise AI spending or double&#45;count equipment sales and customer capex&#46;
 
 </details>
 
@@ -3284,6 +3341,44 @@ Pat Grady and Sonya Huang · 2026-01-14 · target 2027-12-31 · forecast · **Pe
 
 </details>
 
+## Paul Graham (2)
+
+<a name="66d1f193406f1d862a89e191f61fae6c8e173c6517ae806382fcbc761159f6e5"></a>
+
+### Graham expects independent writing proficiency to become uncommon as AI reduces the need to write&#46;
+
+Paul Graham · 2024-10-31 · target 2044-10-31 · forecast · **Pending** · [Permalink](#66d1f193406f1d862a89e191f61fae6c8e173c6517ae806382fcbc761159f6e5)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> I'm usually reluctant to make predictions about technology, but I feel fairly confident about this one&#58; in a couple decades there won't be many people who can write&#46;
+
+<a href="https://www.paulgraham.com/writes.html">Original source</a>
+
+**Resolution rule:** Compare representative unaided adult writing assessments over time, using proficiency at planning and composing a coherent original argument rather than literacy or AI&#45;assisted output&#46; If comparable assessments are absent, do not infer the outcome from AI adoption&#46;
+
+</details>
+
+<a name="8bdf2caa401df93873418410b5f04227d08c362c192972bc2767f0d04ceb15c9"></a>
+
+### Graham uses hackers’ migration to the Mac as an indicator of mainstream desktop adoption within a decade&#46;
+
+Paul Graham · 2005-03-31 · target 2015-03-31 · forecast · **False** · [Permalink](#8bdf2caa401df93873418410b5f04227d08c362c192972bc2767f0d04ceb15c9)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> When it comes to computers, what hackers are doing now, everyone will be doing in ten years&#46;
+
+<a href="https://paulgraham.com/mac.html">Original source</a>
+
+**Resolution rule:** Use desktop OS usage at the end of the decade as a proxy for whether the Mac became the ordinary default&#46; Developer adoption alone does not count&#46;
+
+<a href="https://onmsft.com/news/windows-7-still-dominates-windows-market-share-windows-81-sees-slight-increase/">Evidence</a> · Windows 7 alone accounted for 58&#46;04% of March 2015 desktop usage in the cited Net Applications data&#46; The Mac had not become the default for ordinary desktop users&#46; This does not judge Graham’s wider heuristic for other technologies&#46; — Ledger editor (false)
+
+</details>
+
 ## Peter Bowman&#45;Davis (1)
 
 <a name="4043fe0d2ae449f7806198f8887d3a444cba593e1e211e3087fe8a32b20e426a"></a>
@@ -3552,7 +3647,7 @@ Vijay Pande · 2020-01-06 · target 2070-12-31 · forecast · **Pending** · [Pe
 
 </details>
 
-## Vinod Khosla (3)
+## Vinod Khosla (4)
 
 <a name="81874e611c98ae3e859be3543a646d1943e8153c18ca8b5118923dd19eb8f368"></a>
 
@@ -3602,6 +3697,23 @@ Vinod Khosla · 2026-01-20 · target 2030-12-31 · forecast · **Pending** · [P
 <a href="https://www.khoslaventures.com/posts/ai-an-enabler-of-universal-access-increased-equity-and-global-influence-for-india">Original source</a>
 
 **Resolution rule:** Assess whether such an effort actually took place; if so, require independent clinical comparisons to local providers and public evidence of broad deployment in India&#46; Do not interpret an unattempted conditional as false&#46;
+
+</details>
+
+<a name="7736abf30ac45800ac16028c3ce4b47f7a099158e59ac369f87d5b2512757cfe"></a>
+
+### Khosla believes faster, cheaper on&#45;demand transit can replace most cars in most cities within 25 years&#46;
+
+Vinod Khosla · 2024-06-11 · target 2049-04-16 · forecast · **Pending** · [Permalink](#7736abf30ac45800ac16028c3ce4b47f7a099158e59ac369f87d5b2512757cfe)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> We can, in the next 25 years, replace most cars in most cities&#46;
+
+<a href="https://singjupost.com/12-predictions-for-the-future-of-technology-vinod-khosla-transcript/">Original source</a>
+
+**Resolution rule:** Use multi&#45;city transportation statistics to look for displacement of most private&#45;car trips by the kind of on&#45;demand service described, with evidence on journey time and fare&#46; Do not count replacement by electric private cars&#46;
 
 </details>
 
@@ -3695,6 +3807,27 @@ Will Bitsky · 2025-12-10 · target 2026-12-31 · forecast · **Pending** · [Pe
 <a href="https://a16z.com/newsletter/big-ideas-2026-part-2/">Original source</a>
 
 **Resolution rule:** Look for industrial operators in distinct sectors documenting that their own machine or process data trained a model, or was licensed to train one, by year&#45;end&#46;
+
+</details>
+
+## Yann LeCun (1)
+
+<a name="a1681c90a1931208ff6164a6d73c93a9308658019b95ed6383961b396d837c02"></a>
+
+### LeCun does not expect human&#45;level AI to arrive in 2025&#46;
+
+Yann LeCun · 2024-11-28 · target 2025-12-31 · forecast · **True** · [Permalink](#a1681c90a1931208ff6164a6d73c93a9308658019b95ed6383961b396d837c02)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> But it’s not going to happen next year&#46;
+
+<a href="https://officechai.com/stories/agi-possible-in-5-10-years-metas-chief-ai-scientist-yann-lecun/">Original source</a>
+
+**Resolution rule:** Look for replicated evidence of broadly human&#45;level capabilities including general planning and grounded adaptation, not solely strong individual language or coding benchmarks&#46;
+
+<a href="https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance">Evidence</a> · Stanford’s retrospective on 2025 documents substantial progress but agents still failing roughly one in three structured benchmark attempts and mixed real&#45;world performance&#46; It did not document a system meeting the broad criterion&#46; This judgment is limited to publicly demonstrated capabilities&#46; — Ledger editor (true)
 
 </details>
 

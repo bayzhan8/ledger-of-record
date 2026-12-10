@@ -5,9 +5,9 @@
 
 Pending claims, earliest target first. Past targets remain here until there is a judgment.
 
-**204 claim versions** · True 30 · Partial 8 · False 3 · Pending 162 · Unresolvable 1
+**211 claim versions** · True 31 · Partial 9 · False 4 · Pending 166 · Unresolvable 1
 
-## Pending (162)
+## Pending (166)
 
 <a name="72df2427768374727b47580a6d24e5d84511d3351ea8e52512245537a7ca0128"></a>
 
@@ -125,6 +125,23 @@ Google · 2026-11-12 · target 2026-12-10 · target · **Pending** · [Permalink
 <a href="https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/">Original source</a>
 
 **Resolution rule:** Check retail availability online and in stores; November preorder availability is not the launch&#46;
+
+</details>
+
+<a name="033d7bcae3dc6498f93e908fddacd7b5556545019defcea16434509ff8a2dab4"></a>
+
+### Amodei treats 2026 as a possible early arrival date for his definition of powerful AI, not as a central or certain forecast&#46;
+
+Dario Amodei · 2024-10-31 · target 2026-12-31 · forecast · **Pending** · [Permalink](#033d7bcae3dc6498f93e908fddacd7b5556545019defcea16434509ff8a2dab4)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> I think it could come as early as 2026, though there are also ways it could take much longer&#46;
+
+<a href="https://darioamodei.com/essay/machines-of-loving-grace">Original source</a>
+
+**Resolution rule:** Check for independently replicated evidence of super&#45;expert performance across multiple fields, sustained autonomous work, and the range of digital interfaces specified in the essay&#46; No arrival in 2026 would not falsify the longer scenarios&#46;
 
 </details>
 
@@ -1871,6 +1888,23 @@ IEA · 2025-05-14 · target 2030-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
+<a name="fe648770d9a67f92274ffebc9ab0ff034630c8eae9aa498dc11ba27c265eed58"></a>
+
+### George and Rodriguez report a projection of more than $3 trillion in cumulative investment in AI compute capacity by 2030&#46;
+
+David George and Santiago Rodriguez · 2025-09-08 · target 2030-12-31 · forecast · **Pending** · [Permalink](#fe648770d9a67f92274ffebc9ab0ff034630c8eae9aa498dc11ba27c265eed58)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> But that number keeps climbing up every time we check it&#58; the cumulative investment in AI computing capacity is now expected to exceed $3T by 2030&#46;
+
+<a href="https://a16z.com/ai-will-supercharge-modelbusters/">Original source</a>
+
+**Resolution rule:** Use disclosed capex and transparent aggregate estimates of investment specifically allocated to AI compute infrastructure; do not count total enterprise AI spending or double&#45;count equipment sales and customer capex&#46;
+
+</details>
+
 <a name="800594eb0ef791bfbdc02ed0ab4699f3c57ca4aab8575d2efe1591c265fb1218"></a>
 <a name="1b9499c0bcf0a81b9378bde4839bb680c72dcf66a95faea35422f320c9ae04cc"></a>
 
@@ -2725,6 +2759,23 @@ Tamay Besiroglu · 2025-04-17 · target 2040-12-31 · forecast · **Pending** ·
 
 </details>
 
+<a name="66d1f193406f1d862a89e191f61fae6c8e173c6517ae806382fcbc761159f6e5"></a>
+
+### Graham expects independent writing proficiency to become uncommon as AI reduces the need to write&#46;
+
+Paul Graham · 2024-10-31 · target 2044-10-31 · forecast · **Pending** · [Permalink](#66d1f193406f1d862a89e191f61fae6c8e173c6517ae806382fcbc761159f6e5)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> I'm usually reluctant to make predictions about technology, but I feel fairly confident about this one&#58; in a couple decades there won't be many people who can write&#46;
+
+<a href="https://www.paulgraham.com/writes.html">Original source</a>
+
+**Resolution rule:** Compare representative unaided adult writing assessments over time, using proficiency at planning and composing a coherent original argument rather than literacy or AI&#45;assisted output&#46; If comparable assessments are absent, do not infer the outcome from AI adoption&#46;
+
+</details>
+
 <a name="999eff24213eb493c83c607f5fefb4ea1a9e07c714bf4b6c8f20bc70d7ca25e4"></a>
 
 ### Full drop&#45;in remote worker automation arrives around 2045&#46;
@@ -2739,6 +2790,23 @@ Ege Erdil · 2025-04-17 · target 2045-12-31 · forecast · **Pending** · [Perm
 <a href="https://www.dwarkesh.com/p/ege-tamay">Original source</a>
 
 **Resolution rule:** Quote answers Dwarkesh's remote&#45;worker question; Erdil clarifies he means all remote tasks&#46; Record the first documented general replacement in practice and compare its year to the approximate estimate, not a precise deadline&#46;
+
+</details>
+
+<a name="7736abf30ac45800ac16028c3ce4b47f7a099158e59ac369f87d5b2512757cfe"></a>
+
+### Khosla believes faster, cheaper on&#45;demand transit can replace most cars in most cities within 25 years&#46;
+
+Vinod Khosla · 2024-06-11 · target 2049-04-16 · forecast · **Pending** · [Permalink](#7736abf30ac45800ac16028c3ce4b47f7a099158e59ac369f87d5b2512757cfe)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> We can, in the next 25 years, replace most cars in most cities&#46;
+
+<a href="https://singjupost.com/12-predictions-for-the-future-of-technology-vinod-khosla-transcript/">Original source</a>
+
+**Resolution rule:** Use multi&#45;city transportation statistics to look for displacement of most private&#45;car trips by the kind of on&#45;demand service described, with evidence on journey time and fare&#46; Do not count replacement by electric private cars&#46;
 
 </details>
 
