@@ -75,12 +75,33 @@ def test_claim_revision_preserves_original_judgment(tmp_path):
     assert 'id="speakers"' in page and '>1 pending<' in page
     assert 'data-superseded hidden' in page and 'Show superseded (1)' in page
     views = render_views(events)
-    assert old[0] not in views["by-status.md"] and new[0] in views["upcoming.md"]
+    assert "The project launches." not in views["by-status.md"] and new[0] in views["upcoming.md"]
     default, archive = views["by-speaker.md"].split("<summary>Show 1 superseded versions</summary>")
     assert old[0] not in default and old[0] in archive
     assert 'card.dataset.speaker, card.dataset.topics' in page
     assert r'.split(/\s+/)' in page
     assert 'terms.every(term => content.includes(term))' in page
+
+
+def test_superseded_markdown_permalinks_survive_topic_and_status_changes(tmp_path):
+    path = tmp_path / "events.jsonl"
+    original, = append(path, [("claim", dict(CLAIM, statement="A fusion reactor launches."))],
+                       recorded_at=STAMP)
+    first, = append(path, [("revision", dict(replaces=original["sha256"], reason="Clarified.",
+                    claim=dict(CLAIM, statement="A new GPU chip launches.")))], recorded_at=STAMP)
+    current, = append(path, [("revision", dict(replaces=first["sha256"], reason="Clarified.",
+                    claim=dict(CLAIM, statement="A different GPU chip launches.")))], recorded_at=STAMP)
+    append(path, [("judgment", dict(claim=current["sha256"], verdict="true", judge="Editor",
+                                    evidence_url="https://example.org/release", reason="Released."))],
+           recorded_at=STAMP)
+    views = render_views(read(path))
+    for old in (original, first):
+        code = old["sha256"]
+        for page in ("by-status.md", "by-year.md", "upcoming.md"):
+            assert views[page].count(f'<a name="{code}"></a>') == 1
+    assert f'<a name="energy-and-fusion-{original["sha256"]}"></a>' in views["by-topic.md"]
+    assert f'(by-speaker.md#{current["sha256"]})' in views["by-topic.md"]
+    assert f'(by-speaker.md#{current["sha256"]})' in views["upcoming.md"]
 
 
 def test_new_no_op_revision_is_rejected_but_historical_prefix_is_valid(tmp_path):

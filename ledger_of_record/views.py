@@ -36,10 +36,15 @@ def nav(current):
     return " · ".join(f"[{label}]({name})" for name, label in pages.items() if name != current)
 
 
-def card(row, prefix="", heading="###", withdrawn=None):
+def topic_prefix(topic):
+    return re.sub(r"[^a-z]+", "-", topic.lower()) + "-"
+
+
+def card(row, prefix="", heading="###", withdrawn=None, aliases=()):
     code, claim, judgment, replacement = row
     anchor = prefix + code
     lines = [
+        *(f'<a name="{alias}"></a>' for alias in aliases),
         f'<a name="{anchor}"></a>',
         "",
         f"{heading} {plain(claim['statement'])}",
@@ -76,6 +81,13 @@ def render_views(events):
                 for speaker, claims in all_speakers.items()}
     speakers = {speaker: claims for speaker, claims in speakers.items() if claims}
     rows = [row for claims in speakers.values() for row in claims]
+    history = {row[0]: row for claims in all_speakers.values() for row in claims if row[3]}
+    prior_by_current = defaultdict(list)
+    for old in history.values():
+        current = old[3]
+        while current in history:
+            current = history[current][3]
+        prior_by_current[current].append(old)
     counts = Counter(map(status, rows))
     topics, statuses, issued, due = (defaultdict(list) for _ in range(4))
     for row in rows:
@@ -86,7 +98,7 @@ def render_views(events):
         issued[claim["published_on"][:4]].append(row)
         due[claim["target_on"][:4]].append(row)
 
-    def section(title, groups, *, compact=False, topic=False):
+    def section(title, groups, *, compact=False, topic=False, aliases=False):
         parts = [f"## {title}"] if title else []
         for label, members in groups.items():
             heading = "###" if title else "##"
@@ -96,8 +108,11 @@ def render_views(events):
                     f"| {row[1]['target_on']} | [{plain(row[1]['statement'])}](#{row[0]}) | "
                     f"{status(row).title()} |" for row in members))
             else:
-                prefix = re.sub(r"[^a-z]+", "-", label.lower()) + "-" if topic else ""
-                parts.extend(card(row, prefix, heading + "#") for row in members)
+                prefix = topic_prefix(label) if topic else ""
+                for row in members:
+                    old_anchors = (prefix + old[0] for old in prior_by_current[row[0]]
+                                   if not topic or label in claim_topics(old[1])) if aliases else ()
+                    parts.append(card(row, prefix, heading + "#", aliases=old_anchors))
         return "\n\n".join(parts)
 
     def target_order(row):
@@ -117,15 +132,27 @@ def render_views(events):
     bodies = {
         "README.md": "\n\n".join(overview),
         "by-speaker.md": section("", speakers),
-        "by-topic.md": section("", dict(sorted(topics.items())), topic=True),
-        "by-status.md": section("", {key.title(): statuses[key] for key in STATUSES}),
-        "upcoming.md": section("", {"Pending": sorted(statuses["pending"], key=target_order)}),
+        "by-topic.md": section("", dict(sorted(topics.items())), topic=True, aliases=True),
+        "by-status.md": section("", {key.title(): statuses[key] for key in STATUSES}, aliases=True),
+        "upcoming.md": section("", {"Pending": sorted(statuses["pending"], key=target_order)}, aliases=True),
         "by-year.md": "\n\n".join([
             section("Target year", {year: sorted(due[year], key=target_order) for year in sorted(due)},
                     compact=True),
-            section("Publication year", {year: issued[year] for year in sorted(issued, reverse=True)}),
+            section("Publication year", {year: issued[year] for year in sorted(issued, reverse=True)}, aliases=True),
         ]),
     }
+    for page in ("by-topic.md", "by-status.md", "by-year.md", "upcoming.md"):
+        redirects = []
+        for current, predecessors in prior_by_current.items():
+            for old in predecessors:
+                anchors = ([topic_prefix(topic) + old[0] for topic in claim_topics(old[1])]
+                           if page == "by-topic.md" else [old[0]])
+                for anchor in anchors:
+                    tag = f'<a name="{anchor}"></a>'
+                    if tag not in bodies[page]:
+                        redirects.append(f"{tag}\n\n[View the latest version](by-speaker.md#{current}).")
+        if redirects:
+            bodies[page] += "\n\n## Superseded claim links\n\n" + "\n\n".join(redirects)
     pages = {"README.md": "Ledger views", **PAGES}
     if withdrawn:
         archive = "\n\n".join(
