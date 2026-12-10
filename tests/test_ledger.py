@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 from ledger_of_record.__main__ import main
-from ledger_of_record.ledger import append, by_speaker, check, fingerprint, read, retractions
+from ledger_of_record.ledger import append, by_speaker, canonical, check, fingerprint, read, retractions
 from ledger_of_record.timeline import render
 from ledger_of_record.topics import claim_topics
 from ledger_of_record.views import render_views
@@ -83,15 +83,19 @@ def test_claim_revision_preserves_original_judgment(tmp_path):
     assert 'terms.every(term => content.includes(term))' in page
 
 
-def test_no_op_revision_requires_retraction_and_does_not_hide_original(tmp_path):
+def test_new_no_op_revision_is_rejected_but_historical_prefix_is_valid(tmp_path):
     path = tmp_path / "events.jsonl"
     original, = append(path, [("claim", CLAIM)], recorded_at=STAMP)
     payload = dict(replaces=original["sha256"], claim=CLAIM, reason="No change.")
     with pytest.raises(ValueError, match="must change"):
         append(path, [("revision", payload)], recorded_at=STAMP)
-    code = fingerprint(dict(kind="revision", recorded_at=STAMP, payload=payload))
-    append(path, [("revision", payload), ("retraction", {"claim": code, "reason": "Duplicate."})],
-           recorded_at=STAMP)
+    legacy = dict(kind="revision", recorded_at=STAMP, payload=payload)
+    code = fingerprint(legacy)
+    with path.open("a", encoding="utf-8") as stream:
+        stream.write(canonical(dict(legacy, sha256=code)) + "\n")
+    assert code in check(read(path))
+    assert by_speaker(read(path))[CLAIM["speaker"]][0][3] is None
+    append(path, [("retraction", {"claim": code, "reason": "Duplicate."})], recorded_at=STAMP)
     assert original["sha256"] in render_views(read(path))["upcoming.md"]
     assert code not in render_views(read(path))["upcoming.md"]
 

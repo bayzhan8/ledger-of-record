@@ -71,7 +71,6 @@ def validate_claim(row):
 
 def check(events):
     claims, known, superseded, judgments, withdrawn = {}, set(), set(), {}, set()
-    unchanged = set()
     for event in events:
         if set(event) != {"kind", "recorded_at", "payload", "sha256"}:
             raise ValueError("Invalid event envelope")
@@ -87,11 +86,9 @@ def check(events):
                 if set(record) != {"claim", "replaces", "reason"} or not record["reason"].strip():
                     raise ValueError("A revision requires the replacement claim and a reason")
                 previous = record["replaces"]
-                if previous not in claims or previous in superseded or previous in withdrawn or previous in unchanged:
+                if previous not in claims or previous in superseded or previous in withdrawn:
                     raise ValueError("Revision must reference an earlier, unrevised and unretracted claim")
-                if claim == claims[previous]:
-                    unchanged.add(code)
-                else:
+                if claim != claims[previous]:
                     superseded.add(previous)
             validate_claim(claim)
             if day(claim["published_on"]) > at.date():
@@ -117,8 +114,6 @@ def check(events):
             judgments[target] = code
         else:
             raise ValueError(f"Unknown event kind: {kind}")
-    if unchanged - withdrawn:
-        raise ValueError("A revision must change the claim")
     return claims
 
 
@@ -139,7 +134,10 @@ def append(path, drafts, *, recorded_at=None):
         event = dict(kind=kind, recorded_at=recorded_at or now(), payload=payload)
         additions.append({**event, "sha256": fingerprint(event)})
         seen.add(key)
-    check(old + additions)
+    claims = check(old + additions)
+    if any(event["kind"] == "revision" and event["payload"]["claim"] == claims[event["payload"]["replaces"]]
+           for event in additions):
+        raise ValueError("A revision must change the claim")
     if additions:
         with path.open("a+b") as stream:
             if stream.seek(0, 2):
