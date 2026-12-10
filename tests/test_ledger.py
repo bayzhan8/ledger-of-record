@@ -6,6 +6,7 @@ import pytest
 from ledger_of_record.__main__ import main
 from ledger_of_record.ledger import append, by_speaker, check, read
 from ledger_of_record.timeline import render
+from ledger_of_record.topics import claim_topics
 from ledger_of_record.views import render_views
 
 CLAIM = dict(speaker="A < B", speaker_type="scientist", source_url="https://example.org/source",
@@ -71,6 +72,10 @@ def test_claim_revision_preserves_original_judgment(tmp_path):
     assert 'data-status="partial" data-year="2020" data-speaker="A &lt; B"' in page
     assert 'id="filter-form"' in page
     assert 'id="search"' in page
+    assert 'id="speakers"' in page and '>1 partial · 1 pending<' in page
+    assert 'card.dataset.speaker, card.dataset.topics' in page
+    assert r'.split(/\s+/)' in page
+    assert 'terms.every(term => content.includes(term))' in page
 
 
 def test_judgment_requires_the_full_utc_target_day_to_pass(tmp_path):
@@ -123,7 +128,7 @@ def test_views_group_claims_and_preserve_evidence(tmp_path):
     assert f'#operations-research-{late["sha256"]}' in topics
     statuses = (output / "by-status.md").read_text()
     assert "## True (1)" in statuses
-    assert "**✅ true**" in statuses
+    assert "**True**" in statuses
     assert "<details>" in statuses
     assert '[Permalink](#' + judged["sha256"] + ')' in statuses
     assert '<a href="https://example.org/release">Evidence</a>' in statuses
@@ -145,6 +150,30 @@ def test_views_refuses_to_overwrite_input_ledger(tmp_path, capsys):
     assert "Views output must not overwrite the input ledger" in capsys.readouterr().err
     assert path.read_bytes() == original
     assert not (tmp_path / "README.md").exists()
+
+
+def test_views_refuses_to_overwrite_handwritten_readme(tmp_path, capsys, monkeypatch):
+    ledger = tmp_path / "events.jsonl"
+    append(ledger, [("claim", CLAIM)], recorded_at=STAMP)
+    readme = tmp_path / "README.md"
+    readme.write_text("# Handwritten README\n")
+    monkeypatch.chdir(tmp_path)
+    with pytest.raises(SystemExit, match="2"):
+        main(["--ledger", str(ledger), "views", "."])
+    assert "must not overwrite a non-generated file" in capsys.readouterr().err
+    assert readme.read_text() == "# Handwritten README\n"
+    assert not (tmp_path / "by-speaker.md").exists()
+
+
+@pytest.mark.parametrize(("speaker", "statement", "quote", "topic"), [
+    ("IBM", "A processor ships.", "Kookaburra launches.", "Quantum"),
+    ("IBM", "A processor ships.", "Cockatoo launches.", "Quantum"),
+    ("Google", "A headset ships.", "Android XR arrives.", "AR and VR"),
+    ("Hyundai", "Atlas deploys.", "The factory will use Atlas.", "Robotics and autonomous vehicles"),
+    ("A", "A new system.", "A quantum processor.", "Quantum"),
+])
+def test_topics_include_product_names_and_original_quotes(speaker, statement, quote, topic):
+    assert topic in claim_topics({"speaker": speaker, "statement": statement, "quote": quote})
 
 
 def test_render_refuses_to_overwrite_input_ledger(tmp_path, capsys):

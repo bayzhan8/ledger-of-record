@@ -5,7 +5,7 @@ from pathlib import Path
 from .ledger import append, by_speaker, check, read
 from .suggest import suggest
 from .timeline import render
-from .views import render_views
+from .views import GENERATED, render_views
 
 
 def main(argv=None):
@@ -45,6 +45,13 @@ def main(argv=None):
             outputs = {args.output / name: body for name, body in pages.items()}
             if any(path.exists() and path.samefile(args.ledger) for path in outputs):
                 raise ValueError("Views output must not overwrite the input ledger")
+            for path in outputs:
+                if path.is_symlink() or path.exists() and not path.is_file():
+                    raise ValueError(f"Views output is not a regular file: {path}")
+                if path.exists():
+                    with path.open(encoding="utf-8") as current:
+                        if current.readline().rstrip("\n") != GENERATED:
+                            raise ValueError(f"Views output must not overwrite a non-generated file: {path}")
             args.output.mkdir(parents=True, exist_ok=True)
             for path, body in outputs.items():
                 path.write_text(body, encoding="utf-8")

@@ -19,9 +19,12 @@ def select(name, caption, choices):
 
 def render(events):
     groups = by_speaker(events)
-    cards, topics, years, sources = [], set(), set(), set()
+    cards, index, topics, years, sources = [], [], set(), set(), set()
     counts = Counter()
     for speaker, claims in groups.items():
+        outcomes = Counter(row[2]["payload"]["verdict"] if row[2] else "pending" for row in claims)
+        summary = " · ".join(f"{outcomes[s]} {s}" for s in STATUSES if outcomes[s])
+        index.append(f'<li>{link("#" + claims[0][0], speaker)}<span>{summary}</span></li>')
         for code, claim, judgment, replacement in claims:
             record = judgment["payload"] if judgment else None
             status = record["verdict"] if record else "pending"
@@ -37,19 +40,19 @@ def render(events):
                 details += f'<p>{link("#" + replacement, "Revised claim")}; judgments do not carry over.</p>'
             confidence = (f'{claim["probability_pct"]:g}% stated probability'
                           if "probability_pct" in claim else "No explicit probability on record")
-            cards.append(
+            cards.append((claim["published_on"],
                 f'<article id="{code}" data-status="{status}" data-year="{year}" '
                 f'data-speaker="{escape(speaker)}" data-topics="{escape("|".join(tags))}">'
-                f'<header><span class="badge {status}">{status}</span> '
-                f'<span>{escape(claim["kind"])} · due {escape(claim["target_on"])}</span></header>'
-                f'<h2>{escape(claim["statement"])}</h2> '
-                f'<p class="byline">{escape(speaker)} · {escape(claim["published_on"])}</p> '
-                f'<p class="tags">{" · ".join(escape(tag) for tag in tags)}</p>'
+                f'<header><span>{escape(claim["kind"])}</span><span class="verdict {status}">{status}</span></header>'
                 f'<blockquote>{escape(claim["quote"])}</blockquote>'
+                f'<p class="byline"><strong>{escape(speaker)}</strong> · {escape(claim["speaker_type"])}</p>'
+                f'<p class="dates">Said {claim["published_on"]} <span>Due {claim["target_on"]}</span></p>'
+                f'<h3>{escape(claim["statement"])}</h3>'
+                f'<p class="tags">{" · ".join(escape(tag) for tag in tags)}</p>'
                 f'<p class="links">{link(claim["source_url"], "Original source")} · {link("#" + code, "Permalink")}</p>'
                 f'<details><summary>Resolution and evidence</summary>'
                 f'<p>{confidence}</p><p>{escape(claim["resolution_rule"])}</p>{details}</details></article>'
-            )
+            ))
     chart = "".join(
         f'<span class="{status}" style="flex:{counts[status]}"></span>'
         for status in STATUSES if counts[status]
@@ -77,21 +80,32 @@ def render(events):
 </head>
 <body>
 <main>
+<nav class="top" aria-label="Sections"><span>THE PUBLIC RECORD</span><div><a href="#speakers">Speakers</a><a href="#explore">Claims</a></div></nav>
 <section class="masthead">
-<p class="eyebrow">A PUBLIC PREDICTION ARCHIVE</p>
+<div>
+<p class="eyebrow">A public archive of technology predictions</p>
 <h1>Ledger of Record</h1>
-<p class="intro">What did people predict, and what happened? Browse dated claims, exact quotes, and evidence-linked outcomes across frontier technology.</p>
+<p class="intro">What did people say would happen, and what actually did? Read the original words, see when the claim was due, and follow the evidence behind each judgment.</p>
+</div>
+<aside class="snapshot" aria-label="Archive snapshot">
+<p class="eyebrow">Archive snapshot</p>
 <div class="stats">{stats}</div>
 <div class="chart" aria-hidden="true">{chart}</div>
 <ul class="legend" aria-label="Status breakdown">{legend}</ul>
-<p class="note">Selected claim versions, not a ranking. Pending means no judgment has been recorded.</p>
+<p class="note">A selected record, not a ranking. Pending means no judgment yet.</p>
+</aside>
 </section>
+<details class="speaker-index" id="speakers">
+<summary>Speaker index <span>{len(groups)} people and institutions</span></summary>
+<p class="note">Counts are for selected claim versions, not measures of forecasting skill.</p>
+<ul>{"".join(index)}</ul>
+</details>
 <section id="explore" aria-labelledby="explore-title">
 <div class="section-head"><h2 id="explore-title">Explore the ledger</h2>
 <p id="result-count" aria-live="polite">{len(cards)} shown</p></div>
 <form id="filter-form" hidden>{controls}<button type="reset">Clear</button></form>
 <p id="empty" hidden>No matching claims. Try clearing the filters.</p>
-<div class="cards">{"".join(cards)}</div>
+<div class="cards">{"".join(card for _, card in sorted(cards, key=lambda entry: entry[0], reverse=True))}</div>
 </section>
 </main>
 <script>{SCRIPT}</script>
@@ -101,51 +115,65 @@ def render(events):
 
 
 STYLE = """
-:root{color-scheme:light;--ink:#152438;--muted:#4c5d71;--line:#dbe3eb;--accent:#165d85;--paper:#f1f5f9;--surface:#fff}
+:root{color-scheme:light;--ink:#141414;--muted:#515151;--line:#c0bdad;--accent:#141414;--paper:#fffff8;--surface:#fff;--hover:#eeede4;--serif:Georgia,"Times New Roman",serif;--mono:ui-monospace,"Courier New",monospace;--true:#54785e;--partial:#8c6f36;--false:#9b554d;--pending:#777b72;--unresolvable:#726682}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#e8e6e0;--muted:#b8b4a8;--line:#615a54;--accent:#e8e6e0;--paper:#1a1816;--surface:#221f1d;--hover:#35302b;--true:#9bb69a;--partial:#cfb275;--false:#db9e94;--pending:#a7aea2;--unresolvable:#b9a7c5}}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}
-main{width:min(75rem,100% - 2.5rem);margin:2.5rem auto 4rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+main{width:min(74rem,100% - 4rem);margin:0 auto 5rem}
 a{color:var(--accent);text-underline-offset:.19em}
-.masthead{padding:clamp(1.25rem,4vw,3.5rem);border-radius:1.5rem;background:#10283e;color:#f6faff}
-.eyebrow{letter-spacing:.14em;font-size:.75rem;font-weight:750;color:#91d6df;margin:0}
-h1,h2,p{margin-top:0}
-h1{font-size:clamp(2.35rem,7vw,5rem);line-height:1.02;letter-spacing:-.055em;margin:.45rem 0 .95rem}
-.intro{max-width:62ch;color:#d1e1eb}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin:1.6rem 0 1.35rem}
-.stats div{display:grid;border:1px solid #456079;border-radius:.85rem;padding:.55rem .85rem}
-.stats strong{font-size:clamp(1.35rem,4vw,2.3rem);line-height:1.2}
-.stats span,.note{font-size:.86rem;color:#d1e1eb}
-.chart{height:.7rem;display:flex;gap:2px;overflow:hidden;border-radius:1rem;background:#35506a}
-.legend{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;list-style:none;padding:0;margin:.7rem 0 .8rem;font-size:.84rem}
-.dot{display:inline-block;width:.62rem;height:.62rem;border-radius:50%;margin-right:.35rem}
-.true{--swatch:#6ee7a8;--badge:#d5f6e2;--badge-text:#164e38}
-.partial{--swatch:#f5cd65;--badge:#fff0c4;--badge-text:#674209}
-.false{--swatch:#ff9696;--badge:#fee1e1;--badge-text:#7f2529}
-.pending{--swatch:#8abcdc;--badge:#dceefa;--badge-text:#214e6b}
-.unresolvable{--swatch:#c5b6ed;--badge:#ece5f8;--badge-text:#514475}
+a:hover,summary:hover,button:hover{background:var(--hover)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;border-bottom:1px solid var(--accent);padding:1rem 0;font:.8rem var(--mono)}
+.top span,.eyebrow{font:700 .73rem var(--mono);letter-spacing:.11em;color:var(--accent);text-transform:uppercase}
+.top div{display:flex;gap:1.35rem}
+.masthead{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:clamp(2rem,6vw,6rem);padding:clamp(2rem,5vw,5rem) 0;border-bottom:1px solid var(--line)}
+h1,h2,h3,p{margin-top:0}
+h1,h2,blockquote,.speaker-index summary{font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(3rem,6.8vw,6.4rem);line-height:.98;letter-spacing:-.063em;margin:.85rem 0 1.15rem}
+.intro{max-width:47ch;font-size:1.08rem;color:var(--muted);margin:0}
+.snapshot{border-top:2px solid var(--accent);padding-top:.85rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin:1rem 0}
+.stats div{display:grid;align-content:start}
+.stats strong{font:2.3rem/1.15 var(--serif)}
+.stats span,.note,.dates{font-size:.8rem;color:var(--muted)}
+.chart{height:.35rem;display:flex;gap:2px;overflow:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:.25rem .8rem;list-style:none;padding:0;margin:.7rem 0;font-size:.75rem}
+.dot{display:inline-block;width:.45rem;height:.45rem;border-radius:50%;margin-right:.32rem}
+.true{--swatch:var(--true)}
+.partial{--swatch:var(--partial)}
+.false{--swatch:var(--false)}
+.pending{--swatch:var(--pending)}
+.unresolvable{--swatch:var(--unresolvable)}
 .chart span,.dot{background:var(--swatch)}
 .note{margin-bottom:0}
+.speaker-index{padding:1rem 0;border-bottom:1px solid var(--line)}
+.speaker-index summary{font-size:1.3rem}
+.speaker-index summary span{font:normal .8rem system-ui,sans-serif;color:var(--muted);margin-left:.7rem}
+.speaker-index ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.6rem 1.5rem;padding:0;list-style:none}
+.speaker-index li{display:grid;border-top:1px solid var(--line);padding:.4rem 0}
+.speaker-index li span{font-size:.75rem;color:var(--muted)}
 .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:.65rem;margin-top:2rem}
-.section-head h2{font-size:1.55rem;letter-spacing:-.025em}
+.section-head h2{font-size:2.1rem;margin-bottom:.55rem;letter-spacing:-.035em}
 #result-count,.byline,.tags{color:var(--muted)}
-form{display:grid;grid-template-columns:minmax(12rem,1.6fr) repeat(4,minmax(0,1fr)) auto;gap:.65rem;align-items:end;padding:1rem;background:var(--surface);border:1px solid var(--line);border-radius:1rem;margin-bottom:1rem}
-label{display:grid;gap:.3rem;min-width:0;font-size:.82rem;font-weight:650}
-input,select,button{width:100%;min-height:2.55rem;padding:.45rem .6rem;border:1px solid #879bb0;border-radius:.55rem;background:white;color:var(--ink);font:inherit}
-button{cursor:pointer;color:var(--accent);font-size:.86rem;font-weight:700}
-:focus-visible{outline:3px solid #167394;outline-offset:2px}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
-article{background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:1.1rem 1.25rem;min-width:0;overflow-wrap:anywhere;scroll-margin-top:1rem}
-article:target{outline:3px solid #167394}
-article header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem;color:var(--muted);font-size:.78rem;margin-bottom:.7rem}
-article h2{font-size:1.19rem;line-height:1.3;margin:0 0 .4rem}
-.badge{background:var(--badge);color:var(--badge-text);border-radius:99px;padding:.2rem .62rem;text-transform:capitalize;font-weight:750}
-.byline,.tags,.links,details{font-size:.86rem;margin-bottom:.6rem}
-blockquote{margin:.75rem 0;padding:.45rem .75rem;border-left:3px solid #93bccc;background:#f5f8fb;white-space:pre-wrap}
-summary{cursor:pointer;color:var(--accent);font-weight:650}
+form{display:grid;grid-template-columns:minmax(12rem,1.6fr) repeat(4,minmax(0,1fr)) auto;gap:.6rem;align-items:end;padding:.35rem 0 1rem;margin-bottom:.8rem}
+label{display:grid;gap:.25rem;min-width:0;font-size:.76rem;font-weight:650}
+input,select,button{width:100%;min-height:2.55rem;padding:.4rem .55rem;border:1px solid var(--line);border-radius:0;background:var(--surface);color:var(--ink);font:inherit}
+button{cursor:pointer;color:var(--accent);font-size:.8rem}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem;align-items:start}
+article{background:var(--surface);border:1px solid var(--line);border-top:2px solid var(--accent);padding:clamp(1rem,2.5vw,2rem);min-width:0;overflow-wrap:anywhere;scroll-margin-top:1rem}
+article:target{outline:2px solid var(--accent);outline-offset:3px}
+article header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem;color:var(--muted);font:.72rem var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.verdict::before{content:"";display:inline-block;width:.48rem;height:.48rem;background:var(--swatch);border-radius:50%;margin-right:.4rem}
+article h3{font-size:1rem;line-height:1.4;margin:.85rem 0 .4rem}
+.byline,.tags,.links,article details{font-size:.81rem;margin-bottom:.55rem}
+.dates span{margin-left:.65rem}
+blockquote{font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.32;margin:1rem 0 .85rem;padding-left:.85rem;border-left:1px solid var(--line);white-space:pre-wrap}
+summary{cursor:pointer;color:var(--accent)}
 details p{margin:.5rem 0 0}
 @media(max-width:60rem){form{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:40rem){main{width:calc(100% - 1.25rem);margin:1rem auto 2rem}.cards{grid-template-columns:1fr}form{grid-template-columns:repeat(2,minmax(0,1fr))}.search{grid-column:1/-1}.stats div{padding:.45rem}.stats span{font-size:.75rem}}
+@media(max-width:43rem){main{width:calc(100% - 2rem)}.masthead,.cards{grid-template-columns:1fr}.masthead{gap:1.5rem}.top div{gap:.85rem}form{grid-template-columns:repeat(3,minmax(0,1fr))}.search{grid-column:span 2}}
+@media(max-width:26rem){form{grid-template-columns:repeat(2,minmax(0,1fr))}.search{grid-column:1/-1}}
 """
 
 
@@ -154,10 +182,12 @@ const form = document.querySelector('#filter-form');
 const cards = [...document.querySelectorAll('article')];
 const filters = ['speaker', 'topic', 'status', 'year'];
 const search = document.querySelector('#search');
-const entries = cards.map(card => [card, (card.textContent + ' ' + card.dataset.topics).toLowerCase()]);
+const entries = cards.map(card => [card, [
+    card.dataset.speaker, card.dataset.topics, ...[...card.children].map(child => child.textContent),
+].join(' ').toLowerCase()]);
 function apply() {
     const criteria = filters.map(name => [name, document.getElementById(name).value]);
-    const terms = search.value.trim().toLowerCase().split(/\\s+/).filter(Boolean);
+    const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     let shown = 0;
     for (const [card, content] of entries) {
         const matched = criteria.every(([name, value]) => !value ||
@@ -174,6 +204,7 @@ form.addEventListener('input', apply);
 form.addEventListener('reset', () => queueMicrotask(apply));
 window.addEventListener('hashchange', () => {
     const card = document.getElementById(location.hash.slice(1));
+    if (card?.matches('.speaker-index')) card.open = true;
     if (card?.matches('article[hidden]')) {
         form.reset();
         apply();

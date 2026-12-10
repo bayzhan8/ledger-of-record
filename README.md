@@ -1,10 +1,18 @@
 # Ledger of Record
 
-What did someone predict, when did they say it, and what happened? Keep the exact words and a public link, then append an evidence-linked judgment when the target date passes. If a prediction or judgment needs correcting, preserve the earlier version. [Balaji's proposal and its limits](docs/balaji-accountability.md) explain the inspiration.
+Predictions about technology are easy to make and hard to revisit. This ledger keeps the original words, the date and deadline, and the evidence for what happened. It covers AI, startups, compute, operations research, energy, and other frontier technologies.
 
 Browse the ledger directly on GitHub: [overview](views/README.md), [by speaker](views/by-speaker.md), [by topic](views/by-topic.md), [by status](views/by-status.md), [upcoming and unresolved](views/upcoming.md), or [by year](views/by-year.md).
 
-Open the [live HTML timeline](https://bayzhan8.github.io/ledger-of-record/) after GitHub Pages is configured, or download [timeline.html](timeline.html) for offline use. The [raw JSONL events](data/events.jsonl), [source registry](data/source-registry.csv), and [collection notes](docs/collection.md) are also available.
+Open the [HTML reader](https://bayzhan8.github.io/ledger-of-record/) after Pages is configured, or download [timeline.html](timeline.html) for offline use. The [raw event log](data/events.jsonl), [source registry](data/source-registry.csv), and [collection notes](docs/collection.md) are public.
+
+## How to read a claim
+
+Start with the **quote and source**. The statement below it says what the editor understood to be testable; the **resolution rule** says what evidence to look for. The target date is not the recording date. A **forecast** is an expectation, a **target** is an intended milestone, and a **projection** depends on a defined method or scenario. We record a probability only when the speaker gives one.
+
+After the target day ends in UTC, an editor can append a judgment with a link and a reason. **True** means the evidence supports the claim under its rule; **false** means it contradicts it; **partial** means only part held. **Unresolvable** means a documented obstacle prevents a verdict. **Pending** means no judgment has been recorded, even if the date has passed. Corrections are appended, not substituted.
+
+This is a selected, partly retrospective archive. It cannot rank speakers or measure their overall accuracy. A hash protects against undetected edits within a checked history; it does not prove authorship or truth. [The note on Balaji Srinivasan's proposal](docs/balaji-accountability.md) explains the distinction.
 
 ## Run locally
 
@@ -22,9 +30,9 @@ Open the generated HTML locally. Use one writer at a time. `verify` checks forma
 
 After appending events, regenerate both the HTML timeline and Markdown views. To publish the HTML, a repository maintainer selects **Settings → Pages → Build and deployment → Source → GitHub Actions**. The Pages workflow deploys the checked-in timeline from `main`; it can also be dispatched manually from `main`.
 
-## Editorial rules
+## Contribute
 
-- Collect only attributable, dated, testable public statements. Keep the short exact excerpt and original URL; no bulk transcripts, paywall bypass, or scraped private material. Keep raw working material in ignored `archive-data/`.
+- Start with a signed or bylined essay, original interview transcript, technical roadmap, or statistical release. Choose a concrete claim with an attributable speaker and a testable outcome. A source can be worth following without having made a claim that belongs here. Keep a short exact excerpt and the original URL; no bulk transcripts, paywall bypass, or private material. Keep raw working material in ignored `archive-data/`.
 - Use the actual publication date and write down how the outcome can be checked. Document inferred target dates and preserve conditions. Separate predictions, targets, and projections. Don't infer private motives.
 - A probability is optional and must be explicitly stated by the speaker for the claim. Other percentages and extraction confidence are not probabilities. Read the source and judgment evidence before appending. If the evidence is missing, leave the claim pending; if permanent ambiguity prevents a verdict, document why.
 - No prediction-market sources, money, tokens, or single-number speaker rankings. This is a retrospective, selective record, not an estimate of anyone's forecasting skill.
