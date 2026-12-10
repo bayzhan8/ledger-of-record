@@ -87,3 +87,16 @@ def test_published_ledger_and_timeline_agree():
     speakers = by_speaker(events)
     assert any(judgment is None for claims in speakers.values() for _, _, judgment, _ in claims)
     assert (root / "timeline.html").read_text(encoding="utf-8") == render(events)
+
+
+def test_render_refuses_to_overwrite_input_ledger(tmp_path, capsys):
+    path = tmp_path / "events.jsonl"
+    append(path, [("claim", CLAIM)], recorded_at=STAMP)
+    original = path.read_bytes()
+    alias = tmp_path / "alias.html"
+    alias.hardlink_to(path)
+    for output in (path, alias):
+        with pytest.raises(SystemExit, match="2"):
+            main(["--ledger", str(path), "render", str(output)])
+        assert "Render output must not overwrite the input ledger" in capsys.readouterr().err
+        assert path.read_bytes() == original

@@ -38,6 +38,8 @@ def main(argv=None):
         elif args.command == "speakers":
             print(json.dumps(by_speaker(events), ensure_ascii=False, indent=2))
         else:
+            if args.output.exists() and args.output.samefile(args.ledger):
+                raise ValueError("Render output must not overwrite the input ledger")
             args.output.write_text(render(events), encoding="utf-8")
             print(args.output)
         return 0
