@@ -111,7 +111,8 @@ def check(events):
 
 
 def read(path):
-    return [json.loads(line) for line in Path(path).read_text(encoding="utf-8").splitlines() if line.strip()]
+    with Path(path).open(encoding="utf-8", newline="\n") as stream:
+        return [json.loads(line) for line in stream if line.strip()]
 
 
 def append(path, drafts, *, recorded_at=None):

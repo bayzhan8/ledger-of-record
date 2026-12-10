@@ -27,6 +27,13 @@ def test_append_retry_hashes_and_mutation(tmp_path):
         check(events)
 
 
+def test_read_preserves_unicode_line_separators_in_quotes(tmp_path):
+    path = tmp_path / "events.jsonl"
+    claim = {**CLAIM, "quote": "I give it a 60% chance.\u2028New line.\u2029New paragraph."}
+    events = append(path, [("claim", claim)], recorded_at=STAMP)
+    assert read(path) == events
+
+
 def test_claim_revision_preserves_original_judgment(tmp_path):
     path = tmp_path / "events.jsonl"
     item, = append(path, [("claim", CLAIM)], recorded_at=STAMP)
