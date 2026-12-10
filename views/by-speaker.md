@@ -5,7 +5,7 @@
 
 Find the record for a person or institution. These are selected claims, not a scorecard.
 
-**221 claim versions** · True 31 · Partial 10 · False 4 · Pending 175 · Unresolvable 1
+**231 claim versions** · True 31 · Partial 11 · False 4 · Pending 184 · Unresolvable 1
 
 ## Adrian Radu (1)
 
@@ -809,7 +809,7 @@ Connie Chan · 2022-12-15 · target 2023-12-31 · forecast · **True** · [Perma
 
 </details>
 
-## Dario Amodei (2)
+## Dario Amodei (3)
 
 <a name="28b6bf8418b4d0f95b7fdf3946b74166f75f0a02779d435fa34301290ac120cd"></a>
 
@@ -825,6 +825,23 @@ Dario Amodei · 2026-06-10 · target 2028-06-10 · forecast · **Pending** · [P
 <a href="https://darioamodei.com/post/policy-on-the-ai-exponential">Original source</a>
 
 **Resolution rule:** Assess the stated scaling premise, then seek independent evidence of AI systems performing expert&#45;level science and engineering across disciplines at scale&#46; Vendor labels are not enough&#46;
+
+</details>
+
+<a name="17ae5f89340480469d39078713954151ce437448192f9521d22d579c2b9fcaeb"></a>
+
+### Amodei gives an early scenario in which powerful AI arrives within two years, not a firm deadline&#46;
+
+Dario Amodei · 2026-01-26 · target 2028-01-26 · forecast · **Pending** · [Permalink](#17ae5f89340480469d39078713954151ce437448192f9521d22d579c2b9fcaeb)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> As I wrote in Machines of Loving Grace, powerful AI could be as little as 1–2 years away, although it could also be considerably further out&#46;
+
+<a href="https://darioamodei.com/essay/the-adolescence-of-technology">Original source</a>
+
+**Resolution rule:** Check for independently documented super&#45;expert performance across most relevant fields, multi&#45;day autonomous work and competent use of the digital interfaces specified in the essay; if absent, only the early scenario did not materialize&#46;
 
 </details>
 
@@ -845,7 +862,7 @@ Dario Amodei · 2024-10-31 · target 2026-12-31 · forecast · **Pending** · [P
 
 </details>
 
-## David Cahn (5)
+## David Cahn (6)
 
 <a name="7dc1da6329a5ec5f99584eb61fcd71b9da3a4ca7832742712570e2bc28e33dd1"></a>
 
@@ -929,6 +946,23 @@ David Cahn · 2025-12-03 · target 2026-12-31 · forecast · **Pending** · [Per
 <a href="https://sequoiacap.com/article/ai-in-2026-the-tale-of-two-ais">Original source</a>
 
 **Resolution rule:** Compare dated AGI predictions outside Bay Area technology firms with the same institutions or speakers in 2025; look for actual timeline revisions, not isolated new quotes&#46;
+
+</details>
+
+<a name="cd220e6b21a35523a68dfeeb947543127324db773a0c27ad054d4023260921d7"></a>
+
+### Cahn expects the compute cost curve to improve AI application companies’ margins through 2030&#46;
+
+David Cahn · 2025-12-03 · target 2030-12-31 · forecast · **Pending** · [Permalink](#cd220e6b21a35523a68dfeeb947543127324db773a0c27ad054d4023260921d7)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> AI app companies are also riding a compute cost curve that should drive incremental margin improvement, especially as new data centers come online between now and 2030&#46;
+
+<a href="https://sequoiacap.com/article/ai-in-2026-the-tale-of-two-ais">Original source</a>
+
+**Resolution rule:** Track comparable gross margins at a cohort of AI application companies alongside inflation&#45;adjusted inference costs; look for disclosed contributions from unit compute costs rather than price increases alone&#46;
 
 </details>
 
@@ -2476,6 +2510,25 @@ James Gwertzman · 2022-12-15 · target 2023-12-31 · forecast · **Pending** ·
 
 </details>
 
+## Jennifer Li (1)
+
+<a name="32809b5d1c82b2fa3b14030c932850689c52a3414bfdb322b7c5d638e67e5911"></a>
+
+### Li expects startups tackling messy multimodal inputs to become important suppliers of enterprise AI infrastructure&#46;
+
+Jennifer Li · 2025-12-09 · target 2026-12-31 · forecast · **Pending** · [Permalink](#32809b5d1c82b2fa3b14030c932850689c52a3414bfdb322b7c5d638e67e5911)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Startups that build the platform that extracts structure from documents, images, and videos; reconciles conflicts; repairs pipelines; or keeps data fresh and retrievable hold the key to the kingdom of enterprise knowledge and process&#46;
+
+<a href="https://a16z.com/newsletter/big-ideas-2026-part-1/">Original source</a>
+
+**Resolution rule:** Check for adoption of independent products across multiple enterprises that convert mixed&#45;format inputs or keep them fresh for consequential downstream AI workflows&#46;
+
+</details>
+
 ## Jensen Huang (1)
 
 <a name="50d9aa1858e072ae1ed3e2851c3c97cd5700de9a941ee57314d6917fb40c2b93"></a>
@@ -2568,6 +2621,25 @@ Julie Yoo · 2024-11-15 · target 2025-12-31 · forecast · **Partial** · [Perm
 **Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
 
 <a href="https://www.northwell.edu/news/the-latest/ambient-ai-tech-abridge-to-ease-clinician-note-taking">Evidence</a> · Northwell selected and began rolling out specialist AI for documentation; this does not establish broader staffing substitution&#46; — agent (partial)
+
+</details>
+
+## Justine Moore (1)
+
+<a name="cf448c7b1506b7c5808b8d0d1ea62eb62c1f152bd040b9a5dd20548ae127b1fb"></a>
+
+### Moore expects distinct AI creation products to gain durable adoption across amateur and professional use cases in 2026&#46;
+
+Justine Moore · 2025-12-09 · target 2026-12-31 · forecast · **Pending** · [Permalink](#cf448c7b1506b7c5808b8d0d1ea62eb62c1f152bd040b9a5dd20548ae127b1fb)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Content creation is one of the killer use cases of AI, and I expect we’ll see multiple successful products across use cases and types of customers from meme makers to Hollywood directors&#46;
+
+<a href="https://a16z.com/newsletter/big-ideas-2026-part-1/">Original source</a>
+
+**Resolution rule:** Require multiple named tools with sustained use in released work and evidence of both consumer and professional adoption; a viral demo alone is insufficient&#46;
 
 </details>
 
@@ -2708,6 +2780,25 @@ Mark Zuckerberg · 2024-09-18 · target 2024-12-31 · target · **True** · [Per
 
 </details>
 
+## Martin Casado (1)
+
+<a name="ba416ba22c31037ff514fb339d7a1ba1dfa83cc922e1c42680029bf1c345a2c0"></a>
+
+### Casado expects continued AI progress rather than a discontinuous change in what computers or software can do&#46;
+
+Martin Casado · 2024-06-28 · target 2027-06-28 · forecast · **Pending** · [Permalink](#ba416ba22c31037ff514fb339d7a1ba1dfa83cc922e1c42680029bf1c345a2c0)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> But I don't think that there's any step change or it changes the nature of computers or software in ways that we haven't seen before&#46;
+
+<a href="https://www.cognitiverevolution.ai/ai-safety-regulations-prudent-or-paranoid-with-a16zs-martin-casado/">Original source</a>
+
+**Resolution rule:** Check for a reproducible discontinuity in broad AI capabilities by the deadline&#46; Require evidence of a new class of general computational work, not simply rapid improvement or a jump on one benchmark&#46;
+
+</details>
+
 ## Meta (3)
 
 <a name="cf5047746723b82433248e21ffadd273a96b3c17d9afa33875a75200ee1d0021"></a>
@@ -2779,6 +2870,42 @@ METR · 2025-03-19 · target 2029-03-19 · projection · **Pending** · [Permali
 <a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/">Original source</a>
 
 **Resolution rule:** Compare METR's comparable human&#45;duration task suite or matched successor; report conditional status and coverage separately from proxy gains&#46;
+
+</details>
+
+## Michael Mignano (2)
+
+<a name="3314cc000a689127afcf7edb1a90ec3f57b1d2e7525c57ce42be384e7973f085"></a>
+
+### Mignano expects a market for software that helps managers monitor and assess fleets of AI agents&#46;
+
+Michael Mignano · 2025-04-17 · target 2027-04-17 · forecast · **Pending** · [Permalink](#3314cc000a689127afcf7edb1a90ec3f57b1d2e7525c57ce42be384e7973f085)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> And so I think this job, the sort of agent manager, is going to be extremely complicated and I think that there are going to be lots of tools and perhaps even markets spun up around this exact workflow&#46;
+
+<a href="https://exa.ai/library/podcast/6vq98gwgkp3/episode/ggrgmnrvdn8">Original source</a>
+
+**Resolution rule:** Look for multiple distinct vendors selling to production customers whose managers use the tools to inspect work and measure agent performance&#46; A separate job title is not required&#46;
+
+</details>
+
+<a name="97bf953302753bad2a81a93ddb5cf239f818ec981d5087347e1973eed8566521"></a>
+
+### Mignano expects agents to expand the addressable software market rather than shrinking it through commoditization&#46;
+
+Michael Mignano · 2025-04-17 · target 2028-04-17 · forecast · **Pending** · [Permalink](#97bf953302753bad2a81a93ddb5cf239f818ec981d5087347e1973eed8566521)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> I kinda feel like we're gonna see market expansion&#46;
+
+<a href="https://exa.ai/library/podcast/6vq98gwgkp3/episode/ggrgmnrvdn8">Original source</a>
+
+**Resolution rule:** Compare global application&#45;software spending including paid agents versus 2025 in inflation&#45;adjusted terms; look for paid software adoption in previously unserved workflows rather than counting reclassification or higher prices alone&#46;
 
 </details>
 
@@ -3398,7 +3525,7 @@ Orbit Fab · 2025-12-18 · target 2027-03-31 · target · **Pending** · [Permal
 
 </details>
 
-## Pat Grady and Sonya Huang (4)
+## Pat Grady and Sonya Huang (5)
 
 <a name="80f63770ff48ecaf3cba051735e7821ff7a13c42cc52da066d84821468dd4991"></a>
 
@@ -3468,7 +3595,24 @@ Pat Grady and Sonya Huang · 2026-01-14 · target 2027-12-31 · forecast · **Pe
 
 </details>
 
-## Paul Graham (2)
+<a name="32a75e8f46f5148bd0775a706fb35e3ef6d6f4f0a065535236fd3d0a204a975c"></a>
+
+### The authors expect AI apps to perform work, not just converse, in multiple professional domains by the end of 2027&#46;
+
+Pat Grady and Sonya Huang · 2026-01-14 · target 2027-12-31 · forecast · **Pending** · [Permalink](#32a75e8f46f5148bd0775a706fb35e3ef6d6f4f0a065535236fd3d0a204a975c)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> The AI applications of 2026 and 2027 will be doers&#46;
+
+<a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
+
+**Resolution rule:** Require paid production workflows in multiple named professions where agents independently complete consequential steps and act on external systems, beyond drafting text for a person&#46;
+
+</details>
+
+## Paul Graham (3)
 
 <a name="66d1f193406f1d862a89e191f61fae6c8e173c6517ae806382fcbc761159f6e5"></a>
 
@@ -3484,6 +3628,25 @@ Paul Graham · 2024-10-31 · target 2044-10-31 · forecast · **Pending** · [Pe
 <a href="https://www.paulgraham.com/writes.html">Original source</a>
 
 **Resolution rule:** Compare representative unaided adult writing assessments over time, using proficiency at planning and composing a coherent original argument rather than literacy or AI&#45;assisted output&#46; If comparable assessments are absent, do not infer the outcome from AI adoption&#46;
+
+</details>
+
+<a name="f64930934827aefdade51d9fd3f6fcb117694d2b852a0f0e385ce9efa3c5c7e7"></a>
+
+### Graham expects traditional venture funds to face simultaneous pressure from excess capital, cheaper startups, new early&#45;stage competitors and a constrained exit market&#46;
+
+Paul Graham · 2005-11-30 · target 2008-11-30 · forecast · **Partial** · [Permalink](#f64930934827aefdade51d9fd3f6fcb117694d2b852a0f0e385ce9efa3c5c7e7)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> In the next few years, venture capital funds will find themselves squeezed from four directions&#46;
+
+<a href="https://www.paulgraham.com/vcsqueeze.html">Original source</a>
+
+**Resolution rule:** Look for contemporaneous evidence for each stated pressure; distinguish shrinking fund formation and exits from evidence about startup capital needs or seed competition&#46;
+
+<a href="https://venturebeat.com/business/venture-fundraising-going-going-gone/">Evidence</a> · NVCA and Thomson Reuters figures showed a steep drop in Q4 2008 fundraising and a three&#45;to&#45;one ratio of follow&#45;on to new funds&#46; The report documents pressure on traditional funds but attributes the abrupt fall to the financial crash and does not isolate all four mechanisms through November&#46; — Ledger editor (partial)
 
 </details>
 
@@ -3543,6 +3706,25 @@ Peter Thiel · 2017-10-26 · target 2027-10-26 · forecast · **Pending** · [Pe
 <a href="https://www.cnbc.com/make-it/2017/10/26/peter-thiel-silicon-valleys-monopoly-on-tech-companies-is-over.html">Original source</a>
 
 **Resolution rule:** Compare Silicon Valley's share of new large technology companies in matched ten&#45;year cohorts using stable metro boundaries and a consistent inflation&#45;adjusted revenue or market&#45;value threshold&#46;
+
+</details>
+
+## Ryan McEntush (1)
+
+<a name="5490f754fb83f1e8e9bff2cf646230dba3f9082dabcc4964a44301516323a3dd"></a>
+
+### McEntush expects industrial change to extend to the controls and power electronics inside machines, not only factory workflows&#46;
+
+Ryan McEntush · 2025-12-10 · target 2026-12-31 · forecast · **Pending** · [Permalink](#5490f754fb83f1e8e9bff2cf646230dba3f9082dabcc4964a44301516323a3dd)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> The next industrial revolution won’t just happen in factories, but inside the machines that power them&#46;
+
+<a href="https://a16z.com/newsletter/big-ideas-2026-part-2/">Original source</a>
+
+**Resolution rule:** Look for deployment in multiple classes of industrial equipment where software controls electrified machinery and changes what the equipment can do; dashboard add&#45;ons do not count&#46;
 
 </details>
 

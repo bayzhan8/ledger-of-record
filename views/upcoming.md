@@ -5,9 +5,9 @@
 
 Pending claims, earliest target first. Past targets remain here until there is a judgment.
 
-**221 claim versions** · True 31 · Partial 10 · False 4 · Pending 175 · Unresolvable 1
+**231 claim versions** · True 31 · Partial 11 · False 4 · Pending 184 · Unresolvable 1
 
-## Pending (175)
+## Pending (184)
 
 <a name="72df2427768374727b47580a6d24e5d84511d3351ea8e52512245537a7ca0128"></a>
 
@@ -386,6 +386,23 @@ David Cahn · 2025-12-03 · target 2026-12-31 · forecast · **Pending** · [Per
 
 </details>
 
+<a name="32809b5d1c82b2fa3b14030c932850689c52a3414bfdb322b7c5d638e67e5911"></a>
+
+### Li expects startups tackling messy multimodal inputs to become important suppliers of enterprise AI infrastructure&#46;
+
+Jennifer Li · 2025-12-09 · target 2026-12-31 · forecast · **Pending** · [Permalink](#32809b5d1c82b2fa3b14030c932850689c52a3414bfdb322b7c5d638e67e5911)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Startups that build the platform that extracts structure from documents, images, and videos; reconciles conflicts; repairs pipelines; or keeps data fresh and retrievable hold the key to the kingdom of enterprise knowledge and process&#46;
+
+<a href="https://a16z.com/newsletter/big-ideas-2026-part-1/">Original source</a>
+
+**Resolution rule:** Check for adoption of independent products across multiple enterprises that convert mixed&#45;format inputs or keep them fresh for consequential downstream AI workflows&#46;
+
+</details>
+
 <a name="648a6fda27011c95bc234f3229b0e76eda251960dd51e04d5c438bfd0bb7f6c4"></a>
 
 ### Li expects interactive AI video experiences rather than only one&#45;way generated clips in 2026&#46;
@@ -417,6 +434,23 @@ Alex Immerman · 2025-12-09 · target 2026-12-31 · forecast · **Pending** · [
 <a href="https://a16z.com/newsletter/big-ideas-2026-part-1/">Original source</a>
 
 **Resolution rule:** Check whether vertical AI tools are used in production by both sides of a cross&#45;organization workflow, such as service provider and customer; shared access within one team alone is insufficient&#46;
+
+</details>
+
+<a name="cf448c7b1506b7c5808b8d0d1ea62eb62c1f152bd040b9a5dd20548ae127b1fb"></a>
+
+### Moore expects distinct AI creation products to gain durable adoption across amateur and professional use cases in 2026&#46;
+
+Justine Moore · 2025-12-09 · target 2026-12-31 · forecast · **Pending** · [Permalink](#cf448c7b1506b7c5808b8d0d1ea62eb62c1f152bd040b9a5dd20548ae127b1fb)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Content creation is one of the killer use cases of AI, and I expect we’ll see multiple successful products across use cases and types of customers from meme makers to Hollywood directors&#46;
+
+<a href="https://a16z.com/newsletter/big-ideas-2026-part-1/">Original source</a>
+
+**Resolution rule:** Require multiple named tools with sustained use in released work and evidence of both consumer and professional adoption; a viral demo alone is insufficient&#46;
 
 </details>
 
@@ -485,6 +519,23 @@ Waymo · 2025-12-10 · target 2026-12-31 · target · **Pending** · [Permalink]
 <a href="https://waymo.com/blog/2025/12/2025-year-in-review/">Original source</a>
 
 **Resolution rule:** Check Waymo's dated reporting for a week with at least one million fully autonomous rides&#46;
+
+</details>
+
+<a name="5490f754fb83f1e8e9bff2cf646230dba3f9082dabcc4964a44301516323a3dd"></a>
+
+### McEntush expects industrial change to extend to the controls and power electronics inside machines, not only factory workflows&#46;
+
+Ryan McEntush · 2025-12-10 · target 2026-12-31 · forecast · **Pending** · [Permalink](#5490f754fb83f1e8e9bff2cf646230dba3f9082dabcc4964a44301516323a3dd)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> The next industrial revolution won’t just happen in factories, but inside the machines that power them&#46;
+
+<a href="https://a16z.com/newsletter/big-ideas-2026-part-2/">Original source</a>
+
+**Resolution rule:** Look for deployment in multiple classes of industrial equipment where software controls electrified machinery and changes what the equipment can do; dashboard add&#45;ons do not count&#46;
 
 </details>
 
@@ -851,6 +902,40 @@ Meta · 2026-03-11 · target 2027-03-31 · target · **Pending** · [Permalink](
 
 </details>
 
+<a name="3314cc000a689127afcf7edb1a90ec3f57b1d2e7525c57ce42be384e7973f085"></a>
+
+### Mignano expects a market for software that helps managers monitor and assess fleets of AI agents&#46;
+
+Michael Mignano · 2025-04-17 · target 2027-04-17 · forecast · **Pending** · [Permalink](#3314cc000a689127afcf7edb1a90ec3f57b1d2e7525c57ce42be384e7973f085)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> And so I think this job, the sort of agent manager, is going to be extremely complicated and I think that there are going to be lots of tools and perhaps even markets spun up around this exact workflow&#46;
+
+<a href="https://exa.ai/library/podcast/6vq98gwgkp3/episode/ggrgmnrvdn8">Original source</a>
+
+**Resolution rule:** Look for multiple distinct vendors selling to production customers whose managers use the tools to inspect work and measure agent performance&#46; A separate job title is not required&#46;
+
+</details>
+
+<a name="ba416ba22c31037ff514fb339d7a1ba1dfa83cc922e1c42680029bf1c345a2c0"></a>
+
+### Casado expects continued AI progress rather than a discontinuous change in what computers or software can do&#46;
+
+Martin Casado · 2024-06-28 · target 2027-06-28 · forecast · **Pending** · [Permalink](#ba416ba22c31037ff514fb339d7a1ba1dfa83cc922e1c42680029bf1c345a2c0)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> But I don't think that there's any step change or it changes the nature of computers or software in ways that we haven't seen before&#46;
+
+<a href="https://www.cognitiverevolution.ai/ai-safety-regulations-prudent-or-paranoid-with-a16zs-martin-casado/">Original source</a>
+
+**Resolution rule:** Check for a reproducible discontinuity in broad AI capabilities by the deadline&#46; Require evidence of a new class of general computational work, not simply rapid improvement or a jump on one benchmark&#46;
+
+</details>
+
 <a name="b92114f9fcbee2492be93583212cf0a8bb21b8340b876a316720f8ebb7d78164"></a>
 <a name="86aab817862b29f9a615848c81e26e4a93b3ab23388935925462dbaa1a9194b5"></a>
 
@@ -1074,6 +1159,23 @@ AMD · 2026-01-05 · target 2027-12-31 · target · **Pending** · [Permalink](#
 <a href="https://ir.amd.com/news-events/press-releases/detail/1272/amd-and-its-partners-share-their-vision-for-ai-everywhere-for-everyone-at-ces-2026">Original source</a>
 
 **Resolution rule:** Check a dated product launch and customer availability; a roadmap slide alone is not a launch&#46;
+
+</details>
+
+<a name="32a75e8f46f5148bd0775a706fb35e3ef6d6f4f0a065535236fd3d0a204a975c"></a>
+
+### The authors expect AI apps to perform work, not just converse, in multiple professional domains by the end of 2027&#46;
+
+Pat Grady and Sonya Huang · 2026-01-14 · target 2027-12-31 · forecast · **Pending** · [Permalink](#32a75e8f46f5148bd0775a706fb35e3ef6d6f4f0a065535236fd3d0a204a975c)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> The AI applications of 2026 and 2027 will be doers&#46;
+
+<a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
+
+**Resolution rule:** Require paid production workflows in multiple named professions where agents independently complete consequential steps and act on external systems, beyond drafting text for a person&#46;
 
 </details>
 
@@ -1383,6 +1485,40 @@ EIA · 2026-12-08 · target 2027-12-31 · projection · **Pending** · [Permalin
 <a href="https://www.eia.gov/pressroom/releases/press595.php">Original source</a>
 
 **Resolution rule:** Check EIA's annual gross LNG exports converted to average Bcf per day; round to the nearest whole Bcf/day&#46;
+
+</details>
+
+<a name="17ae5f89340480469d39078713954151ce437448192f9521d22d579c2b9fcaeb"></a>
+
+### Amodei gives an early scenario in which powerful AI arrives within two years, not a firm deadline&#46;
+
+Dario Amodei · 2026-01-26 · target 2028-01-26 · forecast · **Pending** · [Permalink](#17ae5f89340480469d39078713954151ce437448192f9521d22d579c2b9fcaeb)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> As I wrote in Machines of Loving Grace, powerful AI could be as little as 1–2 years away, although it could also be considerably further out&#46;
+
+<a href="https://darioamodei.com/essay/the-adolescence-of-technology">Original source</a>
+
+**Resolution rule:** Check for independently documented super&#45;expert performance across most relevant fields, multi&#45;day autonomous work and competent use of the digital interfaces specified in the essay; if absent, only the early scenario did not materialize&#46;
+
+</details>
+
+<a name="97bf953302753bad2a81a93ddb5cf239f818ec981d5087347e1973eed8566521"></a>
+
+### Mignano expects agents to expand the addressable software market rather than shrinking it through commoditization&#46;
+
+Michael Mignano · 2025-04-17 · target 2028-04-17 · forecast · **Pending** · [Permalink](#97bf953302753bad2a81a93ddb5cf239f818ec981d5087347e1973eed8566521)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> I kinda feel like we're gonna see market expansion&#46;
+
+<a href="https://exa.ai/library/podcast/6vq98gwgkp3/episode/ggrgmnrvdn8">Original source</a>
+
+**Resolution rule:** Compare global application&#45;software spending including paid agents versus 2025 in inflation&#45;adjusted terms; look for paid software adoption in previously unserved workflows rather than counting reclassification or higher prices alone&#46;
 
 </details>
 
@@ -2055,6 +2191,23 @@ David George and Santiago Rodriguez · 2025-09-08 · target 2030-12-31 · foreca
 <a href="https://a16z.com/ai-will-supercharge-modelbusters/">Original source</a>
 
 **Resolution rule:** Use disclosed capex and transparent aggregate estimates of investment specifically allocated to AI compute infrastructure; do not count total enterprise AI spending or double&#45;count equipment sales and customer capex&#46;
+
+</details>
+
+<a name="cd220e6b21a35523a68dfeeb947543127324db773a0c27ad054d4023260921d7"></a>
+
+### Cahn expects the compute cost curve to improve AI application companies’ margins through 2030&#46;
+
+David Cahn · 2025-12-03 · target 2030-12-31 · forecast · **Pending** · [Permalink](#cd220e6b21a35523a68dfeeb947543127324db773a0c27ad054d4023260921d7)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> AI app companies are also riding a compute cost curve that should drive incremental margin improvement, especially as new data centers come online between now and 2030&#46;
+
+<a href="https://sequoiacap.com/article/ai-in-2026-the-tale-of-two-ais">Original source</a>
+
+**Resolution rule:** Track comparable gross margins at a cohort of AI application companies alongside inflation&#45;adjusted inference costs; look for disclosed contributions from unit compute costs rather than price increases alone&#46;
 
 </details>
 
