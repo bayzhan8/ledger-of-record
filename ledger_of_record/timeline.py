@@ -138,7 +138,8 @@ a:hover,summary:hover,button:hover{background:var(--hover)}
 .top div{display:flex;gap:1.35rem}
 .masthead{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:clamp(2rem,6vw,6rem);padding:clamp(2rem,5vw,5rem) 0;border-bottom:1px solid var(--line)}
 h1,h2,h3,p{margin-top:0}
-h1,h2,blockquote,.speaker-index summary{font-family:var(--serif);font-weight:400}
+h1,h2,h3,.speaker-index summary{font-family:var(--mono)}
+h1,h2,blockquote,.speaker-index summary{font-weight:400}
 h1{font-size:clamp(3rem,6.8vw,6.4rem);line-height:.98;letter-spacing:-.063em;margin:.85rem 0 1.15rem}
 .intro{max-width:47ch;font-size:1.08rem;color:var(--muted);margin:0}
 .snapshot{border-top:2px solid var(--accent);padding-top:.85rem}
@@ -180,7 +181,7 @@ article header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4r
 article h3{font-size:1rem;line-height:1.4;margin:.85rem 0 .4rem}
 .byline,.tags,.links,article details{font-size:.81rem;margin-bottom:.55rem}
 .dates span{margin-left:.65rem}
-blockquote{font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.32;margin:1rem 0 .85rem;padding-left:.85rem;border-left:1px solid var(--line);white-space:pre-wrap}
+blockquote{font-family:var(--serif);font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.32;margin:1rem 0 .85rem;padding-left:.85rem;border-left:1px solid var(--line);white-space:pre-wrap}
 summary{cursor:pointer;color:var(--accent)}
 details p{margin:.5rem 0 0}
 @media(max-width:60rem){form{grid-template-columns:repeat(3,minmax(0,1fr))}}

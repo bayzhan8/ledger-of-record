@@ -138,6 +138,10 @@ def test_published_ledger_and_timeline_agree():
         assert (root / "views" / name).read_text(encoding="utf-8") == body
 
 
+def test_timeline_uses_monospace_headings():
+    assert 'h1,h2,h3,.speaker-index summary{font-family:var(--mono)}' in render([])
+
+
 def test_views_group_claims_and_preserve_evidence(tmp_path):
     path = tmp_path / "events.jsonl"
     late, judged, early = append(path, [
