@@ -5,7 +5,7 @@
 
 Compare recorded judgments. Pending means no judgment has been entered; it is not a verdict.
 
-**231 claim versions** · True 31 · Partial 11 · False 4 · Pending 184 · Unresolvable 1
+**238 claim versions** · True 31 · Partial 13 · False 4 · Pending 189 · Unresolvable 1
 
 ## True (31)
 
@@ -603,7 +603,7 @@ Yann LeCun · 2024-11-28 · target 2025-12-31 · forecast · **True** · [Permal
 
 </details>
 
-## Partial (11)
+## Partial (13)
 
 <a name="af621bce36adc436798df78ea15b622cc6af54bcee3c7f80f6cbb86b80b3a6ae"></a>
 
@@ -738,6 +738,25 @@ NASA · 2025-02-25 · target 2025-08-31 · target · **Partial** · [Permalink](
 
 </details>
 
+<a name="1fcd378f2fbb24b99f956fa96e242e527473cf009b79edccbe61ceb1f05c42de"></a>
+
+### Graham expects competition between fast&#45;moving seed funds and traditional investors, observed among YC startups, to spread to the wider startup market&#46;
+
+Paul Graham · 2010-10-31 · target 2012-10-31 · forecast · **Partial** · [Permalink](#1fcd378f2fbb24b99f956fa96e242e527473cf009b79edccbe61ceb1f05c42de)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> What we're seeing now, everyone's probably going to be seeing in the next couple years&#46;
+
+<a href="https://www.paulgraham.com/superangels.html">Original source</a>
+
+**Resolution rule:** Look for evidence outside YC of small funds and traditional venture firms competing for seed rounds by late 2012; label an increase in seed investors without transaction&#45;level competition data as directional support&#46;
+
+<a href="https://ssti.org/blog/new-and-public-investors-join-seed-and-early-stage-capital-boom">Evidence</a> · The retrospective reports U&#46;S&#46; firms doing at least four seed deals rose from 63 in 2011 to 112 in 2012&#46; That supports broader seed participation, but the calendar&#45;year series neither isolates the October cutoff nor establishes how often traditional firms competed head&#45;to&#45;head with small funds&#46; — Ledger editor (partial)
+
+</details>
+
 <a name="f64930934827aefdade51d9fd3f6fcb117694d2b852a0f0e385ce9efa3c5c7e7"></a>
 
 ### Graham expects traditional venture funds to face simultaneous pressure from excess capital, cheaper startups, new early&#45;stage competitors and a constrained exit market&#46;
@@ -754,6 +773,25 @@ Paul Graham · 2005-11-30 · target 2008-11-30 · forecast · **Partial** · [Pe
 **Resolution rule:** Look for contemporaneous evidence for each stated pressure; distinguish shrinking fund formation and exits from evidence about startup capital needs or seed competition&#46;
 
 <a href="https://venturebeat.com/business/venture-fundraising-going-going-gone/">Evidence</a> · NVCA and Thomson Reuters figures showed a steep drop in Q4 2008 fundraising and a three&#45;to&#45;one ratio of follow&#45;on to new funds&#46; The report documents pressure on traditional funds but attributes the abrupt fall to the financial crash and does not isolate all four mechanisms through November&#46; — Ledger editor (partial)
+
+</details>
+
+<a name="8495c3c89161211c449b0c26a7f99e63ae7fd2ce47b4ecbb88c72961c05e8dce"></a>
+
+### Graham expects Mac adoption to broaden beyond the niches he describes, increasing Apple’s overall desktop and laptop share&#46;
+
+Paul Graham · 2005-03-31 · target 2015-03-31 · forecast · **Partial** · [Permalink](#8495c3c89161211c449b0c26a7f99e63ae7fd2ce47b4ecbb88c72961c05e8dce)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> And yet Apple's overall market share is still small&#46; Though unprecedented, I predict this situation is also temporary&#46;
+
+<a href="https://paulgraham.com/mac.html">Original source</a>
+
+**Resolution rule:** Compare Apple’s U&#46;S&#46; and worldwide PC shipment shares circa 2005 and 2015; distinguish greater share in the U&#46;S&#46; from widespread adoption globally&#46; Exclude iPhone sales&#46;
+
+<a href="https://www.macrumors.com/2015/04/09/apple-mac-shipments-estimates-1q15/">Evidence</a> · Gartner’s preliminary first&#45;quarter 2015 series showed Apple at 12% and third among U&#46;S&#46; PC vendors, up from much lower shares near the start of its 2006–2015 chart, but Apple was still outside the worldwide top five in both Gartner and IDC’s estimates&#46; — Ledger editor (partial)
 
 </details>
 
@@ -892,7 +930,7 @@ Paul Graham · 2005-03-31 · target 2015-03-31 · forecast · **False** · [Perm
 
 </details>
 
-## Pending (184)
+## Pending (189)
 
 <a name="d1e4f64c17e400cb01df70c3b693ad47d941e1a33132dde9c0ecb76e6efe0052"></a>
 
@@ -976,6 +1014,23 @@ Andrej Karpathy · 2025-10-17 · target 2035-10-17 · forecast · **Pending** ·
 <a href="https://www.dwarkesh.com/p/andrej-karpathy">Original source</a>
 
 **Resolution rule:** Look for public repeatable evaluations of autonomous computer&#45;based jobs that require sustained tasks, multiple input modes and incorporating feedback across tasks; benchmark success on isolated coding problems does not resolve the forecast&#46;
+
+</details>
+
+<a name="9875dd23657599be7fbe6605e1c6aa564061478f2bb916c98ec16754f68a830d"></a>
+
+### The Lightspeed authors foresee workers routinely interacting with multiple persistent agents that execute hundreds of actions and can run across days&#46;
+
+Anoushka Vaswani, Ravi Mhatre, Bucky Moore and Justin Shen · 2026-02-17 · target 2030-02-17 · forecast · **Pending** · [Permalink](#9875dd23657599be7fbe6605e1c6aa564061478f2bb916c98ec16754f68a830d)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> We believe we are moving to a world where every worker may interact with multiple agents per day, each of which must durably complete hundreds of ‘actions’ and potentially run for days, months, or years at a time&#46;
+
+<a href="https://www.lsvp.com/stories/announcing-our-investment-in-temporal-agents-make-mistakes-your-workflows-cant.md">Original source</a>
+
+**Resolution rule:** Compare representative workplace usage surveys with independently documented production workloads running across days and surviving interruptions&#46; A pilot or frequent chat messages alone do not demonstrate persistent execution; distinguish broad adoption from limited deployment&#46;
 
 </details>
 
@@ -2321,6 +2376,40 @@ Guru Chahal · 2026-12-07 · target 2028-12-31 · forecast · **Pending** · [Pe
 <a href="https://guruchahal.com/p/decode-is-becoming-its-own-market/">Original source</a>
 
 **Resolution rule:** Compare published cost per output token at matched model accuracy, context length and latency; check whether frontier systems separate prefill and decode, reduce working memory or rely on decode&#45;specific silicon&#46;
+
+</details>
+
+<a name="9a86fa72d842d212e15bda95de57114f0760f5a507234a9f0d591696065df922"></a>
+
+### Chahal expects both frontier&#45;model use and open&#45;weight&#45;model use to expand rather than one replacing the other&#46;
+
+Guru Chahal · 2026-11-29 · target 2028-11-29 · forecast · **Pending** · [Permalink](#9a86fa72d842d212e15bda95de57114f0760f5a507234a9f0d591696065df922)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> I expect both frontier and open&#45;weight models to grow&#46;
+
+<a href="https://guruchahal.com/p/anthropics-ipo-day-and-the-business-behind-it/">Original source</a>
+
+**Resolution rule:** Compare production inference volume against 2026 for frontier and open&#45;weight models separately, allowing overlap&#46; Prefer independent usage series covering multiple providers; don't infer adoption from downloads alone&#46;
+
+</details>
+
+<a name="17719ddeea0e532ef48858043935037cc199f78358ce1df6c92fa8a826f60fd2"></a>
+
+### The authors project rapid growth in the Indian electric vehicle market, to more than $150 billion by 2030&#46;
+
+Harsha Kumar and Romit Mehta · 2022-09-08 · target 2030-12-31 · projection · **Pending** · [Permalink](#17719ddeea0e532ef48858043935037cc199f78358ce1df6c92fa8a826f60fd2)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> The market is expected to grow at 90% annually to reach over $150B by 2030&#46;
+
+<a href="https://lsvp.com/stories/lightspeeds-investment-in-exponent-energy/">Original source</a>
+
+**Resolution rule:** Use a comparable India&#45;wide annual EV sales&#45;value series, excluding financing and charging services&#46; Assess whether 2030 sales exceed the stated value and separately report the observed compound growth rate&#46;
 
 </details>
 
@@ -3724,6 +3813,40 @@ Peter Thiel · 2017-10-26 · target 2027-10-26 · forecast · **Pending** · [Pe
 <a href="https://www.cnbc.com/make-it/2017/10/26/peter-thiel-silicon-valleys-monopoly-on-tech-companies-is-over.html">Original source</a>
 
 **Resolution rule:** Compare Silicon Valley's share of new large technology companies in matched ten&#45;year cohorts using stable metro boundaries and a consistent inflation&#45;adjusted revenue or market&#45;value threshold&#46;
+
+</details>
+
+<a name="04e4d976ff65f3c8aa9bb05a86deb254a959f06d71801129c903041c5f4e67e9"></a>
+
+### In Zero to One, Thiel and Masters expect human&#45;augmenting businesses to dominate the most valuable companies built over the coming decades&#46;
+
+Peter Thiel with Blake Masters · 2014-09-16 · target 2034-09-16 · forecast · **Pending** · [Permalink](#04e4d976ff65f3c8aa9bb05a86deb254a959f06d71801129c903041c5f4e67e9)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> The most valuable businesses of coming decades will be built by entrepreneurs who seek to empower people rather than try to make them obsolete&#46;
+
+<a href="https://bookquoters.com/book/zero-to-one-notes-on-startups-or-how-to-build-the-future">Original source</a>
+
+**Resolution rule:** Take the ten largest surviving businesses founded after publication by public capitalization or a documented arm’s&#45;length private valuation&#46; Classify their principal products by whether people remain active decision&#45;makers; compare the number focused on augmentation with those focused on substitution and keep ambiguous cases separate&#46;
+
+</details>
+
+<a name="dccdb168c3514a24ea3d5896f3dd83f3a6ba93f01b90f8332d8d25c1d8f862cf"></a>
+
+### The Lightspeed authors expect AI training and inference electricity use to roughly double in two years&#46;
+
+Raviraj Jain and Ravi Mhatre · 2025-01-28 · target 2027-01-28 · projection · **Pending** · [Permalink](#dccdb168c3514a24ea3d5896f3dd83f3a6ba93f01b90f8332d8d25c1d8f862cf)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> AI training and inference are also on track to double their electricity needs in the next two years&#46;
+
+<a href="https://lsvp.com/stories/investing-in-helion-abundant-intelligence-requires-abundant-energy/">Original source</a>
+
+**Resolution rule:** Compare worldwide electricity consumed by AI training and inference in 2024 and 2026, the full years preceding publication and deadline&#46; Use a consistent estimation method; total data&#45;center demand alone does not isolate AI&#46;
 
 </details>
 

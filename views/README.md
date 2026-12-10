@@ -5,14 +5,14 @@
 
 A record of what people said about the future, with the original wording and evidence for each published judgment.
 
-**231 claim versions** from **93 speaker labels** and **138 original claim sources**.
+**238 claim versions** from **97 speaker labels** and **144 original claim sources**.
 
 | Status | Count |
 | --- | ---: |
 | True | 31 |
-| Partial | 11 |
+| Partial | 13 |
 | False | 4 |
-| Pending | 184 |
+| Pending | 189 |
 | Unresolvable | 1 |
 
 Counts exclude retracted and superseded versions. Pending means no judgment is recorded; it does not mean wrong. These selected claims are not a ranking.

@@ -5,9 +5,9 @@
 
 Pending claims, earliest target first. Past targets remain here until there is a judgment.
 
-**231 claim versions** · True 31 · Partial 11 · False 4 · Pending 184 · Unresolvable 1
+**238 claim versions** · True 31 · Partial 13 · False 4 · Pending 189 · Unresolvable 1
 
-## Pending (184)
+## Pending (189)
 
 <a name="72df2427768374727b47580a6d24e5d84511d3351ea8e52512245537a7ca0128"></a>
 
@@ -793,6 +793,23 @@ ESA · 2026-11-25 · target 2026-12-31 · target · **Pending** · [Permalink](#
 <a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact">Original source</a>
 
 **Resolution rule:** Check a dated ESA mission update or flight reconstruction&#46; Use the stated approximate distance&#46;
+
+</details>
+
+<a name="dccdb168c3514a24ea3d5896f3dd83f3a6ba93f01b90f8332d8d25c1d8f862cf"></a>
+
+### The Lightspeed authors expect AI training and inference electricity use to roughly double in two years&#46;
+
+Raviraj Jain and Ravi Mhatre · 2025-01-28 · target 2027-01-28 · projection · **Pending** · [Permalink](#dccdb168c3514a24ea3d5896f3dd83f3a6ba93f01b90f8332d8d25c1d8f862cf)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> AI training and inference are also on track to double their electricity needs in the next two years&#46;
+
+<a href="https://lsvp.com/stories/investing-in-helion-abundant-intelligence-requires-abundant-energy/">Original source</a>
+
+**Resolution rule:** Compare worldwide electricity consumed by AI training and inference in 2024 and 2026, the full years preceding publication and deadline&#46; Use a consistent estimation method; total data&#45;center demand alone does not isolate AI&#46;
 
 </details>
 
@@ -1590,6 +1607,23 @@ European Commission · 2026-05-07 · target 2028-08-02 · target · **Pending** 
 
 </details>
 
+<a name="9a86fa72d842d212e15bda95de57114f0760f5a507234a9f0d591696065df922"></a>
+
+### Chahal expects both frontier&#45;model use and open&#45;weight&#45;model use to expand rather than one replacing the other&#46;
+
+Guru Chahal · 2026-11-29 · target 2028-11-29 · forecast · **Pending** · [Permalink](#9a86fa72d842d212e15bda95de57114f0760f5a507234a9f0d591696065df922)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> I expect both frontier and open&#45;weight models to grow&#46;
+
+<a href="https://guruchahal.com/p/anthropics-ipo-day-and-the-business-behind-it/">Original source</a>
+
+**Resolution rule:** Compare production inference volume against 2026 for frontier and open&#45;weight models separately, allowing overlap&#46; Prefer independent usage series covering multiple providers; don't infer adoption from downloads alone&#46;
+
+</details>
+
 <a name="550053cdf5dfbeb5325db916c6a35eeb61cb5edf199b2202075b5d4f49b9c966"></a>
 
 ### Helion's first commercial fusion plant supplying Microsoft is online by year&#45;end 2028&#46;
@@ -2005,6 +2039,23 @@ Demis Hassabis · 2025-01-23 · target 2030-01-23 · forecast · **Pending** · 
 
 </details>
 
+<a name="9875dd23657599be7fbe6605e1c6aa564061478f2bb916c98ec16754f68a830d"></a>
+
+### The Lightspeed authors foresee workers routinely interacting with multiple persistent agents that execute hundreds of actions and can run across days&#46;
+
+Anoushka Vaswani, Ravi Mhatre, Bucky Moore and Justin Shen · 2026-02-17 · target 2030-02-17 · forecast · **Pending** · [Permalink](#9875dd23657599be7fbe6605e1c6aa564061478f2bb916c98ec16754f68a830d)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> We believe we are moving to a world where every worker may interact with multiple agents per day, each of which must durably complete hundreds of ‘actions’ and potentially run for days, months, or years at a time&#46;
+
+<a href="https://www.lsvp.com/stories/announcing-our-investment-in-temporal-agents-make-mistakes-your-workflows-cant.md">Original source</a>
+
+**Resolution rule:** Compare representative workplace usage surveys with independently documented production workloads running across days and surviving interruptions&#46; A pilot or frequent chat messages alone do not demonstrate persistent execution; distinguish broad adoption from limited deployment&#46;
+
+</details>
+
 <a name="d0831b62c6d9896e7275a300975e8c0a7a9cc4adb5b4fcf394c652fd9b3be726"></a>
 
 ### Hassabis puts roughly even odds on AI meeting his high, cross&#45;domain AGI bar within five years&#46;
@@ -2071,6 +2122,23 @@ Google · 2020-09-14 · target 2030-12-31 · target · **Pending** · [Permalink
 <a href="https://blog.google/company-news/outreach-and-initiatives/sustainability/our-third-decade-climate-action-realizing-carbon-free-future/">Original source</a>
 
 **Resolution rule:** Check hourly regional matching in Google’s 2030 environmental reporting; annual matching is not enough&#46;
+
+</details>
+
+<a name="17719ddeea0e532ef48858043935037cc199f78358ce1df6c92fa8a826f60fd2"></a>
+
+### The authors project rapid growth in the Indian electric vehicle market, to more than $150 billion by 2030&#46;
+
+Harsha Kumar and Romit Mehta · 2022-09-08 · target 2030-12-31 · projection · **Pending** · [Permalink](#17719ddeea0e532ef48858043935037cc199f78358ce1df6c92fa8a826f60fd2)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> The market is expected to grow at 90% annually to reach over $150B by 2030&#46;
+
+<a href="https://lsvp.com/stories/lightspeeds-investment-in-exponent-energy/">Original source</a>
+
+**Resolution rule:** Use a comparable India&#45;wide annual EV sales&#45;value series, excluding financing and charging services&#46; Assess whether 2030 sales exceed the stated value and separately report the observed compound growth rate&#46;
 
 </details>
 
@@ -2470,6 +2538,23 @@ Jensen Huang · 2024-03-01 · target 2034-03-01 · forecast · **Pending** · [P
 <a href="https://www.reuters.com/technology/nvidia-ceo-says-ai-could-pass-human-tests-five-years-2024-03-01/">Original source</a>
 
 **Resolution rule:** Compare end&#45;to&#45;end AI performance on a fixed workload family with a 2024 baseline, reporting cost and power constraints&#46; Raw peak chip throughput alone cannot substantiate an end&#45;to&#45;end gain&#46;
+
+</details>
+
+<a name="04e4d976ff65f3c8aa9bb05a86deb254a959f06d71801129c903041c5f4e67e9"></a>
+
+### In Zero to One, Thiel and Masters expect human&#45;augmenting businesses to dominate the most valuable companies built over the coming decades&#46;
+
+Peter Thiel with Blake Masters · 2014-09-16 · target 2034-09-16 · forecast · **Pending** · [Permalink](#04e4d976ff65f3c8aa9bb05a86deb254a959f06d71801129c903041c5f4e67e9)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> The most valuable businesses of coming decades will be built by entrepreneurs who seek to empower people rather than try to make them obsolete&#46;
+
+<a href="https://bookquoters.com/book/zero-to-one-notes-on-startups-or-how-to-build-the-future">Original source</a>
+
+**Resolution rule:** Take the ten largest surviving businesses founded after publication by public capitalization or a documented arm’s&#45;length private valuation&#46; Classify their principal products by whether people remain active decision&#45;makers; compare the number focused on augmentation with those focused on substitution and keep ambiguous cases separate&#46;
 
 </details>
 
