@@ -34,6 +34,19 @@ def test_read_preserves_unicode_line_separators_in_quotes(tmp_path):
     assert read(path) == events
 
 
+def test_append_separates_existing_record_without_final_newline(tmp_path):
+    path = tmp_path / "events.jsonl"
+    first, = append(path, [("claim", CLAIM)], recorded_at=STAMP)
+    original = path.read_bytes().removesuffix(b"\n")
+    path.write_bytes(original)
+    assert append(path, [("claim", CLAIM)]) == []
+    assert path.read_bytes() == original
+
+    second, = append(path, [("claim", {**CLAIM, "statement": "Another launch."})], recorded_at=STAMP)
+    assert path.read_bytes().startswith(original + b"\n")
+    assert read(path) == [first, second]
+
+
 def test_claim_revision_preserves_original_judgment(tmp_path):
     path = tmp_path / "events.jsonl"
     item, = append(path, [("claim", CLAIM)], recorded_at=STAMP)

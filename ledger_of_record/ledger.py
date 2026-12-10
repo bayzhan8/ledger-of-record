@@ -129,8 +129,12 @@ def append(path, drafts, *, recorded_at=None):
         seen.add(key)
     check(old + additions)
     if additions:
-        with path.open("a", encoding="utf-8") as stream:
-            stream.write("".join(canonical(event) + "\n" for event in additions))
+        with path.open("a+b") as stream:
+            if stream.seek(0, 2):
+                stream.seek(-1, 2)
+                if stream.read(1) != b"\n":
+                    stream.write(b"\n")
+            stream.write("".join(canonical(event) + "\n" for event in additions).encode("utf-8"))
     return additions
 
 
