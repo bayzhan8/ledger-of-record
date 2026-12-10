@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 from ledger_of_record.__main__ import main
-from ledger_of_record.ledger import append, by_speaker, check, read
+from ledger_of_record.ledger import append, by_speaker, check, read, retractions
 from ledger_of_record.timeline import render
 from ledger_of_record.topics import claim_topics
 from ledger_of_record.views import render_views
@@ -87,6 +87,33 @@ def test_judgment_requires_the_full_utc_target_day_to_pass(tmp_path):
         append(path, [("judgment", judgment)], recorded_at="2021-01-02T00:30:00+01:00")
     assert read(path) == [item]
     assert len(append(path, [("judgment", judgment)], recorded_at="2021-01-02T00:00:00Z")) == 1
+
+
+def test_retractions_preserve_history_and_hide_default_records(tmp_path):
+    path = tmp_path / "events.jsonl"
+    item, = append(path, [("claim", CLAIM)], recorded_at=STAMP)
+    code = item["sha256"]
+    judgment = dict(claim=code, verdict="true", judge="Editor",
+                    evidence_url="https://example.org/release", reason="Released.")
+    append(path, [("judgment", judgment)], recorded_at=STAMP)
+    before = path.read_bytes()
+    with pytest.raises(ValueError, match="known, unretracted"):
+        append(path, [("retraction", {"claim": "unknown", "reason": "Out of scope."})], recorded_at=STAMP)
+    reason = "Routine & administrative."
+    append(path, [("retraction", {"claim": code, "reason": reason})], recorded_at=STAMP)
+    with pytest.raises(ValueError, match="known, unretracted"):
+        append(path, [("retraction", {"claim": code, "reason": "Duplicate."})], recorded_at=STAMP)
+    assert path.read_bytes().startswith(before)
+    events = read(path)
+    assert retractions(events) == {code: reason}
+    assert by_speaker(events)["A < B"][0][2]["payload"] == judgment
+    page = render(events)
+    assert 'data-retracted hidden>' in page and 'Show retracted (1)' in page
+    assert '0 shown' in page and 'Routine &amp; administrative' in page
+    views = render_views(events)
+    assert code not in views["by-status.md"] and code not in views["upcoming.md"]
+    speaker, archive = views["by-speaker.md"].split('<details id="retracted">')
+    assert code not in speaker and code in archive and "Retraction reason:" in archive
 
 
 def test_cli_rejects_unquoted_probability_and_keyless_suggestions(tmp_path, monkeypatch):

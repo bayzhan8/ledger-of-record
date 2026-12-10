@@ -1,7 +1,7 @@
 from collections import Counter
 from html import escape
 
-from .ledger import by_speaker
+from .ledger import by_speaker, retractions
 from .topics import claim_topics
 
 
@@ -19,12 +19,15 @@ def select(name, caption, choices):
 
 def render(events):
     groups = by_speaker(events)
+    withdrawn = retractions(events)
     cards, index, topics, years, sources = [], [], set(), set(), set()
     counts = Counter()
     for speaker, claims in groups.items():
-        outcomes = Counter(row[2]["payload"]["verdict"] if row[2] else "pending" for row in claims)
+        active = [row for row in claims if row[0] not in withdrawn]
+        outcomes = Counter(row[2]["payload"]["verdict"] if row[2] else "pending" for row in active)
         summary = " · ".join(f"{outcomes[s]} {s}" for s in STATUSES if outcomes[s])
-        index.append(f'<li>{link("#" + claims[0][0], speaker)}<span>{summary}</span></li>')
+        if active:
+            index.append(f'<li>{link("#" + active[0][0], speaker)}<span>{summary}</span></li>')
         for code, claim, judgment, replacement in claims:
             record = judgment["payload"] if judgment else None
             status = record["verdict"] if record else "pending"
@@ -32,22 +35,28 @@ def render(events):
             year = claim["published_on"][:4]
             topics.update(tags)
             years.add(year)
-            sources.add(claim["source_url"])
-            counts[status] += 1
+            if code not in withdrawn:
+                sources.add(claim["source_url"])
+                counts[status] += 1
             details = (f'<p>{link(record["evidence_url"], "Evidence")} · {escape(record["reason"])} '
                        f'— {escape(record["judge"])}</p>' if record else "")
             if replacement:
                 details += f'<p>{link("#" + replacement, "Revised claim")}; judgments do not carry over.</p>'
+            archived = ' data-retracted hidden' if code in withdrawn else ''
+            reason = (f'<p><strong>Retraction reason:</strong> {escape(withdrawn[code])}</p>'
+                      if archived else '')
+            label = f"retracted · previously {status}" if archived else status
             confidence = (f'{claim["probability_pct"]:g}% stated probability'
                           if "probability_pct" in claim else "No explicit probability on record")
             cards.append((claim["published_on"],
                 f'<article id="{code}" data-status="{status}" data-year="{year}" '
-                f'data-speaker="{escape(speaker)}" data-topics="{escape("|".join(tags))}">'
-                f'<header><span>{escape(claim["kind"])}</span><span class="verdict {status}">{status}</span></header>'
+                f'data-speaker="{escape(speaker)}" data-topics="{escape("|".join(tags))}"{archived}>'
+                f'<header><span>{escape(claim["kind"])}</span><span class="verdict {status}">{label}</span></header>'
                 f'<blockquote>{escape(claim["quote"])}</blockquote>'
                 f'<p class="byline"><strong>{escape(speaker)}</strong> · {escape(claim["speaker_type"])}</p>'
                 f'<p class="dates">Said {claim["published_on"]} <span>Due {claim["target_on"]}</span></p>'
                 f'<h3>{escape(claim["statement"])}</h3>'
+                f'{reason}'
                 f'<p class="tags">{" · ".join(escape(tag) for tag in tags)}</p>'
                 f'<p class="links">{link(claim["source_url"], "Original source")} · {link("#" + code, "Permalink")}</p>'
                 f'<details><summary>Resolution and evidence</summary>'
@@ -61,7 +70,7 @@ def render(events):
         f'<li><span class="dot {s}"></span>{s.title()} <strong>{counts[s]}</strong></li>' for s in STATUSES
     )
     stats = "".join(f'<div><strong>{value}</strong><span>{label}</span></div>' for value, label in [
-        (len(cards), "Claim versions"), (len(groups), "Speaker labels"), (len(sources), "Original sources")
+        (len(cards) - len(withdrawn), "Claim versions"), (len(index), "Speaker labels"), (len(sources), "Original sources")
     ])
     controls = (
         '<label class="search">Search<input id="search" type="search" placeholder="Search the ledger…"></label>'
@@ -96,14 +105,15 @@ def render(events):
 </aside>
 </section>
 <details class="speaker-index" id="speakers">
-<summary>Speaker index <span>{len(groups)} people and institutions</span></summary>
+<summary>Speaker index <span>{len(index)} people and institutions</span></summary>
 <p class="note">Counts are for selected claim versions, not measures of forecasting skill.</p>
 <ul>{"".join(index)}</ul>
 </details>
 <section id="explore" aria-labelledby="explore-title">
 <div class="section-head"><h2 id="explore-title">Explore the ledger</h2>
-<p id="result-count" aria-live="polite">{len(cards)} shown</p></div>
-<form id="filter-form" hidden>{controls}<button type="reset">Clear</button></form>
+<p id="result-count" aria-live="polite">{len(cards) - len(withdrawn)} shown</p></div>
+<form id="filter-form" hidden>{controls}<button type="reset">Clear</button>
+<label class="archive-toggle"><input id="include-retracted" type="checkbox"> Show retracted ({len(withdrawn)})</label></form>
 <p id="empty" hidden>No matching claims. Try clearing the filters.</p>
 <div class="cards">{"".join(card for _, card in sorted(cards, key=lambda entry: entry[0], reverse=True))}</div>
 </section>
@@ -157,6 +167,8 @@ h1{font-size:clamp(3rem,6.8vw,6.4rem);line-height:.98;letter-spacing:-.063em;mar
 #result-count,.byline,.tags{color:var(--muted)}
 form{display:grid;grid-template-columns:minmax(12rem,1.6fr) repeat(4,minmax(0,1fr)) auto;gap:.6rem;align-items:end;padding:.35rem 0 1rem;margin-bottom:.8rem}
 label{display:grid;gap:.25rem;min-width:0;font-size:.76rem;font-weight:650}
+.archive-toggle{grid-column:1/-1;display:flex;align-items:center;gap:.5rem}
+.archive-toggle input{width:auto;min-height:0}
 input,select,button{width:100%;min-height:2.55rem;padding:.4rem .55rem;border:1px solid var(--line);border-radius:0;background:var(--surface);color:var(--ink);font:inherit}
 button{cursor:pointer;color:var(--accent);font-size:.8rem}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
@@ -182,6 +194,7 @@ const form = document.querySelector('#filter-form');
 const cards = [...document.querySelectorAll('article')];
 const filters = ['speaker', 'topic', 'status', 'year'];
 const search = document.querySelector('#search');
+const archive = document.querySelector('#include-retracted');
 const entries = cards.map(card => [card, [
     card.dataset.speaker, card.dataset.topics, ...[...card.children].map(child => child.textContent),
 ].join(' ').toLowerCase()]);
@@ -192,7 +205,8 @@ function apply() {
     for (const [card, content] of entries) {
         const matched = criteria.every(([name, value]) => !value ||
             (name === 'topic' ? card.dataset.topics.split('|').includes(value) : card.dataset[name] === value));
-        card.hidden = !(matched && terms.every(term => content.includes(term)));
+        card.hidden = !(matched && (archive.checked || !card.hasAttribute('data-retracted')) &&
+                        terms.every(term => content.includes(term)));
         if (!card.hidden) shown++;
     }
     document.querySelector('#result-count').textContent = shown + ' shown';
@@ -202,13 +216,16 @@ form.hidden = false;
 form.addEventListener('submit', event => event.preventDefault());
 form.addEventListener('input', apply);
 form.addEventListener('reset', () => queueMicrotask(apply));
-window.addEventListener('hashchange', () => {
+function revealAnchor() {
     const card = document.getElementById(location.hash.slice(1));
     if (card?.matches('.speaker-index')) card.open = true;
     if (card?.matches('article[hidden]')) {
         form.reset();
+        archive.checked = card.hasAttribute('data-retracted');
         apply();
         card.scrollIntoView();
     }
-});
+}
+window.addEventListener('hashchange', revealAnchor);
+revealAnchor();
 """

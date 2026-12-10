@@ -5,25 +5,18 @@
 
 The target year is when a claim can be checked; the publication year is when it was made.
 
-**226 claim versions** · True 37 · Partial 12 · False 3 · Pending 173 · Unresolvable 1
+**178 claim versions** · True 30 · Partial 6 · False 2 · Pending 140 · Unresolvable 0
 
 ## Target year
 
-### 2011 (1)
+### 2021 (2)
 
 | Target | Claim | Status |
 | --- | --- | --- |
-| 2011-12-31 | [3D printing goes mainstream in 2011; Fred Wilson endorses JWT's forecast while disclosing an investment in Shapeways&#46;](#38d6904e5f31a9366b52c9657d1c5ca3ab0d9a8c781a3ec9d12b8a73969df69e) | Partial |
-
-### 2021 (3)
-
-| Target | Claim | Status |
-| --- | --- | --- |
-| 2021-12-25 | [Webb launches December 25, 2021&#46;](#9c6520d609d59840512e4689d13cb28672f79174a22344782d39bb0b42a0de79) | True |
+| 2021-12-25 | [Webb launches December 25, 2021&#46;](#414313eaba651376082d8b91467c4458e2fd96d3a2d3e8c977f2beb2bcc11b41) | True |
 | 2021-12-31 | [Ford targets a high&#45;volume SAE level 4 fully autonomous vehicle in commercial operation by year&#45;end 2021&#46;](#fa501e7798adc92231651ea998f43b5da3c95f59556e98e9570f07afbef7f416) | False |
-| 2021-12-31 | [Sweetgreen runs about 160 US restaurants at the end of 2021&#46;](#6e47fb39c139bf80843010c43101c98d46cadb42ba52eab9a3644138e96379bc) | Partial |
 
-### 2023 (9)
+### 2023 (6)
 
 | Target | Claim | Status |
 | --- | --- | --- |
@@ -33,181 +26,139 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2023-12-31 | [More digitally native lenders pursue US bank charters in 2023 than in 2022&#46;](#72df2427768374727b47580a6d24e5d84511d3351ea8e52512245537a7ca0128) | Pending |
 | 2023-12-31 | [Production&#45;ready generative AI becomes available for every major game asset type during 2023&#46;](#743471774bbc17bca1f03d2733977502458f8bac3d1da3c7c6ca7489dcb91111) | Pending |
 | 2023-12-31 | [New labor marketplaces emerge in 2023 that allow workers to build professional identity and connect directly with employers&#46;](#7620b085f2300409fb0a3c0338f7e03e334dfa8c66addd35fe0c5fd9be463985) | Pending |
-| 2023-12-31 | [The US space industrial base grows in 2023 and produces new companies serving US government needs&#46;](#f8507c2fff8148d77c73778411000dcbddaf2d52793b6215ca6e70597b56f1f4) | Pending |
-| 2023-12-31 | [Neo targets 20 teams for its 2023 accelerator cohort&#46;](#6f7b1b6eb3edc057e97885b0c2f7d7729e6ad007f56a74c627c3cc527f9071a4) | Unresolvable |
-| 2023-12-31 | [Xbox Cloud Gaming comes to Meta Quest in December 2023&#46;](#9b92a1657e4022bd887d3d0abef1607ad5ee7d1b98e2dc9423e39acbe849b9c0) | True |
 
-### 2024 (15)
+### 2024 (10)
 
 | Target | Claim | Status |
 | --- | --- | --- |
 | 2024-03-31 | [Apple Vision Pro becomes available in U&#46;S&#46; Apple stores and online in early 2024&#46;](#3e9f7116e337d2f603c3c4ae9f13dd1da586630fc4942a0cb6af53b9d7eee830) | True |
 | 2024-04-08 | [A total solar eclipse crosses Mexico, the U&#46;S&#46;, and Canada on April 8, 2024&#46;](#afc9d54f66b094f281b270d51c9dae184fa50c8205ff8ba6e85ed12e30b55a6d) | True |
 | 2024-06-28 | [Vision Pro launches in mainland China, Hong Kong, Japan, and Singapore by June 28, 2024&#46;](#0c9c5b8dc272625d3ad1bdcedeaea642ada90dbd4f2a7ae99498e940e41a498a) | True |
-| 2024-10-07 | [ESA targets a Hera launch on October 7, 2024 aboard Falcon 9&#46;](#2a3927a964dd2aed25c0cab1e110fa5e68f3ca6f0899eda378276cfef5bd1748) | True |
+| 2024-10-07 | [ESA targets a Hera launch on October 7, 2024 aboard Falcon 9&#46;](#e7d7e52db6664b0c8139943e6a8f2bd9ecb81b990e3c6a10aae7aa77640c420e) | True |
 | 2024-10-18 | [Meta introduces additional Llama 3 model sizes and a longer context window in the coming months&#46;](#25064cb7d3075e46fcd3fdaf50a219fa6a52dc9192c20bf4c2031de750d32417) | True |
-| 2024-10-31 | [Anthropic targets a Claude 3&#46;5 Haiku release in October 2024&#46;](#3644539404dabd50aa73487300fdacb4c7a64fce8a6bd1769dc9b674e267dfa2) | False |
 | 2024-12-31 | [By year&#45;end 2024, a consumer AI companion offers a 3D avatar with real&#45;time spoken interaction&#46;](#52aecc997b9a3e61ce420e6dadd39f95eb85adb5b8b898988eaf44b713c15809) | True |
 | 2024-12-31 | [2024 sees AI applications with workflows tailored to specific occupations or uses&#46;](#a9d679e3750fa8754f5dd9d54944fffb0c40eb136b29e6d76c135977c97c07a4) | True |
-| 2024-12-31 | [Financial institutions' AI adoption in 2024 concentrates on engineering, procurement, legal, compliance and risk workflows&#46;](#aad36512486deda7daaf7fd13f95e94e1b12e8df772b1d821b1b026502095c69) | Partial |
 | 2024-12-31 | [Conversational AI voice apps become more useful and integrated into consumer products in 2024&#46;](#af621bce36adc436798df78ea15b622cc6af54bcee3c7f80f6cbb86b80b3a6ae) | Partial |
-| 2024-12-31 | [Business AI products move away from chat&#45;first interfaces during 2024&#46;](#cd23bf027ab743e8f48143043061beca24d3768af041250ab29bb029db1c9bc9) | Partial |
-| 2024-12-31 | [Anime's audience or market expands further during 2024&#46;](#eb43b1f8fcc6825fe87c36d12a7dd64c279c2f2722ce4bbb09af79cd3855e022) | True |
-| 2024-12-31 | [OpenAI releases a new model in 2024, without committing to a name&#46;](#855df2a9852ab15b50a4c1d5a3bd93ee218073c3011eee3ec3f83c458653df1f) | True |
 | 2024-12-31 | [About 17 million electric cars sold worldwide in 2024, over 20% of all cars&#46;](#8ca15bbf26755028cd2cea24f658688409b002e2642f54f50416f935e28511f7) | True |
-| 2024-12-31 | [Meta will soon publicly demonstrate its first holographic AR glasses prototype&#46;](#0839f3bd5f905b95e9fb5567c7499c0db034a62501023d186f43a6d9e2df8489) | True |
+| 2024-12-31 | [Meta will soon publicly demonstrate its first holographic AR glasses prototype&#46;](#59ee062f486a0b352eeb6fc8d5e98cd185096210b9d263aa717f278d240dd3be) | True |
 
-### 2025 (26)
+### 2025 (21)
 
 | Target | Claim | Status |
 | --- | --- | --- |
 | 2025-03-31 | [Waymo ride hailing starts on Uber in Austin and Atlanta in early 2025&#46;](#dc5fc91f642fb7ec215146555ac8b4c657e263317442af47d7c0c68d4db7f298) | Partial |
-| 2025-03-31 | [ESA targets a Hera flyby of Mars and observations of Deimos in March 2025&#46;](#910946addae19d45584cb1fec61c9684925200b9d50d5c62009d4abb2f4710e4) | True |
+| 2025-03-31 | [ESA targets a Hera flyby of Mars and observations of Deimos in March 2025&#46;](#66f750b4e242270e0b7dc8d703018329119b3b15f0df428bd9e2fbded7b15e4e) | True |
 | 2025-03-31 | [NASA expects Blue Ghost Mission 1 to land ten NASA instruments on the lunar near side&#46;](#e03e215e94f8101366930bbffe3305917a8e02b4795502a530290fd7ab3e1c51) | True |
-| 2025-04-30 | [Apple targets U&#46;S&#46;&#45;English Apple Intelligence access for Apple Vision Pro by April 2025&#46;](#0e4c33cc8ff0bdeadd0d0dd89774c8efe7eaf6632e37b93dac2974f82cecc89e) | True |
 | 2025-04-30 | [Apple targets Apple Intelligence access on eligible EU iPhones and iPads by April 2025&#46;](#5203fad60f693d37faac5389c23a1282b96aec1be67aa109b82d1005b086fcba) | True |
-| 2025-07-31 | [OpenAI plans to expand Codex availability to ChatGPT Plus and Edu shortly after launch&#46;](#b2e469827d8955871b55026a9e49aa5696dbfbb053c54ffda0923892e8d88cf1) | Partial |
 | 2025-08-31 | [NASA expects Lunar Trailblazer to share the IM&#45;2 launch and subsequently enter lunar orbit&#46;](#85fb4a7b88fa3d17c9f53043a6f44303b1863ce710856926861694a4ed02eaf5) | Partial |
 | 2025-08-31 | [OpenAI releases its open&#45;weights model after June but by the end of August 2025&#46;](#8d1cfec0302f29ee5ddaf532717ed3d60aab229d2d2bbf8c71d63d86510b6e81) | True |
-| 2025-12-31 | [U&#46;S&#46; crude oil production averages over 13&#46;4 million barrels a day in 2025&#46;](#ccb1f854332372bb04acf7fdd858fa3aba359a88f4db44d1d08252347e068560) | True |
+| 2025-12-31 | [U&#46;S&#46; crude oil production averages over 13&#46;4 million barrels a day in 2025&#46;](#3e82dd09b2f7a9297a15595e91f37b5c8f54301fc3c60784bc31d030582a0124) | True |
 | 2025-12-31 | [Consumer use of AI as long&#45;term personal memory broadens in 2025&#46;](#262c1a5463ee18fe31852e406555464b90d983ead476c07b2b6c515177779692) | Partial |
 | 2025-12-31 | [Free&#45;space optical communications advance during 2025 as bandwidth demand drives deployment&#46;](#4043fe0d2ae449f7806198f8887d3a444cba593e1e211e3087fe8a32b20e426a) | Partial |
 | 2025-12-31 | [Enterprise customers start adopting AI tools that combine a system of record with execution and human review&#46;](#5862a861f1ea58c2917c15bf1567e02ebafc22f8da457e5262b6d6a49cb437f9) | Pending |
 | 2025-12-31 | [Healthcare providers begin deploying specialist AI to take on staffing&#45;intensive workflows during 2025&#46;](#df944f5936cf7e6720cf8466518ea281a891cb57080446e615363c250aade3d7) | Partial |
 | 2025-12-31 | [Separate AI&#45;video tool workflows emerge for specific creator use cases in 2025&#46;](#fab5643a2f63bfee48bd08bf0b82c16e6ee2b07711cbe4c76ed48cc9de8464b3) | True |
 | 2025-12-31 | [The first Android XR headset, Samsung's Project Moohan, reaches retail in 2025&#46;](#62d8b53d1271186605f81b1f4d67f9121d494f69eb78cd56dbd0af94d6106fe2) | True |
-| 2025-12-31 | [YC runs winter, spring, summer and fall batches in calendar 2025&#46;](#e806ad9cdb6bbf9f611119daed6875ee620ee6aaa7aa9de4b7ad6212a0a86d56) | True |
 | 2025-12-31 | [NVIDIA targets an open&#45;source release of cuOpt in 2025&#46;](#c420abe3219bdf40148da28096ff72eb9ac1e950738ed99ce2dfe0edeb1b9860) | True |
-| 2025-12-31 | [FDA and its partners hold a public workshop on its animal&#45;testing reduction roadmap in 2025&#46;](#0c00b73536ddc0a509f8cd5f7c280da2e35e4648bff04eaa74eab9df39138010) | True |
 | 2025-12-31 | [TSMC expects N2 volume production to start in the second half of 2025&#46;](#7ea0c12c576850614679037eb65460d7989a571bf6a3ea2a8b172fd21b4955a3) | True |
 | 2025-12-31 | [TSMC targets qualification, design enablement and PDK v1&#46;0 for the N3A automotive process by year&#45;end 2025&#46;](#d3faad8fd5e972c19f773bc6258d1cbb825c0e95afbb85d390bcfa4acd0aebd9) | True |
 | 2025-12-31 | [Electric cars reach around 60% of China's new&#45;car sales in 2025&#46;](#417daa250fb302a0441bb4e78e90859d3bb00fe0b53969ad323f9c58d0dac921) | False |
 | 2025-12-31 | [Global electric car sales surpass 20 million in 2025&#46;](#8843ec2aab99793630dfaa8d25266565cb151d91ddcf47e2898b97394fe0786a) | True |
 | 2025-12-31 | [IBM targets introducing Quantum Loon in 2025 as a test of quantum error&#45;correction hardware&#46;](#8248ea71a38e23474476f49a7170fe29d55edfc59059a69cffdc320180511d50) | True |
 | 2025-12-31 | [BNEF expects nearly 22 million global battery&#45;electric and plug&#45;in hybrid passenger vehicle sales in 2025&#46;](#c3b31210dd1d9b16745bb2577793c23c49985051fe3772f988b6a4e479346a65) | Pending |
-| 2025-12-31 | [AWS revenue growth exceeds 20% year over year at 2025 year&#45;end and three new campuses are a meaningful contributor&#46;](#e7a6b5675cb73c469c5c910e8a258d2e36ea88485edb908f04f2a5b01c340f8d) | Partial |
 | 2025-12-31 | [Global 2025 data&#45;centre investment reaches approximately USD 580 billion&#46;](#8d4c074efc216728bd2b81e97e1c3af3a12c44dfadc18f303108ad4fbb203155) | Pending |
 
-### 2026 (35)
+### 2026 (26)
 
 | Target | Claim | Status |
 | --- | --- | --- |
-| 2026-03-31 | [ARC Prize releases its ARC&#45;AGI&#45;3 interactive benchmark in Q1 2026&#46;](#088d01e9bea68c1914fe61627b64f463b4b694dae8ad283a291b83380aa08ec5) | True |
 | 2026-04-15 | [The crewed Artemis II mission lasts approximately ten days&#46;](#771450bd3da00845f30098ff917ea6eda10288536622f5d6ac73e4253fcbf680) | True |
 | 2026-04-30 | [Artemis II launches in April 2026&#46;](#93d2ef9a31e1b2acff177da01b5e6c17274163fcbe94209f503ac1f2728bc9c4) | True |
 | 2026-05-19 | [The Smile spacecraft launches on a Vega&#45;C from French Guiana on May 19, 2026&#46;](#3da01c7b995f8d4575150ad73602c575b6d921b1dd5939d6cbecb4c1de42ba1a) | True |
 | 2026-06-28 | [HiGHS v1&#46;15 includes initial multithreaded MIP solving&#46;](#d6b3563483b5ae4f8cd0e72a24d8eb1a6457384fed8b6f2cbfc03b764a58c383) | True |
 | 2026-11-30 | [ESA expects Hera to reach Didymos in November 2026&#46;](#97ed69474002ff8cdb8ea2d3a943d86849a4311a755e068f80595c4ecc32bb3e) | True |
 | 2026-12-10 | [Google targets retail availability of its Intelligent Eyewear on December 10, 2026&#46;](#c9feaeb852dbfbd08e4c0c8e6776927053ea581a87dc23171843adb38ee6d5d7) | Pending |
-| 2026-12-20 | [Google targets a preview of OpenAI models in its Gemini agent the week after December 9&#46;](#215cf0c85a38b69dc93ef48c117fccccc06f898afe8a54dea33bcaa3f421d0be) | Pending |
 | 2026-12-31 | [75% of Global 500 companies apply decision intelligence practices by year&#45;end 2026&#46;](#c1690a40bb543358412167cd5bc5ac9310c695c49d6226ea78a412a17f455686) | Pending |
 | 2026-12-31 | [ESA targets a Plato launch on Ariane 6 in late 2026&#46;](#b31565174cd4e26261c87e2486102806c789aead2cf42b4d214d950281b16730) | Pending |
 | 2026-12-31 | [Altman expects AI systems capable of finding novel insights to emerge in 2026&#46;](#1d593bc90724f4b44a7d72fccea0392c60e8e0b023d8db8224b4cdeb910d7e15) | Pending |
 | 2026-12-31 | [IBM targets introducing Kookaburra as its first modular processor for encoded information in 2026&#46;](#a17b30d4ccbba32c257015dfc37695635e995468a5749589c82de62e6a16c2b7) | Pending |
-| 2026-12-31 | [IBM targets Kookaburra in 2026 as a modular processor for storing and processing encoded information&#46;](#ff0b716fe571f8dfd5c4e67f2d8835bfa02fe8e488e4c9a9dc92dc517b0b8fdd) | Pending |
-| 2026-12-31 | [Stargate Norway targets 100,000 NVIDIA GPUs delivered by year&#45;end 2026&#46;](#434fbe2504eedf2c8440ae5d7d4ffc8cf67c3754895c8ee2f99e2599dc05ea92) | Pending |
-| 2026-12-31 | [CXMT reaches 257,000 DRAM wafers per month in 2026, just under 15% of global output&#46;](#341d2dec02c77b9aa40de1e6bff327b7d026ac98c2ff7973b43c72994bededf1) | Pending |
-| 2026-12-31 | [Nvidia's Vera Rubin rack&#45;scale platform becomes available in 2026 with major design changes from GB200/GB300&#46;](#d46ecad2b09b36124d82a49bdfe3ead5473468a4aa6a03ec1c92b0baa59f9e55) | Pending |
-| 2026-12-31 | [Waymo intends to offer fully driverless rides in London in 2026&#46;](#96f3b79e049480823a4e67c0b21bf0a5174f00ef9f5c232d57d164986508d4ad) | Pending |
+| 2026-12-31 | [Stargate Norway targets 100,000 NVIDIA GPUs delivered by year&#45;end 2026&#46;](#bcd5e10aca308069f87aa76f99b6ff848949ca1e46153652e1fbc6a3a10789f0) | Pending |
+| 2026-12-31 | [Waymo intends to offer fully driverless rides in London in 2026&#46;](#cb504fa4aff9f1a779f3253c23eed0a08a033f61bd6ab819cfc6b30590ebcfe8) | Pending |
 | 2026-12-31 | [OpenAI expects AI to make small novel discoveries by the end of 2026&#46;](#0e075630345acae7dca8b4ef35c58757069b7e72abd6d9111c4dcc1a7cba19af) | Pending |
 | 2026-12-31 | [IBM expects at least one quantum advantage result independently verified by the wider research community by the end of 2026&#46;](#883c8d292193dfa76364d76333b5f56ac2163902704da3c506273d85eb05ec7e) | Pending |
-| 2026-12-31 | [Waymo targets rider openings in Miami, Dallas, Houston, San Antonio and Orlando in 2026&#46;](#d47659527f5b6855d8ce9a488ff1ad2e46405afa29e154dccc04b582ac6979be) | Pending |
+| 2026-12-31 | [Waymo targets rider openings in Miami, Dallas, Houston, San Antonio and Orlando in 2026&#46;](#4f14b20a8ecfe352bf89dde4f9048e6a400a6af9107045b9edcab93f664f5f09) | Pending |
 | 2026-12-31 | [Waymo reaches one million fully autonomous rides in a week by year&#45;end 2026&#46;](#4100eff5e61d8315dee3311f871ddbfd602da5eaf2bf7385938c9179dd0fdafc) | Pending |
 | 2026-12-31 | [Aubakirova expects new infrastructure built specifically to coordinate concurrent AI agents to emerge in 2026&#46;](#c8fa0092215ca32e6a130d4b681a1c960e8491e3aaf7adbc7cc07b1392987a8f) | Pending |
 | 2026-12-31 | [Orbit Fab targets a fourth&#45;quarter 2026 launch for GRIP&#46;](#8b6a54606368232e10014e4bc667f3b64d245aa315042bfc2f0925e52be9e1ef) | Pending |
-| 2026-12-31 | [Newton expects benchmarks of LLM coding ability to be nearly saturated by year&#45;end 2026&#46;](#1f771bae26e554339d7e929dd47ce53780bd7763ae5556743ac8b4324ab68b47) | Pending |
 | 2026-12-31 | [Conditional on current improvement rates, LLM coding benchmarks are mostly saturated by year&#45;end 2026&#46;](#76119112e478415bdfdeaa06add9af9427aff144cd4ca9bddaa46ce640cb8f16) | Pending |
 | 2026-12-31 | [Joby expects to carry its first passengers in Dubai in 2026&#46;](#3627123b954a4c20a332ee7d51e7866a4cd2d7bb6dfca1ee533dcfda67002365) | Pending |
-| 2026-12-31 | [Anthropic expects close to 1 GW of AWS Trainium2 and Trainium3 capacity to come online by the end of 2026&#46;](#12da1bf2fcc618cf8ca2037a9585a9a796cdd2291f3f76073e6e048345acbe1b) | Pending |
+| 2026-12-31 | [Anthropic expects close to 1 GW of AWS Trainium2 and Trainium3 capacity to come online by the end of 2026&#46;](#4f485504e06fb1105b844a2aa2052ab3e6aa23d4065785bf6aeb9649d8bfac4f) | Pending |
 | 2026-12-31 | [The first Google audio&#45;glasses designs from Gentle Monster and Warby Parker launch in 2026&#46;](#8ef4721082b3bf53c27aee04958e5cdd5ce70638c326f2ffb1b9a379e3c23968) | Pending |
-| 2026-12-31 | [IEA projects about 20% European electric&#45;car sales growth in 2026, taking electric cars to around one third of new sales&#46;](#20a4573e00490e9806e5117b52ce2dc648fa27f3cc233d2a978fc2e0fefdb16e) | Pending |
 | 2026-12-31 | [IEA projects 23 million electric cars sold worldwide in 2026, representing 28% of global new&#45;car sales&#46;](#33e930cf8899cf92ee0a80ee5bf25d592d0244d8ac66b8c90f9f4c8d396a0b9d) | Pending |
-| 2026-12-31 | [IEA projects 23 million global electric car sales and a 28% sales share in 2026&#46;](#6f5068d99ad7fb6299d22c2bd213c63babb8cff17ca48f5d0a22bfaee6086072) | Pending |
-| 2026-12-31 | [IEA projects that electric car sales in Europe increase around 20% in 2026&#46;](#e04ca0f68dc7f96b27b72e92628195ecef7559fe05cf9bf964306df77501e014) | Pending |
+| 2026-12-31 | [IEA projects about 20% European electric&#45;car sales growth in 2026, taking electric cars to around one third of new sales&#46;](#81bdbcaf9bf7d3c58b5070be9637487c1ecdb0db1a9457013be3ca39a9263185) | Pending |
 | 2026-12-31 | [An AI system exceeds the 51&#46;1% human baseline on PostTrainBench v1&#46;1 before the end of 2026&#46;](#60b1c6f174aaad6138102c85d7b77a7a7facb9f3e7620d97a5b8c2cd9f61805c) | Pending |
-| 2026-12-31 | [Google Photos introduces a spatial gallery for Android XR in 2026&#46;](#60d87be1ac87b9ed5a625c6f756867ea0a24130e11af2140859389b04d630978) | Pending |
 | 2026-12-31 | [ESA targets flying Hera within approximately 13 km of the Didymos pair during December 2026&#46;](#8a9710a98a232ac27deb4b5a4e0c99d86e0c13325423a45779b5725403831fd8) | Pending |
 
-### 2027 (53)
+### 2027 (35)
 
 | Target | Claim | Status |
 | --- | --- | --- |
-| 2027-01-31 | [Boeing targets a Starliner&#45;1 cargo mission launch in December 2026 or January 2027&#46;](#c697874f6dc5f51f875fdf1c9e0131af0e85eb66538df625ab31fbc1eb989b1b) | Pending |
-| 2027-01-31 | [ESA targets Hera deploying both CubeSats during January 2027&#46;](#a879ac8e1262975f02c7a98ea36d07bf561e2f32d2a2362d691f448c13995532) | Pending |
-| 2027-02-08 | [NIST sets February 8, 2027 as the end of its draft risk&#45;management&#45;framework comment period&#46;](#05c46dba3fd8ae8173abe458b65955f9c20faa22e031b4290d912e90c006615b) | Pending |
-| 2027-02-17 | [The AAAI bridge on AI and operations research is scheduled for February 16–17, 2027 in Montréal&#46;](#536bcaf70d21586dcc8914ea27d8091a6a69ac7c9260b2233928c43fc5f97759) | Pending |
-| 2027-02-28 | [Google targets starting the Dynamic Search Ads sunset and automatic transition to AI Max in February 2027&#46;](#ebec8ed87526a9128a5a58811c5e7de1b84f4ec9e7f325c66084176670a518cb) | Pending |
+| 2027-01-31 | [Boeing targets a Starliner&#45;1 cargo mission launch in December 2026 or January 2027&#46;](#9e8d17aed5b271a92a124ba83eb83faa32551acb72de208f191910e4135b775e) | Pending |
+| 2027-01-31 | [ESA targets Hera deploying both CubeSats during January 2027&#46;](#9a65da2ae5163bbeeda6925d51b612012e4a3702fb0d13dc4dc5e07cf2a55cad) | Pending |
 | 2027-02-28 | [NVIDIA expects expanded Singapore testing operations to begin high&#45;volume production in February 2027&#46;](#b97574bb1851d626734fa391bd6483c7b92cbbfa151deab1fa8607b9c39eaf30) | Pending |
-| 2027-03-01 | [The SHARP healthspan trial targets primary completion by March 1, 2027&#46;](#fc013c2dd0a929e63c92c97cd686dfb1526504a3492885f63c92ce2a873ba779) | Pending |
-| 2027-03-24 | [Y Combinator schedules its Winter 2027 Demo Day for March 24&#46;](#0d3d36fe9fee0d3f08b4bbac10e27b7b0c7eff3e2e25d82e7739049038fc0620) | Pending |
-| 2027-03-31 | [AI systems matching the letter's powerful&#45;AI profile emerge by early 2027&#46;](#587bfb71d2d37e21332fe9e413b66a8e74ea83394c29876e1977eee34a2e5278) | Pending |
-| 2027-03-31 | [Orbit Fab targets an early&#45;2027 launch for its first commercial fuel shuttle&#46;](#8083f0aa6269a2996c941df0ae473857a0539a280e00553571ca6e57b7a2c563) | Pending |
+| 2027-03-31 | [AI systems matching the letter's powerful&#45;AI profile emerge by early 2027&#46;](#40d5fcc9b25c6fc2e7227fc65363151d831fce1571fb6ce9ffd8dec3978cee45) | Pending |
+| 2027-03-31 | [Orbit Fab targets an early&#45;2027 launch for its first commercial fuel shuttle&#46;](#295d5ee59a42ed1a1e6ab83267c006189b88bf363ca0e99d43422e51a93e3b0e) | Pending |
 | 2027-03-31 | [Meta targets mass deployment of MTIA 450 in early 2027&#46;](#cf5047746723b82433248e21ffadd273a96b3c17d9afa33875a75200ee1d0021) | Pending |
-| 2027-03-31 | [OpenAI and Transluce target starting a roughly eight&#45;week follow&#45;on assessment in early 2027&#46;](#d83cd149e30b423d433cb71d444afee68efbadac58615c38348e8dad7a3f628e) | Pending |
-| 2027-03-31 | [Lilly targets submitting retatrutide for U&#46;S&#46; approval in obesity by the end of Q1 2027&#46;](#c0b8c0e0e1653910729ecbdb0bf2601863c7507352779b13570992dec687a96c) | Pending |
-| 2027-06-30 | [NASA's SunRISE mission will not launch in the first half of 2027&#46;](#041370fca109a80edee511facb68732046416b45c0f1af371c7670f52f40ff1b) | Pending |
-| 2027-06-30 | [NVIDIA expects Unimicron's KF substrate expansion in Taiwan to begin adding capacity in Q2 2027&#46;](#b92114f9fcbee2492be93583212cf0a8bb21b8340b876a316720f8ebb7d78164) | Pending |
+| 2027-06-30 | [NVIDIA expects Unimicron's KF substrate expansion in Taiwan to begin adding capacity in Q2 2027&#46;](#86aab817862b29f9a615848c81e26e4a93b3ab23388935925462dbaa1a9194b5) | Pending |
 | 2027-06-30 | [NVIDIA reports SPIL targets 15× optical&#45;engine capacity by mid&#45;2027&#46;](#c9337a24abf1a3211a868da8d32f5b21b4dd4c96a85c7849389c1bb9b296a6d3) | Pending |
 | 2027-07-31 | [The Artemis III mission envisioned in December 2024 is targeted for mid&#45;2027&#46;](#8f7d12f8d443099b2b853241ec7206be824d5a388d34af15ba3f75705f620cc8) | Pending |
-| 2027-09-30 | [Neuralink targets September 2027 for primary completion of PRIME&#46;](#a5edf9f299f162629e2acedbc0692e560a2db8ef37d8fbfe9d1acb5687b05c1f) | Pending |
-| 2027-11-19 | [Y Combinator schedules its Fall 2027 Demo Day for November 19&#46;](#27a7ae758b522da03a7630d7fc6db0dca368694f64ff23d7a26cfa09b3fd5b77) | Pending |
-| 2027-12-01 | [The SHARP healthspan trial targets full completion by December 1, 2027&#46;](#6876c6cc44c16fd4c5f8879fc1fa484e8855030c38911d3c30b272222191411c) | Pending |
 | 2027-12-02 | [The Commission announces a December 2, 2027 applicability date for the specified categories of high&#45;risk AI&#46;](#4567165b6df44190549ae7dae31f68126efdf5fda6bbad0d5e2d152cae290a45) | Pending |
 | 2027-12-31 | [NIST expects to publish a final post&#45;quantum HQC encryption standard in 2027&#46;](#c40b5cc34871e6805ecb0f16fc607710efb1fa1a3e818cb8bc95443c21fdfab2) | Pending |
-| 2027-12-31 | [TSMC targets volume production of 9&#46;5&#45;reticle CoWoS packaging in 2027&#46;](#2ff7b6f0d137b494b152d2c6cac863201ac66d342dc357ef4fe98375915929c4) | Pending |
+| 2027-12-31 | [TSMC targets volume production of 9&#46;5&#45;reticle CoWoS packaging in 2027&#46;](#c8a15d5141e6a64cd9fba8c78bad27010ed538d5588376de6a1cc589941f57f6) | Pending |
 | 2027-12-31 | [IBM targets a Cockatoo demonstration that entangles two Kookaburra modules in 2027&#46;](#2b85df6272874e23240fe8eaa99f883125f0ccf02931e403db8f96222381fd36) | Pending |
-| 2027-12-31 | [IBM targets a 2027 Cockatoo demonstration entangling two Kookaburra modules through L&#45;couplers&#46;](#75cbaf312595bbbf6123e3adfeaf570a85bf7ae876b30d6585e4b58512e4af6c) | Pending |
-| 2027-12-31 | [Altman identifies 2027 as a possible arrival date for robots that carry out real&#45;world tasks&#46;](#dbfabc2413a3177837f8a1e5161836182ee468dec618505333eeabf89c8498d8) | Pending |
-| 2027-12-31 | [Nvidia accounts for the largest share of HBM demand in 2027, supported by high HBM capacity per Rubin Ultra GPU&#46;](#fab5a36e4f60dabcf7c2eed9e513d275ac8ca930b5db19baa797604391f01aae) | Pending |
-| 2027-12-31 | [SMIC's 7nm&#45;and&#45;below capacity rises to 80,000 wafer starts per month during 2027&#46;](#d711bdf8b8e078a6621e2b7236d24493822d78b9f9b2119e43e03adf86707315) | Pending |
-| 2027-12-31 | [NASA targets delivery of VIPER to the Moon on the second Blue Moon MK1 by end of 2027, conditional on exercising the contracted option&#46;](#c1be9125e0c6bb4eab3d91ffe491deee8bbd799d141f90a1442becad8cdde2d8) | Pending |
-| 2027-12-31 | [IBM plans to broaden Qiskit's computational libraries for areas including machine learning and optimization by the end of 2027&#46;](#29fa2c8c0f4256fe2795e8b710d48844f3e4b5c96c6c298f006f23a1c9b3f853) | Pending |
-| 2027-12-31 | [IBM expects a Nighthawk iteration able to handle circuits of up to 10,000 gates in 2027&#46;](#f780a7c546232241c33428bebd8834feeb61ee0ecac4f8192af25ca6624954a7) | Pending |
+| 2027-12-31 | [NASA targets delivery of VIPER to the Moon on the second Blue Moon MK1 by end of 2027, conditional on exercising the contracted option&#46;](#f6a25397607ad99e75b80813930dc98899ad4953dbc43bb5c436bf4e89217960) | Pending |
+| 2027-12-31 | [IBM plans to broaden Qiskit's computational libraries for areas including machine learning and optimization by the end of 2027&#46;](#1ad1b0e30c0ab80777abc97fda536a8ad4bf2a74152fe348052a258febe80702) | Pending |
+| 2027-12-31 | [IBM expects a Nighthawk iteration able to handle circuits of up to 10,000 gates in 2027&#46;](#3b2e88d225ccfff618e3276c7d939c8b98d20cdbc3c72cd110141cabef3b2400) | Pending |
 | 2027-12-31 | [Alkhadra targets an operational commercial demonstration plant for Lithios by the end of 2027&#46;](#d6a97d27d6d4be06d5bb0d5896b5cb89162cc4041e3052cb68af301d3f46f413) | Pending |
 | 2027-12-31 | [AMD targets an Instinct MI500 series launch in 2027&#46;](#fce920eca2e43af3041ceafb599dac0bb7ee1a485b33dbdde4280dc434cbfd16) | Pending |
 | 2027-12-31 | [U&#46;S&#46; crude oil production averages about 13&#46;3 million barrels per day in 2027&#46;](#8a84ee7015bd02d9e63a2505934e2761eed7e1c54984056110a31b1bb9f1b250) | Pending |
 | 2027-12-31 | [Joby targets a production rate of four aircraft per month in 2027&#46;](#613c699950581041dc6d290ab39dfc7e65e6f2f555ddf49f6d8d209a3508ab80) | Pending |
-| 2027-12-31 | [The redesigned Artemis III conducts low&#45;Earth&#45;orbit testing in 2027&#46;](#d6891c38fb98111ac94ed14410d5222a63044a53ecca0861fc48935a9df3f5f7) | Pending |
+| 2027-12-31 | [The redesigned Artemis III conducts low&#45;Earth&#45;orbit testing in 2027&#46;](#ba88ded65d4343c5859b74772abc533f5d235978151501359feb1bec24ccce66) | Pending |
 | 2027-12-31 | [Meta targets mass deployment of MTIA 500 in 2027&#46;](#44e93f95a5142bfb8562f4d110c788833e93e895dbf028973c34e3d7f40e9f29) | Pending |
 | 2027-12-31 | [Anthropic targets initial operational capacity in 2027 under its Google and Broadcom compute deal&#46;](#386ba093b65693444622891e90900c270eb9c9c313a616ccede0f2dfa7aedaed) | Pending |
 | 2027-12-31 | [The Google–Blackstone TPU cloud targets bringing 500 MW of capacity online in 2027&#46;](#43612438aa4c88e99cfa57ce86d8d02d8773cc5010cdc62d48f7c15b7fba33b8) | Pending |
 | 2027-12-31 | [Figure targets starting deployment of Vera Rubin compute at the Nscale Barstow site in the second half of 2027&#46;](#3ba2df2e5e629a4ed3f06c5b001436de9d247d0e055f9e6d24fe30ae33047813) | Pending |
-| 2027-12-31 | [Stripe targets launching Stripe Capital for eligible Japanese businesses in 2027&#46;](#23b47cdfa59d03878df4fd2d90b21c3b19e64acfde43710557d4a1f9ecfd268e) | Pending |
 | 2027-12-31 | [Most of the more than 24 GW of advanced&#45;construction data centers in the article's cohort is delivered in 2027&#46;](#dfddf2e7e09d7e618a149fdcc57a39e06f33a5ade239383a3e8ece08f82e5752) | Pending |
-| 2027-12-31 | [NVIDIA expects its semiconductor testing capacity to double from 2026 to 2027&#46;](#658f90cc162e8f4191bdffe5b136ed5a94cd2ef74f543be7af4d3382e3a1dce4) | Pending |
+| 2027-12-31 | [NVIDIA expects its semiconductor testing capacity to double from 2026 to 2027&#46;](#e4fe5af1e313443adca21b247a1dff96dc6410fd186ed416fbd772ab26a430a3) | Pending |
 | 2027-12-31 | [Launches for SKY Perfect JSAT's ten Planet Pelican satellites begin during 2027&#46;](#e5bb5eaef4e32307adb60f4eb655d00bbc069430de70ed5cc563e5615e4e4e7a) | Pending |
-| 2027-12-31 | [IBM targets connecting two Nighthawk r3 processors into a 1,040&#45;qubit system in 2027&#46;](#aec0e471ab2c3938f8418292e4e372f265707afb6bd04b87beefaac0226ca5cb) | Pending |
+| 2027-12-31 | [IBM targets connecting two Nighthawk r3 processors into a 1,040&#45;qubit system in 2027&#46;](#c764be6bc269aa60055b5d021f1fe0a13169b1aaa50071026346e5245b30f223) | Pending |
 | 2027-12-31 | [No AI system reaches what the speaker calls superintelligence during 2027&#46;](#3a84322a01a8f7c8a186e3a3e9202602508e5799cb3d1bb9d4dbd7720cfa90c9) | Pending |
 | 2027-12-31 | [AWS targets Trainium4 availability in the second half of 2027&#46;](#0980f9462b78fe1b9fbfdbeab9961a06041b68f833570186c3b1ec219664834e) | Pending |
 | 2027-12-31 | [OpenAI completes an IPO during 2027&#46;](#713614ff3bcc6423bf232edc97eda96f832dd94ef8619fb5b6cc41ed10649de9) | Pending |
 | 2027-12-31 | [EIA projects global liquid&#45;fuels demand to rise by 1&#46;9 million barrels per day in 2027&#46;](#0d387cfe43d6813454daa86a1645d7af12c087cddfddf4ff748e840359643c27) | Pending |
-| 2027-12-31 | [EIA expects three Gulf Coast export facilities to start producing LNG in 2027&#46;](#19ecbc3eebb25f5ac83f5fef23b0025baee60ba38f449429d51f7296acd8d093) | Pending |
-| 2027-12-31 | [EIA projects U&#46;S&#46; LNG exports to average about 19 billion cubic feet per day in 2027&#46;](#7876d75e69ce12d3ff3b3e207a65c4988fb77c0aec5a4540b23efbd545fd26a2) | Pending |
 | 2027-12-31 | [Three U&#46;S&#46; Gulf Coast facilities start producing LNG in 2027&#46;](#c112d309e14334974ed29a57848d9fd19ff9203250f2aef90b3ec1926e91e523) | Pending |
 | 2027-12-31 | [EIA projects U&#46;S&#46; LNG gross exports average about 19 billion cubic feet per day in 2027&#46;](#c4a10c3e9d005931f1e2bb6d9d8d393111739b72b281021f759013c1b470c79d) | Pending |
 
-### 2028 (18)
+### 2028 (16)
 
 | Target | Claim | Status |
 | --- | --- | --- |
 | 2028-07-31 | [NASA targets a July 2028 launch for Dragonfly&#46;](#1cc997ad52bfdb9b8d598d499c43e56a7f22863af2d08067a55688ca47b47b62) | Pending |
 | 2028-08-02 | [The Commission announces an August 2, 2028 applicability date for high&#45;risk AI rules covering systems integrated into regulated products&#46;](#45e7170d87bfed6bbf414d09b6106ddfbf3ce15a48d0f4b5d432efe7abe01933) | Pending |
 | 2028-12-31 | [Helion's first commercial fusion plant supplying Microsoft is online by year&#45;end 2028&#46;](#550053cdf5dfbeb5325db916c6a35eeb61cb5edf199b2202075b5d4f49b9c966) | Pending |
-| 2028-12-31 | [U&#46;S&#46; data centers consume 325–580 TWh in 2028&#46;](#96bef55da3f17ef923b5d5ee589c401641f6331a6bde81bd06a78f0a5fc779e8) | Pending |
+| 2028-12-31 | [U&#46;S&#46; data centers consume 325–580 TWh in 2028&#46;](#8bea083bfe42a8c82dcd93a0f10f44410e5a7070029d3a71788e20e0c083ea1a) | Pending |
 | 2028-12-31 | [Data centers use about 6&#46;7–12% of U&#46;S&#46; electricity in 2028&#46;](#dfb901f4705a3588b181902d1976f343873a5d79de36e4d8f45898d0069c2670) | Pending |
 | 2028-12-31 | [TSMC targets entering production of the A14 logic process in 2028&#46;](#ea57096f5b7b2b8250abbddca5f9832d214006f7c3aea375bbf62128f9997ec2) | Pending |
-| 2028-12-31 | [OpenAI expects AI systems capable of more significant original discoveries from 2028 onward&#46;](#4769a50e4f9ec9e22bb0e88faaaef54e6b67a2e8e679f745d28b0df98dde49f8) | Pending |
-| 2028-12-31 | [The Helion plant under agreement with Microsoft first delivers electricity in 2028&#46;](#cd4817a60c335b5e796fb07fa840621b748e3e764f5241adedefa50eb98bce13) | Pending |
+| 2028-12-31 | [OpenAI expects AI systems capable of more significant original discoveries from 2028 onward&#46;](#e9e9933f4111841a5dbe81d132d69b2d33cbe74a1cbab214560cfb9344a331ec) | Pending |
 | 2028-12-31 | [Atlas humanoids begin deployment in validated Hyundai factory processes in 2028&#46;](#c4a980e0f721d5ac4b18f39268bab4288675961d90907dd2a00325a35d3f3021) | Pending |
-| 2028-12-31 | [Extrapolating METR's task horizon trend, Grady and Huang project agents will reliably complete tasks that take human experts a full day by the end of 2028&#46;](#70dcc3eae552fce30120695f8e6a7af4a7def8ca7621ebff0abbea16f3ff435a) | Pending |
+| 2028-12-31 | [Extrapolating METR's task horizon trend, Grady and Huang project agents will reliably complete tasks that take human experts a full day by the end of 2028&#46;](#80f63770ff48ecaf3cba051735e7821ff7a13c42cc52da066d84821468dd4991) | Pending |
 | 2028-12-31 | [ESA targets launching Ramses in 2028&#46;](#59dc1f2ee96986f593db24f83e9808e9916144f240e50d57eeddc93178928562) | Pending |
-| 2028-12-31 | [NASA targets an Artemis IV lunar landing in 2028 under the revised architecture&#46;](#23c785014fe8a968d1e0a944b958f9954f69da6c4f4e5c762538ecdbce516a33) | Pending |
+| 2028-12-31 | [NASA targets an Artemis IV lunar landing in 2028 under the revised architecture&#46;](#281fcfdb296d5d6fb018d1f445fd9c864b192005191ead77e0b3879eaab4525f) | Pending |
 | 2028-12-31 | [NASA targets a 2028 launch for the ESA Rosalind Franklin Mars rover&#46;](#7e78c4ebfcc44f5382e10c50182594d0364b3c38646ed48cf966021a434330fe) | Pending |
-| 2028-12-31 | [Anthropic expects transformative AI systems by 2028&#46;](#766746c86c97d2ac13d6706180147c0e19438053d2531af7e1345e518401b215) | Pending |
-| 2028-12-31 | [AWS targets deploying two million additional NVIDIA GPUs from the named generations over 2027–2028&#46;](#3db6ccd90f77cab61bf9c91bc6e29ca58d58a287e8ccc557275ef867bcb8bfe7) | Pending |
+| 2028-12-31 | [Anthropic expects transformative AI systems by 2028&#46;](#eeb9cb278b8d37a1297043e5a5e206f9d51a225e5c272ff64e6117c1fa7d8734) | Pending |
+| 2028-12-31 | [AWS targets deploying two million additional NVIDIA GPUs from the named generations over 2027–2028&#46;](#51cd8fad1f60aabc38606d86b8f6b4445919697e71c447c864d50af18f6df11b) | Pending |
 | 2028-12-31 | [Boeing targets a crewed Starliner&#45;2 flight in 2028&#46;](#8d535cfd9cd55bd75294da8f75f353bd2f9cb376b8cdee80e22418a5763f83a0) | Pending |
 | 2028-12-31 | [NVIDIA reports Amkor targets increasing advanced packaging capacity by more than 300% by end&#45;2028&#46;](#51879e5341352f8096ffc77d48448f8124115483c3dc4ffce93bb1681953f1d9) | Pending |
-| 2028-12-31 | [Intel's 14A comes out in 2028 and has transistor density comparable to TSMC N2&#46;](#267efbef1c16bfe5c5b7236cf59b5756e6f009030994920959f233c2ac61187e) | Pending |
 
 ### 2029 (7)
 
@@ -216,7 +167,7 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2029-03-19 | [Conditional on persistence of the measured trend, general&#45;purpose agents handle a broad range of week&#45;long tasks two to four years after publication&#46;](#61c727ee68fbe37fcdc23bec4ffdaa1634fd8e6e0f8c9b2af64b416fcc02b481) | Pending |
 | 2029-04-13 | [ESA targets a Ramses rendezvous with Apophis by its April 13, 2029 Earth flyby&#46;](#0f979281c73cca225a9c418e874a428e3a76ba780e59a6f92cefe346ca51d534) | Pending |
 | 2029-05-19 | [ESA plans a three&#45;year Smile mission&#46;](#eb2bfe72f363f5ad0b7a09b0c1d14ae92f8fa15c45ddb280a2b2c07e2dcf295c) | Pending |
-| 2029-05-31 | [ESA expects NASA's OSIRIS&#45;APEX to arrive at Apophis roughly a month after April 13, 2029&#46;](#7dc5444778560f924eb035813a09eb3e0c5d34ef6512cb944c056c6b807497e6) | Pending |
+| 2029-05-31 | [ESA expects NASA's OSIRIS&#45;APEX to arrive at Apophis roughly a month after April 13, 2029&#46;](#0f83cda459f24992a0290c5bb829de5c061c1cb6b4716af49f60524083b6c107) | Pending |
 | 2029-12-31 | [The Helion plant targets power generation of at least 50 MW after a one&#45;year ramp&#45;up&#46;](#2556299ec6b44056c2b18e9f1ef56ff1e93f5453c1fdac85c553bcb0ffd0cc90) | Pending |
 | 2029-12-31 | [IBM targets a 200&#45;logical&#45;qubit Starling system supporting 100 million quantum operations by 2029&#46;](#7205b9e9c279b3c586e00d31c21a7eca396c8cb1bc446957520dd638f0991fe4) | Pending |
 | 2029-12-31 | [Alkhadra targets a kiloton&#45;per&#45;year commercial Lithios facility before 2030&#46;](#5c8a6b1ab895e297e1b86620b1dee61b4c502f98ef2469af5359b9a6f51f4823) | Pending |
@@ -225,29 +176,28 @@ The target year is when a claim can be checked; the publication year is when it 
 
 | Target | Claim | Status |
 | --- | --- | --- |
-| 2030-12-31 | [Microsoft targets companywide carbon negativity by 2030&#46;](#ca3860f9db4ab50e0beaf17e5bd79e1345e06c36593670c19bc1c286c323c42d) | Pending |
+| 2030-12-31 | [Microsoft targets companywide carbon negativity by 2030&#46;](#0491d1561abf0e60518c6e9abc3d4cbc0b3481b50d4ca43855c6a51411b1c61d) | Pending |
 | 2030-12-31 | [Google targets enabling 5 GW of new carbon&#45;free generating capacity across its key manufacturing regions by 2030&#46;](#394b990af128b5c5d71db68b92d5a1793720e049e612ed853ebbb1a7193aa22f) | Pending |
 | 2030-12-31 | [Google targets 24/7 carbon&#45;free energy at all its data centers and campuses worldwide by 2030&#46;](#3ce763c0aa5debedbaca5fc048b07d4d6c99da30bee81daf0649bf20e1ac0df2) | Pending |
 | 2030-12-31 | [Training runs of 2e29 FLOP are likely technically feasible by the end of 2030&#46;](#14db66d10864298f66ddf1eb1e0b04ccaf081a78bea089b66983db8aba8fbd3d) | Pending |
-| 2030-12-31 | [The Google–Kairos agreement targets bringing a first SMR online by 2030&#46;](#6c0f9268db340803308a673e7225486f41df45da71da4921c331ee3d8285f1d1) | Pending |
+| 2030-12-31 | [The Google–Kairos agreement targets bringing a first SMR online by 2030&#46;](#82917ae01638931c5cce294ccb4d8f6926eebc59f3c24ac8bbc0692948e2cfc7) | Pending |
 | 2030-12-31 | [Under 2024 policy settings, the global energy&#45;efficiency improvement rate falls short of doubling by 2030&#46;](#4ee0f48d7f85e8df1cfe833c883296670d57f5f7449320cd909ef8d444844abd) | Pending |
 | 2030-12-31 | [IEA projects approximately 945 TWh of global data centre electricity consumption in 2030&#46;](#362221dbc981672dd33e916475f35cdc2eb10decdb5dc6108aebc32a48bded2c) | Pending |
 | 2030-12-31 | [IEA projects that data centres account for nearly half of U&#46;S&#46; electricity demand growth from its 2024 baseline through 2030&#46;](#c0668586c36278807884a5c8d7684550310f9251da3083f94bb4f5011fdc03c1) | Pending |
 | 2030-12-31 | [IEA expects electric cars to exceed 40% of worldwide new car sales by 2030&#46;](#dd63f5da5e19fe75d3317ef7b8d017f45a6fdb04901dd7d627e42a46d2df7c81) | Pending |
-| 2030-12-31 | [Atlas factory deployments extend to component assembly by 2030&#46;](#800594eb0ef791bfbdc02ed0ab4699f3c57ca4aab8575d2efe1591c265fb1218) | Pending |
+| 2030-12-31 | [Atlas factory deployments extend to component assembly by 2030&#46;](#1b9499c0bcf0a81b9378bde4839bb680c72dcf66a95faea35422f320c9ae04cc) | Pending |
 | 2030-12-31 | [US LNG export capacity reaches 27&#46;7 Bcf/day by 2030&#46;](#45e2fdda8ee209b0ec5eed6acc99966a674b6e35a279bc0063da5d1d9c6cdb9a) | Pending |
 | 2030-12-31 | [By 2030 at least one AI system matches top human experts across fields, after AI accelerates AI research&#46;](#18bf0fad81af5bbb6a3d4aff346beac00d00a8581cd00aa93c48ee7c825a7ad0) | Pending |
 
-### 2031 (6)
+### 2031 (5)
 
 | Target | Claim | Status |
 | --- | --- | --- |
-| 2031-01-31 | [Neuralink targets January 2031 for full completion of PRIME&#46;](#903abcc39e0d7ad35142b7f37ba0e6bff3b14fb855b6225c12f71daba844a2e0) | Pending |
-| 2031-12-31 | [IEA projects an increase of 2,075 GW in utility&#45;scale solar PV capacity worldwide from 2026 to 2031&#46;](#5a31cea06dfe1da0a88abc8f6dac961346a688b9a46d7aae4eb2c134df3551f1) | Pending |
-| 2031-12-31 | [IEA projects almost 800 GW per year of global net renewable capacity additions on average in 2026–2031&#46;](#68d70d6fe92956bb33f8e905de282c54b669643ccf372aeded9f610e1ab224f1) | Pending |
-| 2031-12-31 | [IEA projects 1,530 GW of worldwide distributed solar PV capacity additions from 2026 to 2031&#46;](#6e90f379d5ed9a9b179b602fae03b550609a0b6d5083aec9e329847d2b9536fb) | Pending |
-| 2031-12-31 | [IEA projects European renewable power capacity additions averaging around 100 GW per year from 2026 through 2031&#46;](#7e9251147331e3391eaad20d1895bd068698c02887a4d0eac6cd58854c63aab7) | Pending |
-| 2031-12-31 | [IEA projects annual renewable capacity additions outside China rise 27% from 2025 to 2031 in its main case&#46;](#9905d18453a83f5f051da44024c6a76d55c753255582511ee216108ae5887e1e) | Pending |
+| 2031-12-31 | [IEA projects an increase of 2,075 GW in utility&#45;scale solar PV capacity worldwide from 2026 to 2031&#46;](#50abfb1bb1f5358bbde60b12f39eed926cd91fa4ea05beb8cabe03393b5cf3d8) | Pending |
+| 2031-12-31 | [IEA projects 1,530 GW of worldwide distributed solar PV capacity additions from 2026 to 2031&#46;](#5fdf2b6019013a802a27bf4c9852f28a51b9f7934d5e137c2ded9f3b5ccd7849) | Pending |
+| 2031-12-31 | [IEA projects European renewable power capacity additions averaging around 100 GW per year from 2026 through 2031&#46;](#770878ad4961bce649199fe4d3b9630d1c378c55c2bf5b9618abfecc4c5e7c93) | Pending |
+| 2031-12-31 | [IEA projects annual renewable capacity additions outside China rise 27% from 2025 to 2031 in its main case&#46;](#971829bfd95940d9371dc3ff4f13877d4e333028ae948dd02598aa3ba22ed242) | Pending |
+| 2031-12-31 | [IEA projects almost 800 GW per year of global net renewable capacity additions on average in 2026–2031&#46;](#e83e6363b1653dd5eef97761eee1ca61d1adb805ad6c4cbb78b7d2c97a4e4813) | Pending |
 
 ### 2032 (2)
 
@@ -256,51 +206,48 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2032-12-31 | [Full battery&#45;electric vehicles reach 50% of US new light&#45;duty sales in 2032 in most AEO2026 cases&#46;](#934b8ee8b7523959e6807086e2e5da93e10ef942f66185bfcadde804ff4062e3) | Pending |
 | 2032-12-31 | [Automated researchers do not match the best human AI researchers by the end of 2032, conditional on labs not intentionally slowing down&#46;](#b78f38b5fc4b1afadfd7c3c859cb2093f0e95d6056451a31697e2112ae03c77e) | Pending |
 
-### 2033 (2)
+### 2033 (1)
 
 | Target | Claim | Status |
 | --- | --- | --- |
-| 2033-12-31 | [CFS expects its Virginia ARC station to supply the grid in the early 2030s&#46;](#0a6c03fe3bc77e09f50f41b8221d9384a0549163c295a81787788c696ba28d5e) | Pending |
-| 2033-12-31 | [By 2033, AI&#45;run asteroid mining firms may be bidding on contracts that human&#45;supervised competitors avoid&#46;](#dcba29555a1f1c61a8b7bd93b9d04359e7b433d6d762182b0a827f3199889a0e) | Pending |
+| 2033-12-31 | [CFS expects its Virginia ARC station to supply the grid in the early 2030s&#46;](#695e6c045c41a90155b63c75abd08967493e8ca19dd8ac3dca15a16ca0f2b057) | Pending |
 
 ### 2034 (4)
 
 | Target | Claim | Status |
 | --- | --- | --- |
-| 2034-12-31 | [NASA targets Dragonfly arrival at Titan in 2034&#46;](#d9314e188fcf936329a2c8c144c50c4f7f228cd9495c660e19e38cd8a65c30e6) | Pending |
-| 2034-12-31 | [The July 2024 working baseline places ITER's Start of Research Operation in 2034&#46;](#b8c0cd8f57d710c551c83394567224d8c610fa642f3a728e18f117d713ea8bdc) | Pending |
-| 2034-12-31 | [BLS projects U&#46;S&#46; employment in computer and mathematical occupations grows 10&#46;1% from 2024 to 2034&#46;](#7e9cbe930eb2d2213fc4045a60015763d54e5898141ba1ceac870abc91533a76) | Pending |
-| 2034-12-31 | [Extrapolating METR's trend, Grady and Huang project agents will reliably complete tasks that take a human expert a year by the end of 2034&#46;](#bc85b51e439439f7b798da3323b9d04c20f407b90608c95934ae2edb680dbc93) | Pending |
+| 2034-12-31 | [NASA targets Dragonfly arrival at Titan in 2034&#46;](#49c8b9709c5c8df6c2e551211b71b41986f1bbacb2ce106f091fce19aa3cae69) | Pending |
+| 2034-12-31 | [The July 2024 working baseline places ITER's Start of Research Operation in 2034&#46;](#6419ccedba83047f734c8483d9a3b874ff3430d34d2e43c70b626a04a55f8cc3) | Pending |
+| 2034-12-31 | [BLS projects U&#46;S&#46; employment in computer and mathematical occupations grows 10&#46;1% from 2024 to 2034&#46;](#ca9c9e4b60e84ebb2e0f4a217deb3f2e6ea841770c2e5be87d956cd469f102f2) | Pending |
+| 2034-12-31 | [Extrapolating METR's trend, Grady and Huang project agents will reliably complete tasks that take a human expert a year by the end of 2034&#46;](#fcf9d6f5311b5fbd223e3f21c085a3c11b7cb639d3effdd96e62097d34622d30) | Pending |
 
-### 2035 (26)
+### 2035 (24)
 
 | Target | Claim | Status |
 | --- | --- | --- |
-| 2035-12-31 | [The Google–Kairos agreement targets additional reactor deployments by 2035&#46;](#a608ff43370c53036431128647d658fb5c9ebd368ee1d58dc64ca4262e511279) | Pending |
-| 2035-12-31 | [IEA projects that renewable generation meeting data centre demand rises by more than 450 TWh through 2035&#46;](#2740ba747eac5ff1176bcc06bed94837533b8986748cf037c9b913b99dfd6645) | Pending |
+| 2035-12-31 | [The Google–Kairos agreement targets additional reactor deployments by 2035&#46;](#250afe6539f25c150399f83cd64493a6ffe6b9263751d4eaf165d898a7f45ffd) | Pending |
+| 2035-12-31 | [IEA projects that renewable generation meeting data centre demand rises by more than 450 TWh through 2035&#46;](#f422c7375ddeb11283c9573236ef9a3f6c8d8f0ca5710c3cf6c45753ea645f68) | Pending |
 | 2035-12-31 | [Under the Current Policies Scenario, global energy demand in 2035 is about 90 EJ above the WEO 2025 baseline&#46;](#0f85c219aefe2e813877aa9762891b61fe5c94b566063a13becba3df220f4b28) | Pending |
 | 2035-12-31 | [Global installed nuclear power capacity rises by at least a third by 2035 from the WEO 2025 baseline&#46;](#da43bffa83777a8d51409f833eb514e7a96a3ac130da4fee696f704055939d9c) | Pending |
 | 2035-12-31 | [IEA projects the 2035 global EV fleet to exceed six times its 2025 size, with as many as 510 million in its scenarios&#46;](#1093fd89bc20d4bcaee73f87490431aaeaada54fb1e313e880c5772a6e550525) | Pending |
-| 2035-12-31 | [U&#46;S&#46; operations research analyst employment grows 12% from 2025 to 2035&#46;](#04f7900a37beef732309945f97a7e0268d9abe2a2c2c4c3d9196a6e601be1020) | Pending |
-| 2035-12-31 | [BLS projects U&#46;S&#46; employment of data scientists to grow 35% from 2025 to 2035&#46;](#06a594c859ff03f9decc16efe748bfc2fefe50f9e920d39ec4cce9a5a475273f) | Pending |
 | 2035-12-31 | [The utilities sector grows U&#46;S&#46; employment by 9&#46;8% from 2025 to 2035&#46;](#086b118de560124e2d9d499673010210dde11676b0cf2fdf3b9d569fe88d4c68) | Pending |
 | 2035-12-31 | [BLS projects U&#46;S&#46; employment of computer and information research scientists to grow 22% from 2025 to 2035&#46;](#1239dd2c25d7f034ca88c3043b1457f7399a0db8e55415336d6329cde84284c9) | Pending |
 | 2035-12-31 | [BLS projects U&#46;S&#46; employment of aerospace engineers to grow 8% from 2025 to 2035&#46;](#1653d59f20cbbe908dcccfb64f99d120ac02dd64f4ff3f4405a35065d16ae4b5) | Pending |
-| 2035-12-31 | [BLS projects 7&#46;5% U&#46;S&#46; employment growth for life, physical and social science occupations from 2025 to 2035&#46;](#33971904fff845479a472fc1467f7a9b45d9414ea84d82c90160b452131ba9a7) | Pending |
-| 2035-12-31 | [U&#46;S&#46; employment in other electrical equipment and component manufacturing grows 25&#46;9% from 2025 to 2035&#46;](#48673222daa1dc52a0f4b638c9eb2358524cc5a71077f73b6bf087685e26326e) | Pending |
-| 2035-12-31 | [BLS projects that services for older people and people with disabilities add 625,400 U&#46;S&#46; jobs between 2025 and 2035&#46;](#5785c57dc11f8552e8e4f54e3b11b28cf2f59fcefd08ca27f3f2e3b3df6d68cb) | Pending |
+| 2035-12-31 | [U&#46;S&#46; computing infrastructure, data processing and web hosting employment grows 25&#46;1% from 2025 to 2035&#46;](#1d516ae0ef8846600fe4d589da74b6f57336561ce3df33bde4b6876023d0d789) | Pending |
+| 2035-12-31 | [BLS projects U&#46;S&#46; employment of wind turbine technicians to grow 30% from 2025 to 2035&#46;](#29a98fb4958332a8b4e0a985b26868c839e377c9b728dbd4210f4e9912506668) | Pending |
+| 2035-12-31 | [BLS projects U&#46;S&#46; employment of data scientists to grow 35% from 2025 to 2035&#46;](#3e50c6a788fb74c47914de27471b10a281f9e84a25997c3cd65eab7d7c708afb) | Pending |
+| 2035-12-31 | [BLS projects U&#46;S&#46; employment of information security analysts to grow 21% from 2025 to 2035&#46;](#5ce9e6c56d2c420f2a6be884117bfb64a2123d12de96f57fa81e70fe063de3fe) | Pending |
 | 2035-12-31 | [BLS projects U&#46;S&#46; employment of mathematicians and statisticians to grow 10% from 2025 to 2035&#46;](#5e023be13d207e7dd9baa926b97e21e456a66b2017931245f28919b3b4e96417) | Pending |
-| 2035-12-31 | [BLS projects 25&#46;9% U&#46;S&#46; employment growth in other electrical equipment and component manufacturing from 2025 to 2035&#46;](#6d0f0519e223736028dd6a19354ae76c21c079b9c486ffc2a6f80be7ecbaf26a) | Pending |
 | 2035-12-31 | [BLS projects 7&#46;3% U&#46;S&#46; employment growth for computer and mathematical occupations from 2025 to 2035&#46;](#7034123341925901b96ecc96516ec983c1de4efd4582542d9e3282afbfe25a9f) | Pending |
 | 2035-12-31 | [U&#46;S&#46; operations research analysts average about 7,500 annual openings from 2025 to 2035&#46;](#742683f775f1269f577919716c9e7590ad1d9de4910fb3d81a05a164a9564c92) | Pending |
-| 2035-12-31 | [BLS projects U&#46;S&#46; employment of information security analysts to grow 21% from 2025 to 2035&#46;](#87ba66c553631bc5310c6dce57690ccd75804faafae38522a02580e2d2de5441) | Pending |
+| 2035-12-31 | [BLS projects that services for older people and people with disabilities add 625,400 U&#46;S&#46; jobs between 2025 and 2035&#46;](#8892872504bbd4056b14afc9fc6e55cd8a84d5e105633cf529b9568017c3a0d9) | Pending |
+| 2035-12-31 | [BLS projects 7&#46;5% U&#46;S&#46; employment growth for life, physical and social science occupations from 2025 to 2035&#46;](#9a773a489aff45f7a36e6f50a5d9a5422448d53058d6c421f287006472e7619b) | Pending |
 | 2035-12-31 | [BLS projects U&#46;S&#46; employment of software developers, quality assurance analysts, and testers to grow 10% from 2025 to 2035&#46;](#9e21e6fae78d73371ce1a8058c22c7524bee0e9a95a6c965d7dacb6d7020607a) | Pending |
-| 2035-12-31 | [BLS projects 25&#46;1% U&#46;S&#46; employment growth and 120,400 net new jobs in computing infrastructure providers, data processing, web hosting and related services by 2035&#46;](#a4e187f98e976286cd934c3b114ecab2a4247883ff5c9e5bf6e5f1a15f77ed21) | Pending |
-| 2035-12-31 | [U&#46;S&#46; computing infrastructure, data processing and web hosting employment grows 25&#46;1% from 2025 to 2035&#46;](#a70d0d4bc1ce8ebf371758b0fbd0058e9ea8bb430f65e38373ab943ee678d80b) | Pending |
 | 2035-12-31 | [BLS projects 36&#46;5% U&#46;S&#46; employment growth for solar photovoltaic installers from 2025 to 2035&#46;](#a877a87dfd3eb5a0606cf8441173e8e4309be3c475b6ca5bc9b416fb11fd6e8a) | Pending |
 | 2035-12-31 | [BLS projects U&#46;S&#46; employment of industrial engineers to grow 12% from 2025 to 2035&#46;](#c332886e97411cbe34612cfd00c400f50407444d9a7ae1950c11ebafd448f958) | Pending |
+| 2035-12-31 | [U&#46;S&#46; employment in other electrical equipment and component manufacturing grows 25&#46;9% from 2025 to 2035&#46;](#cd047300eb20cb2f2253ebb4ad00e1803a14b5da4cb4e83f7abeba3ea5938eae) | Pending |
+| 2035-12-31 | [U&#46;S&#46; operations research analyst employment grows 12% from 2025 to 2035&#46;](#db15031fc948850869816abef362856963f25f9499a91797b51b421537c8633a) | Pending |
 | 2035-12-31 | [BLS projects U&#46;S&#46; office and administrative support employment falls 4&#46;0%, or 752,100 jobs, from 2025 to 2035&#46;](#e0f63949897997171b44bf5cb820f36c0499ffa18f7851031318397e228988bf) | Pending |
-| 2035-12-31 | [BLS projects U&#46;S&#46; employment of wind turbine technicians to grow 30% from 2025 to 2035&#46;](#ee19263b6a5b7f50149292e2c2ad29fbe3bbbb1ac943ae6a13f2d5d4bbf13db8) | Pending |
 | 2035-12-31 | [The WEO 2026 CPS and STEPS project renewables will account for 45–50% of global power generation in 2035&#46;](#1b5873e61fac43505916f96b2058691e58370b72d39a94d3f3c601d93fa48ac5) | Pending |
 
 ### 2036 (1)
@@ -331,13 +278,13 @@ The target year is when a claim can be checked; the publication year is when it 
 
 | Target | Claim | Status |
 | --- | --- | --- |
-| 2050-12-31 | [Microsoft targets removal by 2050 of cumulative direct and electricity emissions since 1975&#46;](#dbed5d638b0d91937431eb068f3e64392a08b42aa148fa2ac4204c38c3db7ad4) | Pending |
+| 2050-12-31 | [Microsoft targets removal by 2050 of cumulative direct and electricity emissions since 1975&#46;](#40b9ed9443bf35145ffd0b321a3e59b78994d0d63104d20e0bf6ff53f266cade) | Pending |
 | 2050-12-31 | [US electricity consumption grows 0&#46;9%–1&#46;6% per year through 2050 across EIA's cases, with data&#45;center servers a major driver&#46;](#04b24976737b222344e43cc2a89e2e5cb8c44a40016b36b232682f03ed2fe5eb) | Pending |
 | 2050-12-31 | [The US remains a net petroleum exporter through 2050 in all but one EIA modeled case&#46;](#6557053d2b0c5555c6c5670e20f065c779be8427789c29e674c52c4ff5b2f5b0) | Pending |
 
 ## Publication year
 
-### 2026 (103)
+### 2026 (80)
 
 <a name="fce920eca2e43af3041ceafb599dac0bb7ee1a485b33dbdde4280dc434cbfd16"></a>
 
@@ -356,16 +303,16 @@ AMD · 2026-01-05 · target 2027-12-31 · target · **Pending** · [Permalink](#
 
 </details>
 
-<a name="766746c86c97d2ac13d6706180147c0e19438053d2531af7e1345e518401b215"></a>
+<a name="eeb9cb278b8d37a1297043e5a5e206f9d51a225e5c272ff64e6117c1fa7d8734"></a>
 
 #### Anthropic expects transformative AI systems by 2028&#46;
 
-Anthropic · 2026-05-14 · target 2028-12-31 · forecast · **Pending** · [Permalink](#766746c86c97d2ac13d6706180147c0e19438053d2531af7e1345e518401b215)
+Anthropic · 2026-05-14 · target 2028-12-31 · forecast · **Pending** · [Permalink](#eeb9cb278b8d37a1297043e5a5e206f9d51a225e5c272ff64e6117c1fa7d8734)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> we expect transformative AI systems to have arrived&#46;
+> In this post, we present two scenarios for what the world might look like in 2028, when we expect transformative AI systems to have arrived&#46;
 
 <a href="https://www.anthropic.com/news/2028-ai-leadership">Original source</a>
 
@@ -390,16 +337,16 @@ Anthropic · 2026-05-06 · target 2027-12-31 · target · **Pending** · [Permal
 
 </details>
 
-<a name="12da1bf2fcc618cf8ca2037a9585a9a796cdd2291f3f76073e6e048345acbe1b"></a>
+<a name="4f485504e06fb1105b844a2aa2052ab3e6aa23d4065785bf6aeb9649d8bfac4f"></a>
 
 #### Anthropic expects close to 1 GW of AWS Trainium2 and Trainium3 capacity to come online by the end of 2026&#46;
 
-Anthropic · 2026-04-20 · target 2026-12-31 · target · **Pending** · [Permalink](#12da1bf2fcc618cf8ca2037a9585a9a796cdd2291f3f76073e6e048345acbe1b)
+Anthropic · 2026-04-20 · target 2026-12-31 · target · **Pending** · [Permalink](#4f485504e06fb1105b844a2aa2052ab3e6aa23d4065785bf6aeb9649d8bfac4f)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> nearly 1GW total of Trainium2 and Trainium3 capacity coming online by the end of 2026&#46;
+> Today’s agreement will quickly expand our available capacity, delivering meaningful compute in the next three months and nearly 1GW in total before the end of the year&#46;
 
 <a href="https://www.anthropic.com/news/anthropic-amazon-compute">Original source</a>
 
@@ -424,37 +371,20 @@ AWS · 2026-12-01 · target 2027-12-31 · target · **Pending** · [Permalink](#
 
 </details>
 
-<a name="3db6ccd90f77cab61bf9c91bc6e29ca58d58a287e8ccc557275ef867bcb8bfe7"></a>
+<a name="51cd8fad1f60aabc38606d86b8f6b4445919697e71c447c864d50af18f6df11b"></a>
 
 #### AWS targets deploying two million additional NVIDIA GPUs from the named generations over 2027–2028&#46;
 
-AWS · 2026-08-26 · target 2028-12-31 · target · **Pending** · [Permalink](#3db6ccd90f77cab61bf9c91bc6e29ca58d58a287e8ccc557275ef867bcb8bfe7)
+AWS · 2026-08-26 · target 2028-12-31 · target · **Pending** · [Permalink](#51cd8fad1f60aabc38606d86b8f6b4445919697e71c447c864d50af18f6df11b)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> AWS plans to deploy an additional 2 million NVIDIA Blackwell Ultra, Rubin and Rubin Ultra GPUs in 2027&#45;2028 across AWS Global Infrastructure
+> AWS plans to deploy an additional 2 million NVIDIA Blackwell Ultra, Rubin and Rubin Ultra GPUs in 2027&#45;2028 across AWS Global Infrastructure, including AI factories&#46;
 
 <a href="https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai">Original source</a>
 
 **Resolution rule:** Count incremental deployed units in the stated period; do not count orders or GPU equivalents&#46;
-
-</details>
-
-<a name="04f7900a37beef732309945f97a7e0268d9abe2a2c2c4c3d9196a6e601be1020"></a>
-
-#### U&#46;S&#46; operations research analyst employment grows 12% from 2025 to 2035&#46;
-
-BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#04f7900a37beef732309945f97a7e0268d9abe2a2c2c4c3d9196a6e601be1020)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Employment of operations research analysts is projected to grow 12 percent from 2025 to 2035
-
-<a href="https://www.bls.gov/ooh/math/operations-research-analysts.htm">Original source</a>
-
-**Resolution rule:** Use the BLS National Employment Matrix for 15&#45;2031; compare the percentage change rounded to a whole percent&#46; Publication date follows the 2025–35 projections release&#46;
 
 </details>
 
@@ -492,57 +422,6 @@ BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
-<a name="a70d0d4bc1ce8ebf371758b0fbd0058e9ea8bb430f65e38373ab943ee678d80b"></a>
-
-#### U&#46;S&#46; computing infrastructure, data processing and web hosting employment grows 25&#46;1% from 2025 to 2035&#46;
-
-BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#a70d0d4bc1ce8ebf371758b0fbd0058e9ea8bb430f65e38373ab943ee678d80b)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> this industry is projected to grow 25&#46;1 percent and add 120,400 new jobs over the projections period&#46;
-
-<a href="https://www.bls.gov/news.release/archives/ecopro_08272026.htm">Original source</a>
-
-**Resolution rule:** Compare the consistent BLS detailed industry series, not software publishing or the overall information sector&#46;
-
-</details>
-
-<a name="48673222daa1dc52a0f4b638c9eb2358524cc5a71077f73b6bf087685e26326e"></a>
-
-#### U&#46;S&#46; employment in other electrical equipment and component manufacturing grows 25&#46;9% from 2025 to 2035&#46;
-
-BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#48673222daa1dc52a0f4b638c9eb2358524cc5a71077f73b6bf087685e26326e)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> is projected to grow 25&#46;9 percent from 2025 to 2035&#46;
-
-<a href="https://www.bls.gov/news.release/archives/ecopro_08272026.htm">Original source</a>
-
-**Resolution rule:** Compare the consistent BLS detailed industry series; battery manufacturing is a component, not the entire industry&#46;
-
-</details>
-
-<a name="5785c57dc11f8552e8e4f54e3b11b28cf2f59fcefd08ca27f3f2e3b3df6d68cb"></a>
-
-#### BLS projects that services for older people and people with disabilities add 625,400 U&#46;S&#46; jobs between 2025 and 2035&#46;
-
-BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#5785c57dc11f8552e8e4f54e3b11b28cf2f59fcefd08ca27f3f2e3b3df6d68cb)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> add 625,400 new jobs from 2025 to 2035, the most of any detailed industry&#46;
-
-<a href="https://www.bls.gov/news.release/archives/ecopro_08272026.htm">Original source</a>
-
-**Resolution rule:** Use matched National Employment Matrix industry employment levels for this specific sector&#46;
-
-</details>
-
 <a name="c332886e97411cbe34612cfd00c400f50407444d9a7ae1950c11ebafd448f958"></a>
 
 #### BLS projects U&#46;S&#46; employment of industrial engineers to grow 12% from 2025 to 2035&#46;
@@ -560,23 +439,6 @@ BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
-<a name="06a594c859ff03f9decc16efe748bfc2fefe50f9e920d39ec4cce9a5a475273f"></a>
-
-#### BLS projects U&#46;S&#46; employment of data scientists to grow 35% from 2025 to 2035&#46;
-
-BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#06a594c859ff03f9decc16efe748bfc2fefe50f9e920d39ec4cce9a5a475273f)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Employment of data scientists is projected to grow 35 percent from 2025 to 2035
-
-<a href="https://www.bls.gov/ooh/math/data-scientists.htm">Original source</a>
-
-**Resolution rule:** Use comparable U&#46;S&#46; BLS National Employment Matrix estimates for the original occupation or group&#46; Compare 2025 and 2035 employment, rounding growth to a whole percent&#46;
-
-</details>
-
 <a name="9e21e6fae78d73371ce1a8058c22c7524bee0e9a95a6c965d7dacb6d7020607a"></a>
 
 #### BLS projects U&#46;S&#46; employment of software developers, quality assurance analysts, and testers to grow 10% from 2025 to 2035&#46;
@@ -589,40 +451,6 @@ BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalin
 > Overall employment of software developers, quality assurance analysts, and testers is projected to grow 10 percent from 2025 to 2035
 
 <a href="https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm">Original source</a>
-
-**Resolution rule:** Use comparable U&#46;S&#46; BLS National Employment Matrix estimates for the original occupation or group&#46; Compare 2025 and 2035 employment, rounding growth to a whole percent&#46;
-
-</details>
-
-<a name="87ba66c553631bc5310c6dce57690ccd75804faafae38522a02580e2d2de5441"></a>
-
-#### BLS projects U&#46;S&#46; employment of information security analysts to grow 21% from 2025 to 2035&#46;
-
-BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#87ba66c553631bc5310c6dce57690ccd75804faafae38522a02580e2d2de5441)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Employment of information security analysts is projected to grow 21 percent from 2025 to 2035
-
-<a href="https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm">Original source</a>
-
-**Resolution rule:** Use comparable U&#46;S&#46; BLS National Employment Matrix estimates for the original occupation or group&#46; Compare 2025 and 2035 employment, rounding growth to a whole percent&#46;
-
-</details>
-
-<a name="ee19263b6a5b7f50149292e2c2ad29fbe3bbbb1ac943ae6a13f2d5d4bbf13db8"></a>
-
-#### BLS projects U&#46;S&#46; employment of wind turbine technicians to grow 30% from 2025 to 2035&#46;
-
-BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#ee19263b6a5b7f50149292e2c2ad29fbe3bbbb1ac943ae6a13f2d5d4bbf13db8)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Employment of wind turbine technicians is projected to grow 30 percent from 2025 to 2035
-
-<a href="https://www.bls.gov/ooh/installation-maintenance-and-repair/wind-turbine-technicians.htm">Original source</a>
 
 **Resolution rule:** Use comparable U&#46;S&#46; BLS National Employment Matrix estimates for the original occupation or group&#46; Compare 2025 and 2035 employment, rounding growth to a whole percent&#46;
 
@@ -679,57 +507,6 @@ BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
-<a name="a4e187f98e976286cd934c3b114ecab2a4247883ff5c9e5bf6e5f1a15f77ed21"></a>
-
-#### BLS projects 25&#46;1% U&#46;S&#46; employment growth and 120,400 net new jobs in computing infrastructure providers, data processing, web hosting and related services by 2035&#46;
-
-BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#a4e187f98e976286cd934c3b114ecab2a4247883ff5c9e5bf6e5f1a15f77ed21)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> this industry is projected to grow 25&#46;1 percent and add 120,400 new jobs over the projections period&#46;
-
-<a href="https://www.bls.gov/news.release/ecopro.htm">Original source</a>
-
-**Resolution rule:** Use BLS employment for the detailed industry, comparing 2035 with 2025 on the same NAICS basis&#46;
-
-</details>
-
-<a name="6d0f0519e223736028dd6a19354ae76c21c079b9c486ffc2a6f80be7ecbaf26a"></a>
-
-#### BLS projects 25&#46;9% U&#46;S&#46; employment growth in other electrical equipment and component manufacturing from 2025 to 2035&#46;
-
-BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#6d0f0519e223736028dd6a19354ae76c21c079b9c486ffc2a6f80be7ecbaf26a)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> is projected to grow 25&#46;9 percent from 2025 to 2035&#46;
-
-<a href="https://www.bls.gov/news.release/ecopro.htm">Original source</a>
-
-**Resolution rule:** Use BLS employment for the detailed industry, including batteries and fiber&#45;optic cables, not just the battery segment&#46;
-
-</details>
-
-<a name="33971904fff845479a472fc1467f7a9b45d9414ea84d82c90160b452131ba9a7"></a>
-
-#### BLS projects 7&#46;5% U&#46;S&#46; employment growth for life, physical and social science occupations from 2025 to 2035&#46;
-
-BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#33971904fff845479a472fc1467f7a9b45d9414ea84d82c90160b452131ba9a7)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Life, physical, and social science occupations are projected to experience the third&#45;fastest job growth of any major occupational group &#40;&#43;7&#46;5 percent&#41;
-
-<a href="https://www.bls.gov/news.release/ecopro.htm">Original source</a>
-
-**Resolution rule:** Use the BLS major occupational group with comparable employment for 2025 and 2035&#46;
-
-</details>
-
 <a name="7034123341925901b96ecc96516ec983c1de4efd4582542d9e3282afbfe25a9f"></a>
 
 #### BLS projects 7&#46;3% U&#46;S&#46; employment growth for computer and mathematical occupations from 2025 to 2035&#46;
@@ -781,20 +558,139 @@ BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
-<a name="c697874f6dc5f51f875fdf1c9e0131af0e85eb66538df625ab31fbc1eb989b1b"></a>
+<a name="db15031fc948850869816abef362856963f25f9499a91797b51b421537c8633a"></a>
 
-#### Boeing targets a Starliner&#45;1 cargo mission launch in December 2026 or January 2027&#46;
+#### U&#46;S&#46; operations research analyst employment grows 12% from 2025 to 2035&#46;
 
-Boeing · 2026-09-28 · target 2027-01-31 · target · **Pending** · [Permalink](#c697874f6dc5f51f875fdf1c9e0131af0e85eb66538df625ab31fbc1eb989b1b)
+BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#db15031fc948850869816abef362856963f25f9499a91797b51b421537c8633a)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> is planned for the December 2026/January 2027 timeframe&#46;
+> Employment of operations research analysts is projected to grow 12 percent from 2025 to 2035, much faster than the average for all occupations&#46;
 
-<a href="https://www.boeing.com/features/2026/09/nasa-boeing-update-starliner-contract-and-set-launch-window-for-next-mission">Original source</a>
+<a href="https://www.bls.gov/ooh/math/operations-research-analysts.htm">Original source</a>
 
-**Resolution rule:** Check NASA's actual launch record for the uncrewed Starliner&#45;1 mission&#46;
+**Resolution rule:** Use the BLS National Employment Matrix for 15&#45;2031; compare the percentage change rounded to a whole percent&#46; Publication date follows the 2025–35 projections release&#46;
+
+</details>
+
+<a name="1d516ae0ef8846600fe4d589da74b6f57336561ce3df33bde4b6876023d0d789"></a>
+
+#### U&#46;S&#46; computing infrastructure, data processing and web hosting employment grows 25&#46;1% from 2025 to 2035&#46;
+
+BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#1d516ae0ef8846600fe4d589da74b6f57336561ce3df33bde4b6876023d0d789)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> As a result, this industry is projected to grow 25&#46;1 percent and add 120,400 new jobs over the projections period&#46;
+
+<a href="https://www.bls.gov/news.release/archives/ecopro_08272026.htm">Original source</a>
+
+**Resolution rule:** Compare the consistent BLS detailed industry series, not software publishing or the overall information sector&#46;
+
+</details>
+
+<a name="cd047300eb20cb2f2253ebb4ad00e1803a14b5da4cb4e83f7abeba3ea5938eae"></a>
+
+#### U&#46;S&#46; employment in other electrical equipment and component manufacturing grows 25&#46;9% from 2025 to 2035&#46;
+
+BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#cd047300eb20cb2f2253ebb4ad00e1803a14b5da4cb4e83f7abeba3ea5938eae)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Other electrical equipment and component manufacturing, which includes production of batteries used for energy storage and in electric vehicles, is projected to grow 25&#46;9 percent from 2025 to 2035&#46;
+
+<a href="https://www.bls.gov/news.release/archives/ecopro_08272026.htm">Original source</a>
+
+**Resolution rule:** Compare the consistent BLS detailed industry series; battery manufacturing is a component, not the entire industry&#46;
+
+</details>
+
+<a name="8892872504bbd4056b14afc9fc6e55cd8a84d5e105633cf529b9568017c3a0d9"></a>
+
+#### BLS projects that services for older people and people with disabilities add 625,400 U&#46;S&#46; jobs between 2025 and 2035&#46;
+
+BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#8892872504bbd4056b14afc9fc6e55cd8a84d5e105633cf529b9568017c3a0d9)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Among these, services for the elderly and persons with disabilities is projected to add 625,400 new jobs from 2025 to 2035, the most of any detailed industry&#46;
+
+<a href="https://www.bls.gov/news.release/archives/ecopro_08272026.htm">Original source</a>
+
+**Resolution rule:** Use matched National Employment Matrix industry employment levels for this specific sector&#46;
+
+</details>
+
+<a name="3e50c6a788fb74c47914de27471b10a281f9e84a25997c3cd65eab7d7c708afb"></a>
+
+#### BLS projects U&#46;S&#46; employment of data scientists to grow 35% from 2025 to 2035&#46;
+
+BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#3e50c6a788fb74c47914de27471b10a281f9e84a25997c3cd65eab7d7c708afb)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Employment of data scientists is projected to grow 35 percent from 2025 to 2035, much faster than the average for all occupations&#46;
+
+<a href="https://www.bls.gov/ooh/math/data-scientists.htm">Original source</a>
+
+**Resolution rule:** Use comparable U&#46;S&#46; BLS National Employment Matrix estimates for the original occupation or group&#46; Compare 2025 and 2035 employment, rounding growth to a whole percent&#46;
+
+</details>
+
+<a name="5ce9e6c56d2c420f2a6be884117bfb64a2123d12de96f57fa81e70fe063de3fe"></a>
+
+#### BLS projects U&#46;S&#46; employment of information security analysts to grow 21% from 2025 to 2035&#46;
+
+BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#5ce9e6c56d2c420f2a6be884117bfb64a2123d12de96f57fa81e70fe063de3fe)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Employment of information security analysts is projected to grow 21 percent from 2025 to 2035, much faster than the average for all occupations&#46;
+
+<a href="https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm">Original source</a>
+
+**Resolution rule:** Use comparable U&#46;S&#46; BLS National Employment Matrix estimates for the original occupation or group&#46; Compare 2025 and 2035 employment, rounding growth to a whole percent&#46;
+
+</details>
+
+<a name="29a98fb4958332a8b4e0a985b26868c839e377c9b728dbd4210f4e9912506668"></a>
+
+#### BLS projects U&#46;S&#46; employment of wind turbine technicians to grow 30% from 2025 to 2035&#46;
+
+BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#29a98fb4958332a8b4e0a985b26868c839e377c9b728dbd4210f4e9912506668)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Employment of wind turbine technicians is projected to grow 30 percent from 2025 to 2035, much faster than the average for all occupations&#46;
+
+<a href="https://www.bls.gov/ooh/installation-maintenance-and-repair/wind-turbine-technicians.htm">Original source</a>
+
+**Resolution rule:** Use comparable U&#46;S&#46; BLS National Employment Matrix estimates for the original occupation or group&#46; Compare 2025 and 2035 employment, rounding growth to a whole percent&#46;
+
+</details>
+
+<a name="9a773a489aff45f7a36e6f50a5d9a5422448d53058d6c421f287006472e7619b"></a>
+
+#### BLS projects 7&#46;5% U&#46;S&#46; employment growth for life, physical and social science occupations from 2025 to 2035&#46;
+
+BLS · 2026-08-27 · target 2035-12-31 · projection · **Pending** · [Permalink](#9a773a489aff45f7a36e6f50a5d9a5422448d53058d6c421f287006472e7619b)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Life, physical, and social science occupations are projected to experience the third&#45;fastest job growth of any major occupational group &#40;&#43;7&#46;5 percent&#41;, growing more than twice as fast as the all&#45;occupation average &#40;&#43;3&#46;5 percent&#41;&#46;
+
+<a href="https://www.bls.gov/news.release/ecopro.htm">Original source</a>
+
+**Resolution rule:** Use the BLS major occupational group with comparable employment for 2025 and 2035&#46;
 
 </details>
 
@@ -812,6 +708,23 @@ Boeing · 2026-09-28 · target 2028-12-31 · target · **Pending** · [Permalink
 <a href="https://www.boeing.com/features/2026/09/nasa-boeing-update-starliner-contract-and-set-launch-window-for-next-mission">Original source</a>
 
 **Resolution rule:** Check NASA's actual launch record for the crewed Starliner&#45;2 mission&#46;
+
+</details>
+
+<a name="9e8d17aed5b271a92a124ba83eb83faa32551acb72de208f191910e4135b775e"></a>
+
+#### Boeing targets a Starliner&#45;1 cargo mission launch in December 2026 or January 2027&#46;
+
+Boeing · 2026-09-28 · target 2027-01-31 · target · **Pending** · [Permalink](#9e8d17aed5b271a92a124ba83eb83faa32551acb72de208f191910e4135b775e)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> The agency also stated that the uncrewed Starliner&#45;1 mission, which will carry cargo to the International Space Station &#40;ISS&#41;, is planned for the December 2026/January 2027 timeframe&#46;
+
+<a href="https://www.boeing.com/features/2026/09/nasa-boeing-update-starliner-contract-and-set-launch-window-for-next-mission">Original source</a>
+
+**Resolution rule:** Check NASA's actual launch record for the uncrewed Starliner&#45;1 mission&#46;
 
 </details>
 
@@ -866,23 +779,6 @@ Dwarkesh Patel · 2026-11-13 · target 2032-12-31 · forecast · **Pending** · 
 
 </details>
 
-<a name="267efbef1c16bfe5c5b7236cf59b5756e6f009030994920959f233c2ac61187e"></a>
-
-#### Intel's 14A comes out in 2028 and has transistor density comparable to TSMC N2&#46;
-
-Dwarkesh Patel · 2026-10-22 · target 2028-12-31 · forecast · **Pending** · [Permalink](#267efbef1c16bfe5c5b7236cf59b5756e6f009030994920959f233c2ac61187e)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> I was looking at some SemiAnalysis numbers that seem to suggest that in terms of transistor density, 14A — which will come out in 2028 — would be comparable to N2&#46;
-
-<a href="https://www.dwarkesh.com/p/intel-tour">Original source</a>
-
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
-
-</details>
-
 <a name="0d387cfe43d6813454daa86a1645d7af12c087cddfddf4ff748e840359643c27"></a>
 
 #### EIA projects global liquid&#45;fuels demand to rise by 1&#46;9 million barrels per day in 2027&#46;
@@ -931,40 +827,6 @@ EIA · 2026-12-08 · target 2027-12-31 · projection · **Pending** · [Permalin
 <a href="https://www.eia.gov/pressroom/releases/press595.php">Original source</a>
 
 **Resolution rule:** Check EIA facility&#45;level startup records&#46; Count first LNG production, not construction or the start of full commercial operation&#46;
-
-</details>
-
-<a name="7876d75e69ce12d3ff3b3e207a65c4988fb77c0aec5a4540b23efbd545fd26a2"></a>
-
-#### EIA projects U&#46;S&#46; LNG exports to average about 19 billion cubic feet per day in 2027&#46;
-
-EIA · 2026-12-08 · target 2027-12-31 · projection · **Pending** · [Permalink](#7876d75e69ce12d3ff3b3e207a65c4988fb77c0aec5a4540b23efbd545fd26a2)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> EIA forecasts that U&#46;S&#46; LNG exports will average about 19 billion cubic feet per day in 2027, up 27% from 2025&#46;
-
-<a href="https://www.eia.gov/pressroom/releases/press595.php">Original source</a>
-
-**Resolution rule:** Compare the EIA monthly export volume series, dividing the 2027 total by 365 days&#46;
-
-</details>
-
-<a name="19ecbc3eebb25f5ac83f5fef23b0025baee60ba38f449429d51f7296acd8d093"></a>
-
-#### EIA expects three Gulf Coast export facilities to start producing LNG in 2027&#46;
-
-EIA · 2026-12-08 · target 2027-12-31 · projection · **Pending** · [Permalink](#19ecbc3eebb25f5ac83f5fef23b0025baee60ba38f449429d51f7296acd8d093)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Three Gulf Coast export facilities are expected to begin producing LNG next year, adding export capacity&#46;
-
-<a href="https://www.eia.gov/pressroom/releases/press595.php">Original source</a>
-
-**Resolution rule:** Use EIA facility reporting to count the Gulf Coast export plants with first LNG production in 2027, not those only reaching investment decisions&#46;
 
 </details>
 
@@ -1070,16 +932,16 @@ ESA · 2026-11-25 · target 2026-12-31 · target · **Pending** · [Permalink](#
 
 </details>
 
-<a name="a879ac8e1262975f02c7a98ea36d07bf561e2f32d2a2362d691f448c13995532"></a>
+<a name="9a65da2ae5163bbeeda6925d51b612012e4a3702fb0d13dc4dc5e07cf2a55cad"></a>
 
 #### ESA targets Hera deploying both CubeSats during January 2027&#46;
 
-ESA · 2026-11-25 · target 2027-01-31 · target · **Pending** · [Permalink](#a879ac8e1262975f02c7a98ea36d07bf561e2f32d2a2362d691f448c13995532)
+ESA · 2026-11-25 · target 2027-01-31 · target · **Pending** · [Permalink](#9a65da2ae5163bbeeda6925d51b612012e4a3702fb0d13dc4dc5e07cf2a55cad)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> In January 2027, Hera plans to deploy two shoebox&#45;sized CubeSats
+> In January 2027, Hera plans to deploy two shoebox&#45;sized CubeSats that will venture closer still&#46;
 
 <a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact">Original source</a>
 
@@ -1102,7 +964,7 @@ ESA · 2026-05-12 · target 2026-05-19 · target · **True** · [Permalink](#3da
 
 **Resolution rule:** Use launch date in the same public announcement and actual rocket and site&#46;
 
-<a href="https://www.esa.int/articles/about-us/directorates/science/smile/smile-lifts-off-on-quest-to-reveal-earth-s-invisible-shield-against-the-solar-wind">Evidence</a> · ESA confirms a May 19 Vega&#45;C launch from French Guiana&#46; — Ledger editor
+<a href="https://www.esa.int/articles/about-us/directorates/science/smile/smile-lifts-off-on-quest-to-reveal-earth-s-invisible-shield-against-the-solar-wind">Evidence</a> · ESA confirms a May 19 Vega&#45;C launch from French Guiana&#46; — Ledger editor (true)
 
 </details>
 
@@ -1242,23 +1104,6 @@ Google · 2026-05-19 · target 2027-12-31 · target · **Pending** · [Permalink
 
 </details>
 
-<a name="ebec8ed87526a9128a5a58811c5e7de1b84f4ec9e7f325c66084176670a518cb"></a>
-
-#### Google targets starting the Dynamic Search Ads sunset and automatic transition to AI Max in February 2027&#46;
-
-Google · 2026-04-15 · target 2027-02-28 · target · **Pending** · [Permalink](#ebec8ed87526a9128a5a58811c5e7de1b84f4ec9e7f325c66084176670a518cb)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> we are extending the timeline for Dynamic Search Ads sunset and auto&#45;upgrade, which will begin in February 2027&#46;
-
-<a href="https://blog.google/products/ads-commerce/dsa-upgrade-to-ai-max-2026/">Original source</a>
-
-**Resolution rule:** Use Google Ads change logs and dated advertiser documentation for the start of migration, not final completion&#46;
-
-</details>
-
 <a name="d6b3563483b5ae4f8cd0e72a24d8eb1a6457384fed8b6f2cbfc03b764a58c383"></a>
 
 #### HiGHS v1&#46;15 includes initial multithreaded MIP solving&#46;
@@ -1274,7 +1119,7 @@ HiGHS · 2026-04-30 · target 2026-06-28 · target · **True** · [Permalink](#d
 
 **Resolution rule:** The PDF is dated April 2026, normalized to month&#45;end&#46; Check the actual v1&#46;15 release for multithreaded worker and node search; its release day is the review date&#46;
 
-<a href="https://github.com/ERGO-Code/HiGHS/releases/tag/v1.15.0">Evidence</a> · The v1&#46;15 release notes include the first parallel MIP solver and describe its multithreaded node search&#46; — Ledger editor
+<a href="https://github.com/ERGO-Code/HiGHS/releases/tag/v1.15.0">Evidence</a> · The v1&#46;15 release notes include the first parallel MIP solver and describe its multithreaded node search&#46; — Ledger editor (true)
 
 </details>
 
@@ -1295,16 +1140,16 @@ Hyundai Motor Group · 2026-01-05 · target 2028-12-31 · target · **Pending** 
 
 </details>
 
-<a name="800594eb0ef791bfbdc02ed0ab4699f3c57ca4aab8575d2efe1591c265fb1218"></a>
+<a name="1b9499c0bcf0a81b9378bde4839bb680c72dcf66a95faea35422f320c9ae04cc"></a>
 
 #### Atlas factory deployments extend to component assembly by 2030&#46;
 
-Hyundai Motor Group · 2026-01-05 · target 2030-12-31 · target · **Pending** · [Permalink](#800594eb0ef791bfbdc02ed0ab4699f3c57ca4aab8575d2efe1591c265fb1218)
+Hyundai Motor Group · 2026-01-05 · target 2030-12-31 · target · **Pending** · [Permalink](#1b9499c0bcf0a81b9378bde4839bb680c72dcf66a95faea35422f320c9ae04cc)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> By 2030, applications will extend to component assembly
+> By 2030, applications will extend to component assembly, and over time, Atlas will also take on tasks involving repetitive motions, heavy loads, and other complex operations — ensuring safer working environments for factory employees&#46;
 
 <a href="https://www.hyundai.com/worldwide/en/newsroom/detail/0000001100">Original source</a>
 
@@ -1312,16 +1157,16 @@ Hyundai Motor Group · 2026-01-05 · target 2030-12-31 · target · **Pending** 
 
 </details>
 
-<a name="aec0e471ab2c3938f8418292e4e372f265707afb6bd04b87beefaac0226ca5cb"></a>
+<a name="c764be6bc269aa60055b5d021f1fe0a13169b1aaa50071026346e5245b30f223"></a>
 
 #### IBM targets connecting two Nighthawk r3 processors into a 1,040&#45;qubit system in 2027&#46;
 
-IBM · 2026-11-11 · target 2027-12-31 · target · **Pending** · [Permalink](#aec0e471ab2c3938f8418292e4e372f265707afb6bd04b87beefaac0226ca5cb)
+IBM · 2026-11-11 · target 2027-12-31 · target · **Pending** · [Permalink](#c764be6bc269aa60055b5d021f1fe0a13169b1aaa50071026346e5245b30f223)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> In 2027, IBM plans to connect two Nighthawk r3 processors into a single 1,040&#45;qubit system
+> In 2027, IBM plans to connect two Nighthawk r3 processors into a single 1,040&#45;qubit system, extending its high&#45;performance architecture to larger and more complex computations&#46;
 
 <a href="https://newsroom.ibm.com/2026-11-11-ibm-quantum-nighthawk-demonstrates-new-levels-of-speed-and-quality,-with-plans-to-scale-beyond-1,000-qubits-in-2027">Original source</a>
 
@@ -1346,16 +1191,16 @@ IEA · 2026-11-19 · target 2035-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
-<a name="9905d18453a83f5f051da44024c6a76d55c753255582511ee216108ae5887e1e"></a>
+<a name="971829bfd95940d9371dc3ff4f13877d4e333028ae948dd02598aa3ba22ed242"></a>
 
 #### IEA projects annual renewable capacity additions outside China rise 27% from 2025 to 2031 in its main case&#46;
 
-IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalink](#9905d18453a83f5f051da44024c6a76d55c753255582511ee216108ae5887e1e)
+IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalink](#971829bfd95940d9371dc3ff4f13877d4e333028ae948dd02598aa3ba22ed242)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> Outside of China, annual renewable capacity additions are forecast to increase 27% between 2025 and 2031
+> Outside of China, annual renewable capacity additions are forecast to increase 27% between 2025 and 2031, mainly in emerging markets and developing economies &#40;EMDEs&#41; as strong policy momentum and growing energy security concerns accelerate deployment&#46;
 
 <a href="https://www.iea.org/reports/renewables-2026/renewable-electricity">Original source</a>
 
@@ -1363,16 +1208,16 @@ IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
-<a name="7e9251147331e3391eaad20d1895bd068698c02887a4d0eac6cd58854c63aab7"></a>
+<a name="770878ad4961bce649199fe4d3b9630d1c378c55c2bf5b9618abfecc4c5e7c93"></a>
 
 #### IEA projects European renewable power capacity additions averaging around 100 GW per year from 2026 through 2031&#46;
 
-IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalink](#7e9251147331e3391eaad20d1895bd068698c02887a4d0eac6cd58854c63aab7)
+IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalink](#770878ad4961bce649199fe4d3b9630d1c378c55c2bf5b9618abfecc4c5e7c93)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> In Europe, annual renewable capacity additions are forecast to average around 100 GW over 2026&#45;2031
+> In Europe, annual renewable capacity additions are forecast to average around 100 GW over 2026&#45;2031, remaining consistent with 2025&#46;
 
 <a href="https://www.iea.org/reports/renewables-2026/renewable-electricity">Original source</a>
 
@@ -1380,16 +1225,16 @@ IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
-<a name="5a31cea06dfe1da0a88abc8f6dac961346a688b9a46d7aae4eb2c134df3551f1"></a>
+<a name="50abfb1bb1f5358bbde60b12f39eed926cd91fa4ea05beb8cabe03393b5cf3d8"></a>
 
 #### IEA projects an increase of 2,075 GW in utility&#45;scale solar PV capacity worldwide from 2026 to 2031&#46;
 
-IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalink](#5a31cea06dfe1da0a88abc8f6dac961346a688b9a46d7aae4eb2c134df3551f1)
+IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalink](#50abfb1bb1f5358bbde60b12f39eed926cd91fa4ea05beb8cabe03393b5cf3d8)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> Utility&#45;scale solar PV capacity is forecast to expand 2 075 GW during 2026&#45;2031
+> Utility&#45;scale solar PV capacity is forecast to expand 2 075 GW during 2026&#45;2031, while distributed applications – residential, commercial, industrial and off&#45;grid systems – are set to grow an additional 1 530 GW&#46;
 
 <a href="https://www.iea.org/reports/renewables-2026/renewable-electricity">Original source</a>
 
@@ -1397,16 +1242,16 @@ IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
-<a name="6e90f379d5ed9a9b179b602fae03b550609a0b6d5083aec9e329847d2b9536fb"></a>
+<a name="5fdf2b6019013a802a27bf4c9852f28a51b9f7934d5e137c2ded9f3b5ccd7849"></a>
 
 #### IEA projects 1,530 GW of worldwide distributed solar PV capacity additions from 2026 to 2031&#46;
 
-IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalink](#6e90f379d5ed9a9b179b602fae03b550609a0b6d5083aec9e329847d2b9536fb)
+IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalink](#5fdf2b6019013a802a27bf4c9852f28a51b9f7934d5e137c2ded9f3b5ccd7849)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> distributed applications – residential, commercial, industrial and off&#45;grid systems – are set to grow an additional 1 530 GW&#46;
+> Utility&#45;scale solar PV capacity is forecast to expand 2 075 GW during 2026&#45;2031, while distributed applications – residential, commercial, industrial and off&#45;grid systems – are set to grow an additional 1 530 GW&#46;
 
 <a href="https://www.iea.org/reports/renewables-2026/renewable-electricity">Original source</a>
 
@@ -1414,16 +1259,16 @@ IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
-<a name="68d70d6fe92956bb33f8e905de282c54b669643ccf372aeded9f610e1ab224f1"></a>
+<a name="e83e6363b1653dd5eef97761eee1ca61d1adb805ad6c4cbb78b7d2c97a4e4813"></a>
 
 #### IEA projects almost 800 GW per year of global net renewable capacity additions on average in 2026–2031&#46;
 
-IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalink](#68d70d6fe92956bb33f8e905de282c54b669643ccf372aeded9f610e1ab224f1)
+IEA · 2026-11-06 · target 2031-12-31 · projection · **Pending** · [Permalink](#e83e6363b1653dd5eef97761eee1ca61d1adb805ad6c4cbb78b7d2c97a4e4813)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> Global annual renewable capacity additions in 2026&#45;2031 are expected to average almost 800 GW/yr in the main case forecast
+> Global annual renewable capacity additions in 2026&#45;2031 are expected to average almost 800 GW/yr in the main case forecast, 57% above the 2020&#45;2025 average&#46;
 
 <a href="https://www.iea.org/reports/renewables-2026/renewable-electricity">Original source</a>
 
@@ -1448,57 +1293,6 @@ IEA · 2026-05-20 · target 2026-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
-<a name="20a4573e00490e9806e5117b52ce2dc648fa27f3cc233d2a978fc2e0fefdb16e"></a>
-
-#### IEA projects about 20% European electric&#45;car sales growth in 2026, taking electric cars to around one third of new sales&#46;
-
-IEA · 2026-05-20 · target 2026-12-31 · projection · **Pending** · [Permalink](#20a4573e00490e9806e5117b52ce2dc648fa27f3cc233d2a978fc2e0fefdb16e)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> sales projected to increase by around 20% in 2026, such that one in three cars sold are electric&#46;
-
-<a href="https://www.iea.org/reports/global-ev-outlook-2026/executive-summary">Original source</a>
-
-**Resolution rule:** Use the same European market definition and compare 2025 and 2026 electric car sales and market share&#46;
-
-</details>
-
-<a name="6f5068d99ad7fb6299d22c2bd213c63babb8cff17ca48f5d0a22bfaee6086072"></a>
-
-#### IEA projects 23 million global electric car sales and a 28% sales share in 2026&#46;
-
-IEA · 2026-05-20 · target 2026-12-31 · projection · **Pending** · [Permalink](#6f5068d99ad7fb6299d22c2bd213c63babb8cff17ca48f5d0a22bfaee6086072)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Global electric car sales are expected to grow to 23 million in 2026, representing 28% of total car sales&#46;
-
-<a href="https://www.iea.org/reports/global-ev-outlook-2026/executive-summary">Original source</a>
-
-**Resolution rule:** Use IEA sales data on the same definition&#46; Report counts rounded to the million and share rounded to the percentage point&#46;
-
-</details>
-
-<a name="e04ca0f68dc7f96b27b72e92628195ecef7559fe05cf9bf964306df77501e014"></a>
-
-#### IEA projects that electric car sales in Europe increase around 20% in 2026&#46;
-
-IEA · 2026-05-20 · target 2026-12-31 · projection · **Pending** · [Permalink](#e04ca0f68dc7f96b27b72e92628195ecef7559fe05cf9bf964306df77501e014)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Europe is poised for the largest growth among major markets, with sales projected to increase by around 20% in 2026
-
-<a href="https://www.iea.org/reports/global-ev-outlook-2026/executive-summary">Original source</a>
-
-**Resolution rule:** Compare IEA's European electric car sales from 2025 and 2026 on a matched geographic definition&#46;
-
-</details>
-
 <a name="1093fd89bc20d4bcaee73f87490431aaeaada54fb1e313e880c5772a6e550525"></a>
 
 #### IEA projects the 2035 global EV fleet to exceed six times its 2025 size, with as many as 510 million in its scenarios&#46;
@@ -1516,20 +1310,20 @@ IEA · 2026-05-20 · target 2035-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
-<a name="dcba29555a1f1c61a8b7bd93b9d04359e7b433d6d762182b0a827f3199889a0e"></a>
+<a name="81bdbcaf9bf7d3c58b5070be9637487c1ecdb0db1a9457013be3ca39a9263185"></a>
 
-#### By 2033, AI&#45;run asteroid mining firms may be bidding on contracts that human&#45;supervised competitors avoid&#46;
+#### IEA projects about 20% European electric&#45;car sales growth in 2026, taking electric cars to around one third of new sales&#46;
 
-Jack Clark · 2026-08-31 · target 2033-12-31 · forecast · **Pending** · [Permalink](#dcba29555a1f1c61a8b7bd93b9d04359e7b433d6d762182b0a827f3199889a0e)
+IEA · 2026-05-20 · target 2026-12-31 · projection · **Pending** · [Permalink](#81bdbcaf9bf7d3c58b5070be9637487c1ecdb0db1a9457013be3ca39a9263185)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> This means that space mining is a perfect business opportunity for superintelligences that come online &#45; perhaps by 2033 we will see AI&#45;run asteroid mining corporations, bidding on contracts that human&#45;supervised companies are not willing to pursue, due to risk or complexity&#46;
+> Europe is poised for the largest growth among major markets, with sales projected to increase by around 20% in 2026, such that one in three cars sold are electric&#46;
 
-<a href="https://importai.substack.com/p/import-ai-471-why-hugging-face-worries">Original source</a>
+<a href="https://www.iea.org/reports/global-ev-outlook-2026/executive-summary">Original source</a>
 
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
+**Resolution rule:** Use the same European market definition and compare 2025 and 2026 electric car sales and market share&#46;
 
 </details>
 
@@ -1584,23 +1378,6 @@ Joby Aviation · 2026-02-25 · target 2027-12-31 · target · **Pending** · [Pe
 
 </details>
 
-<a name="c0b8c0e0e1653910729ecbdb0bf2601863c7507352779b13570992dec687a96c"></a>
-
-#### Lilly targets submitting retatrutide for U&#46;S&#46; approval in obesity by the end of Q1 2027&#46;
-
-Lilly · 2026-12-07 · target 2027-03-31 · target · **Pending** · [Permalink](#c0b8c0e0e1653910729ecbdb0bf2601863c7507352779b13570992dec687a96c)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> plans to submit a Biologics License Application &#40;BLA&#41; for the treatment of obesity
-
-<a href="https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs">Original source</a>
-
-**Resolution rule:** Use dated Lilly or FDA evidence of the submission specified in the surrounding passage, not approval or clinical results&#46;
-
-</details>
-
 <a name="cf5047746723b82433248e21ffadd273a96b3c17d9afa33875a75200ee1d0021"></a>
 
 #### Meta targets mass deployment of MTIA 450 in early 2027&#46;
@@ -1652,23 +1429,6 @@ Molly O'Shea · 2026-11-05 · target 2027-12-31 · forecast · **Pending** · [P
 
 </details>
 
-<a name="041370fca109a80edee511facb68732046416b45c0f1af371c7670f52f40ff1b"></a>
-
-#### NASA's SunRISE mission will not launch in the first half of 2027&#46;
-
-NASA · 2026-10-06 · target 2027-06-30 · target · **Pending** · [Permalink](#041370fca109a80edee511facb68732046416b45c0f1af371c7670f52f40ff1b)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> NASA’s SunRISE &#40;Sun Radio Interferometer Space Experiment&#41; mission will launch no earlier than mid&#45;2027&#46;
-
-<a href="https://science.nasa.gov/blogs/sunrise/2026/10/06/nasas-sunrise-mission-targets-no-earlier-than-mid-2027-launch/">Original source</a>
-
-**Resolution rule:** Use July 1 as an editorial boundary for midyear; the claim constrains earliest date only&#46;
-
-</details>
-
 <a name="771450bd3da00845f30098ff917ea6eda10288536622f5d6ac73e4253fcbf680"></a>
 
 #### The crewed Artemis II mission lasts approximately ten days&#46;
@@ -1684,7 +1444,7 @@ NASA · 2026-04-01 · target 2026-04-15 · target · **True** · [Permalink](#77
 
 **Resolution rule:** Check NASA's UTC launch&#45;to&#45;splashdown duration, accepting nine through eleven days&#46; April 15 is a review date&#46;
 
-<a href="https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/">Evidence</a> · NASA's splashdown report confirms a ten&#45;day round trip&#46; — Ledger editor
+<a href="https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/">Evidence</a> · NASA's splashdown report confirms a ten&#45;day round trip&#46; — Ledger editor (true)
 
 </details>
 
@@ -1705,16 +1465,16 @@ NASA · 2026-03-24 · target 2028-12-31 · target · **Pending** · [Permalink](
 
 </details>
 
-<a name="d6891c38fb98111ac94ed14410d5222a63044a53ecca0861fc48935a9df3f5f7"></a>
+<a name="ba88ded65d4343c5859b74772abc533f5d235978151501359feb1bec24ccce66"></a>
 
 #### The redesigned Artemis III conducts low&#45;Earth&#45;orbit testing in 2027&#46;
 
-NASA · 2026-02-27 · target 2027-12-31 · target · **Pending** · [Permalink](#d6891c38fb98111ac94ed14410d5222a63044a53ecca0861fc48935a9df3f5f7)
+NASA · 2026-02-27 · target 2027-12-31 · target · **Pending** · [Permalink](#ba88ded65d4343c5859b74772abc533f5d235978151501359feb1bec24ccce66)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> the Artemis III mission, now in 2027, will be designed to test out systems and operational capabilities in low Earth orbit to prepare for an Artemis IV landing in 2028&#46;
+> As teams prepare to launch Artemis II in the weeks ahead, the Artemis III mission, now in 2027, will be designed to test out systems and operational capabilities in low Earth orbit to prepare for an Artemis IV landing in 2028&#46;
 
 <a href="https://www.nasa.gov/news-release/nasa-adds-mission-to-artemis-lunar-program-updates-architecture/">Original source</a>
 
@@ -1722,71 +1482,20 @@ NASA · 2026-02-27 · target 2027-12-31 · target · **Pending** · [Permalink](
 
 </details>
 
-<a name="23c785014fe8a968d1e0a944b958f9954f69da6c4f4e5c762538ecdbce516a33"></a>
+<a name="281fcfdb296d5d6fb018d1f445fd9c864b192005191ead77e0b3879eaab4525f"></a>
 
 #### NASA targets an Artemis IV lunar landing in 2028 under the revised architecture&#46;
 
-NASA · 2026-02-27 · target 2028-12-31 · target · **Pending** · [Permalink](#23c785014fe8a968d1e0a944b958f9954f69da6c4f4e5c762538ecdbce516a33)
+NASA · 2026-02-27 · target 2028-12-31 · target · **Pending** · [Permalink](#281fcfdb296d5d6fb018d1f445fd9c864b192005191ead77e0b3879eaab4525f)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> to prepare for an Artemis IV landing in 2028&#46;
+> As teams prepare to launch Artemis II in the weeks ahead, the Artemis III mission, now in 2027, will be designed to test out systems and operational capabilities in low Earth orbit to prepare for an Artemis IV landing in 2028&#46;
 
 <a href="https://www.nasa.gov/news-release/nasa-adds-mission-to-artemis-lunar-program-updates-architecture/">Original source</a>
 
 **Resolution rule:** Check NASA mission records for an actual Artemis IV lunar surface landing&#46;
-
-</details>
-
-<a name="a5edf9f299f162629e2acedbc0692e560a2db8ef37d8fbfe9d1acb5687b05c1f"></a>
-
-#### Neuralink targets September 2027 for primary completion of PRIME&#46;
-
-Neuralink · 2026-11-24 · target 2027-09-30 · target · **Pending** · [Permalink](#a5edf9f299f162629e2acedbc0692e560a2db8ef37d8fbfe9d1acb5687b05c1f)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> "primaryCompletionDateStruct"&#58;&#123;"date"&#58;"2027&#45;09","type"&#58;"ESTIMATED"&#125;
-
-<a href="https://clinicaltrials.gov/api/v2/studies/NCT06429735">Original source</a>
-
-**Resolution rule:** Registry precision is a month, not a day&#46; Use PRIME's actual primary completion date, not regulatory approval&#46;
-
-</details>
-
-<a name="903abcc39e0d7ad35142b7f37ba0e6bff3b14fb855b6225c12f71daba844a2e0"></a>
-
-#### Neuralink targets January 2031 for full completion of PRIME&#46;
-
-Neuralink · 2026-11-24 · target 2031-01-31 · target · **Pending** · [Permalink](#903abcc39e0d7ad35142b7f37ba0e6bff3b14fb855b6225c12f71daba844a2e0)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> "completionDateStruct"&#58;&#123;"date"&#58;"2031&#45;01","type"&#58;"ESTIMATED"&#125;
-
-<a href="https://clinicaltrials.gov/api/v2/studies/NCT06429735">Original source</a>
-
-**Resolution rule:** Registry precision is a month, not a day&#46; Use PRIME's actual study completion date, not the first results announcement&#46;
-
-</details>
-
-<a name="05c46dba3fd8ae8173abe458b65955f9c20faa22e031b4290d912e90c006615b"></a>
-
-#### NIST sets February 8, 2027 as the end of its draft risk&#45;management&#45;framework comment period&#46;
-
-NIST · 2026-12-09 · target 2027-02-08 · target · **Pending** · [Permalink](#05c46dba3fd8ae8173abe458b65955f9c20faa22e031b4290d912e90c006615b)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> for a 60&#45;day period ending Feb&#46; 8, 2027&#46;
-
-<a href="https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks">Original source</a>
-
-**Resolution rule:** Check NIST or the public comment docket for the actual closing date&#46;
 
 </details>
 
@@ -1824,40 +1533,6 @@ NVIDIA · 2026-10-21 · target 2027-06-30 · target · **Pending** · [Permalink
 
 </details>
 
-<a name="b92114f9fcbee2492be93583212cf0a8bb21b8340b876a316720f8ebb7d78164"></a>
-
-#### NVIDIA expects Unimicron's KF substrate expansion in Taiwan to begin adding capacity in Q2 2027&#46;
-
-NVIDIA · 2026-10-21 · target 2027-06-30 · target · **Pending** · [Permalink](#b92114f9fcbee2492be93583212cf0a8bb21b8340b876a316720f8ebb7d78164)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> The expansion is expected to begin adding capacity in the second quarter of 2027
-
-<a href="https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout">Original source</a>
-
-**Resolution rule:** Check first operational incremental manufacturing capacity at the named site&#46;
-
-</details>
-
-<a name="658f90cc162e8f4191bdffe5b136ed5a94cd2ef74f543be7af4d3382e3a1dce4"></a>
-
-#### NVIDIA expects its semiconductor testing capacity to double from 2026 to 2027&#46;
-
-NVIDIA · 2026-10-21 · target 2027-12-31 · forecast · **Pending** · [Permalink](#658f90cc162e8f4191bdffe5b136ed5a94cd2ef74f543be7af4d3382e3a1dce4)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> NVIDIA expects its total semiconductor testing capacity to double from calendar 2026 to 2027
-
-<a href="https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout">Original source</a>
-
-**Resolution rule:** Check comparable published testing capacity for both years; do not substitute packaging capacity&#46;
-
-</details>
-
 <a name="b97574bb1851d626734fa391bd6483c7b92cbbfa151deab1fa8607b9c39eaf30"></a>
 
 #### NVIDIA expects expanded Singapore testing operations to begin high&#45;volume production in February 2027&#46;
@@ -1875,33 +1550,50 @@ NVIDIA · 2026-10-21 · target 2027-02-28 · target · **Pending** · [Permalink
 
 </details>
 
-<a name="d83cd149e30b423d433cb71d444afee68efbadac58615c38348e8dad7a3f628e"></a>
+<a name="86aab817862b29f9a615848c81e26e4a93b3ab23388935925462dbaa1a9194b5"></a>
 
-#### OpenAI and Transluce target starting a roughly eight&#45;week follow&#45;on assessment in early 2027&#46;
+#### NVIDIA expects Unimicron's KF substrate expansion in Taiwan to begin adding capacity in Q2 2027&#46;
 
-OpenAI · 2026-11-16 · target 2027-03-31 · target · **Pending** · [Permalink](#d83cd149e30b423d433cb71d444afee68efbadac58615c38348e8dad7a3f628e)
+NVIDIA · 2026-10-21 · target 2027-06-30 · target · **Pending** · [Permalink](#86aab817862b29f9a615848c81e26e4a93b3ab23388935925462dbaa1a9194b5)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> OpenAI and Transluce also share the intent to conduct a follow&#45;on assessment of approximately eight weeks in early 2027
+> The expansion is expected to begin adding capacity in the second quarter of 2027 and reach full capacity by mid&#45;2028&#46;
 
-<a href="https://openai.com/index/our-first-phase-of-embedded-assessments/">Original source</a>
+<a href="https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout">Original source</a>
 
-**Resolution rule:** Use first quarter as cutoff for the start, and check dated assessor or lab reporting identifying the follow&#45;on&#46;
+**Resolution rule:** Check first operational incremental manufacturing capacity at the named site&#46;
 
 </details>
 
-<a name="70dcc3eae552fce30120695f8e6a7af4a7def8ca7621ebff0abbea16f3ff435a"></a>
+<a name="e4fe5af1e313443adca21b247a1dff96dc6410fd186ed416fbd772ab26a430a3"></a>
 
-#### Extrapolating METR's task horizon trend, Grady and Huang project agents will reliably complete tasks that take human experts a full day by the end of 2028&#46;
+#### NVIDIA expects its semiconductor testing capacity to double from 2026 to 2027&#46;
 
-Pat Grady and Sonya Huang · 2026-01-14 · target 2028-12-31 · projection · **Pending** · [Permalink](#70dcc3eae552fce30120695f8e6a7af4a7def8ca7621ebff0abbea16f3ff435a)
+NVIDIA · 2026-10-21 · target 2027-12-31 · forecast · **Pending** · [Permalink](#e4fe5af1e313443adca21b247a1dff96dc6410fd186ed416fbd772ab26a430a3)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> agents should be able to work reliably to complete tasks that take human experts a full day by 2028
+> NVIDIA expects its total semiconductor testing capacity to double from calendar 2026 to 2027, supported by buildouts in the U&#46;S&#46;, Taiwan and Singapore&#46;
+
+<a href="https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout">Original source</a>
+
+**Resolution rule:** Check comparable published testing capacity for both years; do not substitute packaging capacity&#46;
+
+</details>
+
+<a name="80f63770ff48ecaf3cba051735e7821ff7a13c42cc52da066d84821468dd4991"></a>
+
+#### Extrapolating METR's task horizon trend, Grady and Huang project agents will reliably complete tasks that take human experts a full day by the end of 2028&#46;
+
+Pat Grady and Sonya Huang · 2026-01-14 · target 2028-12-31 · projection · **Pending** · [Permalink](#80f63770ff48ecaf3cba051735e7821ff7a13c42cc52da066d84821468dd4991)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> If we trace out the exponential, agents should be able to work reliably to complete tasks that take human experts a full day by 2028, a full year by 2034, and a full century by 2037&#46;
 
 <a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
 
@@ -1909,16 +1601,16 @@ Pat Grady and Sonya Huang · 2026-01-14 · target 2028-12-31 · projection · **
 
 </details>
 
-<a name="bc85b51e439439f7b798da3323b9d04c20f407b90608c95934ae2edb680dbc93"></a>
+<a name="fcf9d6f5311b5fbd223e3f21c085a3c11b7cb639d3effdd96e62097d34622d30"></a>
 
 #### Extrapolating METR's trend, Grady and Huang project agents will reliably complete tasks that take a human expert a year by the end of 2034&#46;
 
-Pat Grady and Sonya Huang · 2026-01-14 · target 2034-12-31 · projection · **Pending** · [Permalink](#bc85b51e439439f7b798da3323b9d04c20f407b90608c95934ae2edb680dbc93)
+Pat Grady and Sonya Huang · 2026-01-14 · target 2034-12-31 · projection · **Pending** · [Permalink](#fcf9d6f5311b5fbd223e3f21c085a3c11b7cb639d3effdd96e62097d34622d30)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> agents should be able to work reliably to complete tasks that take human experts a full day by 2028, a full year by 2034
+> If we trace out the exponential, agents should be able to work reliably to complete tasks that take human experts a full day by 2028, a full year by 2034, and a full century by 2037&#46;
 
 <a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
 
@@ -1943,23 +1635,6 @@ SemiAnalysis · 2026-10-19 · target 2027-12-31 · projection · **Pending** · 
 
 </details>
 
-<a name="60d87be1ac87b9ed5a625c6f756867ea0a24130e11af2140859389b04d630978"></a>
-
-#### Google Photos introduces a spatial gallery for Android XR in 2026&#46;
-
-Shahram Izadi · 2026-10-28 · target 2026-12-31 · target · **Pending** · [Permalink](#60d87be1ac87b9ed5a625c6f756867ea0a24130e11af2140859389b04d630978)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> This year, Google Photos will include a new spatial gallery that wraps your library around you&#46;
-
-<a href="https://blog.google/products-and-platforms/platforms/android/xreal-aura/">Original source</a>
-
-**Resolution rule:** Check official Android XR or Photos release documentation; standard image viewing does not qualify&#46;
-
-</details>
-
 <a name="8ef4721082b3bf53c27aee04958e5cdd5ce70638c326f2ffb1b9a379e3c23968"></a>
 
 #### The first Google audio&#45;glasses designs from Gentle Monster and Warby Parker launch in 2026&#46;
@@ -1977,137 +1652,18 @@ Shahram Izadi · 2026-05-19 · target 2026-12-31 · target · **Pending** · [Pe
 
 </details>
 
-<a name="fc013c2dd0a929e63c92c97cd686dfb1526504a3492885f63c92ce2a873ba779"></a>
+### 2025 (48)
 
-#### The SHARP healthspan trial targets primary completion by March 1, 2027&#46;
-
-Sheba Medical Center · 2026-05-19 · target 2027-03-01 · target · **Pending** · [Permalink](#fc013c2dd0a929e63c92c97cd686dfb1526504a3492885f63c92ce2a873ba779)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> &#123;"date"&#58;"2027&#45;03&#45;01","type"&#58;"ESTIMATED"&#125;
-
-<a href="https://clinicaltrials.gov/study/NCT07596576">Original source</a>
-
-**Resolution rule:** Use the registry's actual primary completion date&#46; This is the primary endpoint data collection date, not an efficacy prediction&#46;
-
-</details>
-
-<a name="6876c6cc44c16fd4c5f8879fc1fa484e8855030c38911d3c30b272222191411c"></a>
-
-#### The SHARP healthspan trial targets full completion by December 1, 2027&#46;
-
-Sheba Medical Center · 2026-05-19 · target 2027-12-01 · target · **Pending** · [Permalink](#6876c6cc44c16fd4c5f8879fc1fa484e8855030c38911d3c30b272222191411c)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> &#123;"date"&#58;"2027&#45;12&#45;01","type"&#58;"ESTIMATED"&#125;
-
-<a href="https://clinicaltrials.gov/study/NCT07596576">Original source</a>
-
-**Resolution rule:** Check the registry's actual study completion date; do not conflate completion with publication&#46;
-
-</details>
-
-<a name="23b47cdfa59d03878df4fd2d90b21c3b19e64acfde43710557d4a1f9ecfd268e"></a>
-
-#### Stripe targets launching Stripe Capital for eligible Japanese businesses in 2027&#46;
-
-Stripe · 2026-09-30 · target 2027-12-31 · target · **Pending** · [Permalink](#23b47cdfa59d03878df4fd2d90b21c3b19e64acfde43710557d4a1f9ecfd268e)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> But coming in 2027, fast growing businesses that use Stripe for payments will be able to borrow against their future growth with Stripe Capital&#46;
-
-<a href="https://stripe.com/newsroom/news/stripe-marks-10-years-in-japan-with-new-products-to-accelerate-the-growth-of-digital-businesses">Original source</a>
-
-**Resolution rule:** Check dated launch or availability for Japan&#45;based merchants&#46;
-
-</details>
-
-<a name="215cf0c85a38b69dc93ef48c117fccccc06f898afe8a54dea33bcaa3f421d0be"></a>
-
-#### Google targets a preview of OpenAI models in its Gemini agent the week after December 9&#46;
-
-Sundar Pichai · 2026-12-09 · target 2026-12-20 · target · **Pending** · [Permalink](#215cf0c85a38b69dc93ef48c117fccccc06f898afe8a54dea33bcaa3f421d0be)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> with OpenAI models rolling out inside the Gemini agent in preview next week&#46;
-
-<a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Original source</a>
-
-**Resolution rule:** Use December 14–20 and check official release notes for actual preview availability&#46;
-
-</details>
-
-<a name="536bcaf70d21586dcc8914ea27d8091a6a69ac7c9260b2233928c43fc5f97759"></a>
-
-#### The AAAI bridge on AI and operations research is scheduled for February 16–17, 2027 in Montréal&#46;
-
-Thiago Serra · 2026-11-30 · target 2027-02-17 · target · **Pending** · [Permalink](#536bcaf70d21586dcc8914ea27d8091a6a69ac7c9260b2233928c43fc5f97759)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> AAAI&#45;27 Bridge Program on Combining AI and OR/MS for Better Trustworthy Decision Making Montréal, February 16–17, 2027
-
-<a href="https://connect.informs.org/discussion/joint-informs-aaai-workshop-during-aaai-27-in-montreal">Original source</a>
-
-**Resolution rule:** Check dated AAAI proceedings, program and post&#45;event reporting for the named bridge&#46;
-
-</details>
-
-<a name="0d3d36fe9fee0d3f08b4bbac10e27b7b0c7eff3e2e25d82e7739049038fc0620"></a>
-
-#### Y Combinator schedules its Winter 2027 Demo Day for March 24&#46;
-
-Y Combinator · 2026-12-08 · target 2027-03-24 · target · **Pending** · [Permalink](#0d3d36fe9fee0d3f08b4bbac10e27b7b0c7eff3e2e25d82e7739049038fc0620)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Winter 2027&#58; Wednesday, March 24
-
-<a href="https://www.ycombinator.com/blog/2027-app-and-demoday-dates/">Original source</a>
-
-**Resolution rule:** Check the date actually used for the winter batch Demo Day&#46;
-
-</details>
-
-<a name="27a7ae758b522da03a7630d7fc6db0dca368694f64ff23d7a26cfa09b3fd5b77"></a>
-
-#### Y Combinator schedules its Fall 2027 Demo Day for November 19&#46;
-
-Y Combinator · 2026-12-08 · target 2027-11-19 · target · **Pending** · [Permalink](#27a7ae758b522da03a7630d7fc6db0dca368694f64ff23d7a26cfa09b3fd5b77)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Fall 2027&#58; Friday, November 19
-
-<a href="https://www.ycombinator.com/blog/2027-app-and-demoday-dates/">Original source</a>
-
-**Resolution rule:** Check the date actually used for the fall batch Demo Day&#46;
-
-</details>
-
-### 2025 (63)
-
-<a name="587bfb71d2d37e21332fe9e413b66a8e74ea83394c29876e1977eee34a2e5278"></a>
+<a name="40d5fcc9b25c6fc2e7227fc65363151d831fce1571fb6ce9ffd8dec3978cee45"></a>
 
 #### AI systems matching the letter's powerful&#45;AI profile emerge by early 2027&#46;
 
-Anthropic · 2025-03-06 · target 2027-03-31 · forecast · **Pending** · [Permalink](#587bfb71d2d37e21332fe9e413b66a8e74ea83394c29876e1977eee34a2e5278)
+Anthropic · 2025-03-06 · target 2027-03-31 · forecast · **Pending** · [Permalink](#40d5fcc9b25c6fc2e7227fc65363151d831fce1571fb6ce9ffd8dec3978cee45)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> we expect powerful AI systems will emerge in late 2026 or early 2027&#46;
+> As our CEO Dario Amodei writes in ‘ Machines of Loving Grace’, we expect powerful AI systems will emerge in late 2026 or early 2027&#46;
 
 <a href="https://www.anthropic.com/news/anthropic-s-recommendations-ostp-u-s-ai-action-plan">Original source</a>
 
@@ -2130,45 +1686,7 @@ Apple · 2025-02-21 · target 2025-04-30 · target · **True** · [Permalink](#5
 
 **Resolution rule:** Check dated availability of the announced software updates for eligible EU users&#46;
 
-<a href="https://www.apple.com/newsroom/2025/03/apple-intelligence-features-expand-to-new-languages-and-regions-today/">Evidence</a> · Apple reported EU access for eligible iPhones and iPads on March 31, ahead of the April deadline&#46; — Ledger editor
-
-</details>
-
-<a name="0e4c33cc8ff0bdeadd0d0dd89774c8efe7eaf6632e37b93dac2974f82cecc89e"></a>
-
-#### Apple targets U&#46;S&#46;&#45;English Apple Intelligence access for Apple Vision Pro by April 2025&#46;
-
-Apple · 2025-02-21 · target 2025-04-30 · target · **True** · [Permalink](#0e4c33cc8ff0bdeadd0d0dd89774c8efe7eaf6632e37b93dac2974f82cecc89e)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Apple Intelligence will expand to a new platform in U&#46;S&#46; English with Apple Vision Pro
-
-<a href="https://www.apple.com/newsroom/2025/02/apple-intelligence-expands-to-more-languages-and-regions-in-april/">Original source</a>
-
-**Resolution rule:** Check availability on the headset; the companion iPhone app does not count&#46;
-
-<a href="https://www.apple.com/newsroom/2025/03/apple-intelligence-features-expand-to-new-languages-and-regions-today/">Evidence</a> · Apple reported the initial set of U&#46;S&#46;&#45;English Apple Intelligence features was available on Vision Pro on March 31&#46; — Ledger editor
-
-</details>
-
-<a name="088d01e9bea68c1914fe61627b64f463b4b694dae8ad283a291b83380aa08ec5"></a>
-
-#### ARC Prize releases its ARC&#45;AGI&#45;3 interactive benchmark in Q1 2026&#46;
-
-ARC Prize Foundation · 2025-08-27 · target 2026-03-31 · target · **True** · [Permalink](#088d01e9bea68c1914fe61627b64f463b4b694dae8ad283a291b83380aa08ec5)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> ARC&#45;AGI&#45;3, our interactive reasoning benchmark, will launch Q1 2026&#46;
-
-<a href="https://arcprize.org/media/arc-prize-2025-annual-letter.pdf">Original source</a>
-
-**Resolution rule:** Check public availability of the benchmark, not the competition announcement alone&#46;
-
-<a href="https://arcprize.org/blog/arc-agi-3-launch">Evidence</a> · ARC Prize announced public browser and API access on March 25, 2026&#46; — Ledger editor
+<a href="https://www.apple.com/newsroom/2025/03/apple-intelligence-features-expand-to-new-languages-and-regions-today/">Evidence</a> · Apple reported EU access for eligible iPhones and iPads on March 31, ahead of the April deadline&#46; — Ledger editor (true)
 
 </details>
 
@@ -2189,16 +1707,16 @@ BloombergNEF · 2025-06-18 · target 2025-12-31 · projection · **Pending** · 
 
 </details>
 
-<a name="7e9cbe930eb2d2213fc4045a60015763d54e5898141ba1ceac870abc91533a76"></a>
+<a name="ca9c9e4b60e84ebb2e0f4a217deb3f2e6ea841770c2e5be87d956cd469f102f2"></a>
 
 #### BLS projects U&#46;S&#46; employment in computer and mathematical occupations grows 10&#46;1% from 2024 to 2034&#46;
 
-BLS · 2025-08-28 · target 2034-12-31 · projection · **Pending** · [Permalink](#7e9cbe930eb2d2213fc4045a60015763d54e5898141ba1ceac870abc91533a76)
+BLS · 2025-08-28 · target 2034-12-31 · projection · **Pending** · [Permalink](#ca9c9e4b60e84ebb2e0f4a217deb3f2e6ea841770c2e5be87d956cd469f102f2)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> Computer and mathematical occupations are projected to grow the second fastest of any occupational group &#40;&#43;10&#46;1 percent&#41;
+> Computer and mathematical occupations are projected to grow the second fastest of any occupational group &#40;&#43;10&#46;1 percent&#41;, which is more than three times the average rate of growth projected for the total economy &#40;&#43;3&#46;1 percent&#41;&#46;
 
 <a href="https://www.bls.gov/news.release/archives/ecopro_08282025.htm">Original source</a>
 
@@ -2223,54 +1741,20 @@ Casey Newton · 2025-12-19 · target 2026-12-31 · forecast · **Pending** · [P
 
 </details>
 
-<a name="1f771bae26e554339d7e929dd47ce53780bd7763ae5556743ac8b4324ab68b47"></a>
-
-#### Newton expects benchmarks of LLM coding ability to be nearly saturated by year&#45;end 2026&#46;
-
-Casey Newton · 2025-12-19 · target 2026-12-31 · forecast · **Pending** · [Permalink](#1f771bae26e554339d7e929dd47ce53780bd7763ae5556743ac8b4324ab68b47)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> benchmarks that measure the ability of LLMs to write code should be almost entirely saturated by the end of 2026&#46;
-
-<a href="https://www.platformer.news/2026-tech-predictions-ai-bubble-openai-meta-google/">Original source</a>
-
-**Resolution rule:** The source does not name thresholds; compare scores and remaining headroom on prominent coding benchmarks in use at publication, including SWE&#45;bench Verified and SWE&#45;bench Pro&#46;
-
-</details>
-
-<a name="0a6c03fe3bc77e09f50f41b8221d9384a0549163c295a81787788c696ba28d5e"></a>
+<a name="695e6c045c41a90155b63c75abd08967493e8ca19dd8ac3dca15a16ca0f2b057"></a>
 
 #### CFS expects its Virginia ARC station to supply the grid in the early 2030s&#46;
 
-Commonwealth Fusion Systems · 2025-06-30 · target 2033-12-31 · target · **Pending** · [Permalink](#0a6c03fe3bc77e09f50f41b8221d9384a0549163c295a81787788c696ba28d5e)
+Commonwealth Fusion Systems · 2025-06-30 · target 2033-12-31 · target · **Pending** · [Permalink](#695e6c045c41a90155b63c75abd08967493e8ca19dd8ac3dca15a16ca0f2b057)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> which CFS expects will put power on the grid in the early 2030s
+> Google signed a power purchase agreement &#40;PPA&#41; for 200 megawatts &#40;MW&#41; of electricity from CFS’ inaugural ARC power plant, which CFS expects will put power on the grid in the early 2030s, in Chesterfield County, Virginia&#46;
 
 <a href="https://www.cfs.energy/news-and-media/google-and-commonwealth-fusion-systems-sign-strategic-partnership/">Original source</a>
 
 **Resolution rule:** Use end of 2033 as an editorial interpretation of early 2030s&#46; Check actual first grid delivery, not SPARC plasma gain&#46;
-
-</details>
-
-<a name="cd4817a60c335b5e796fb07fa840621b748e3e764f5241adedefa50eb98bce13"></a>
-
-#### The Helion plant under agreement with Microsoft first delivers electricity in 2028&#46;
-
-David Kirtley · 2025-11-17 · target 2028-12-31 · target · **Pending** · [Permalink](#cd4817a60c335b5e796fb07fa840621b748e3e764f5241adedefa50eb98bce13)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> with a very tough, ambitious timeline of 2028 for the first electrons from that power plant&#46;
-
-<a href="https://lexfridman.com/david-kirtley-transcript/">Original source</a>
-
-**Resolution rule:** Look for dated evidence of first electricity delivered by the specific plant, not a prototype&#46; A reaffirmation of the project's earlier corporate target, not independent evidence&#46;
 
 </details>
 
@@ -2306,7 +1790,7 @@ ESA · 2025-10-07 · target 2026-11-30 · target · **True** · [Permalink](#97e
 
 **Resolution rule:** Check ESA mission reporting for close&#45;proximity flight at the binary system in the stated month&#46;
 
-<a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact">Evidence</a> · By November 25 ESA reported Hera maintaining flight 25–30 km from the system and returning images&#46; — Ledger editor
+<a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact">Evidence</a> · By November 25 ESA reported Hera maintaining flight 25–30 km from the system and returning images&#46; — Ledger editor (true)
 
 </details>
 
@@ -2327,25 +1811,6 @@ ESA · 2025-01-28 · target 2026-12-31 · target · **Pending** · [Permalink](#
 
 </details>
 
-<a name="0c00b73536ddc0a509f8cd5f7c280da2e35e4648bff04eaa74eab9df39138010"></a>
-
-#### FDA and its partners hold a public workshop on its animal&#45;testing reduction roadmap in 2025&#46;
-
-FDA · 2025-04-10 · target 2025-12-31 · target · **True** · [Permalink](#0c00b73536ddc0a509f8cd5f7c280da2e35e4648bff04eaa74eab9df39138010)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> The FDA and federal partners will host a public workshop later this year to discuss the roadmap and gather stakeholder input on its implementation&#46;
-
-<a href="https://www.fda.gov/news-events/press-announcements/fda-announces-plan-phase-out-animal-testing-requirement-monoclonal-antibodies-and-other-drugs">Original source</a>
-
-**Resolution rule:** Check public event archive for an event held, not only scheduled&#46;
-
-<a href="https://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-nih-workshop-reducing-animal-testing-07072025">Evidence</a> · FDA's event archive records the hybrid FDA–NIH workshop held on July 7, 2025&#46; — Ledger editor
-
-</details>
-
 <a name="883c8d292193dfa76364d76333b5f56ac2163902704da3c506273d85eb05ec7e"></a>
 
 #### IBM expects at least one quantum advantage result independently verified by the wider research community by the end of 2026&#46;
@@ -2363,16 +1828,16 @@ IBM · 2025-11-12 · target 2026-12-31 · forecast · **Pending** · [Permalink]
 
 </details>
 
-<a name="29fa2c8c0f4256fe2795e8b710d48844f3e4b5c96c6c298f006f23a1c9b3f853"></a>
+<a name="1ad1b0e30c0ab80777abc97fda536a8ad4bf2a74152fe348052a258febe80702"></a>
 
 #### IBM plans to broaden Qiskit's computational libraries for areas including machine learning and optimization by the end of 2027&#46;
 
-IBM · 2025-11-12 · target 2027-12-31 · target · **Pending** · [Permalink](#29fa2c8c0f4256fe2795e8b710d48844f3e4b5c96c6c298f006f23a1c9b3f853)
+IBM · 2025-11-12 · target 2027-12-31 · target · **Pending** · [Permalink](#1ad1b0e30c0ab80777abc97fda536a8ad4bf2a74152fe348052a258febe80702)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> By 2027, IBM plans to extend Qiskit with computational libraries in areas such as machine learning and optimization
+> By 2027, IBM plans to extend Qiskit with computational libraries in areas such as machine learning and optimization to better solve fundamental physical and chemistry challenges such as differential equations and Hamiltonian simulations&#46;
 
 <a href="https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance">Original source</a>
 
@@ -2380,16 +1845,16 @@ IBM · 2025-11-12 · target 2027-12-31 · target · **Pending** · [Permalink](#
 
 </details>
 
-<a name="f780a7c546232241c33428bebd8834feeb61ee0ecac4f8192af25ca6624954a7"></a>
+<a name="3b2e88d225ccfff618e3276c7d939c8b98d20cdbc3c72cd110141cabef3b2400"></a>
 
 #### IBM expects a Nighthawk iteration able to handle circuits of up to 10,000 gates in 2027&#46;
 
-IBM · 2025-11-12 · target 2027-12-31 · projection · **Pending** · [Permalink](#f780a7c546232241c33428bebd8834feeb61ee0ecac4f8192af25ca6624954a7)
+IBM · 2025-11-12 · target 2027-12-31 · projection · **Pending** · [Permalink](#3b2e88d225ccfff618e3276c7d939c8b98d20cdbc3c72cd110141cabef3b2400)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> then up to 10,000 gates in 2027&#46;
+> IBM expects future iterations of Nighthawk to deliver up to 7,500 gates by the end of 2026 and then up to 10,000 gates in 2027&#46;
 
 <a href="https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance">Original source</a>
 
@@ -2429,7 +1894,7 @@ IBM · 2025-06-10 · target 2025-12-31 · target · **True** · [Permalink](#824
 
 **Resolution rule:** Check IBM's public unveiling of a Loon processor in 2025, not fault&#45;tolerant operation&#46;
 
-<a href="https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance">Evidence</a> · IBM unveiled Loon at its November 2025 Quantum Developer Conference and reported it demonstrated the required hardware elements&#46; — Ledger editor
+<a href="https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance">Evidence</a> · IBM unveiled Loon at its November 2025 Quantum Developer Conference and reported it demonstrated the required hardware elements&#46; — Ledger editor (true)
 
 </details>
 
@@ -2464,40 +1929,6 @@ IBM · 2025-06-10 · target 2027-12-31 · target · **Pending** · [Permalink](#
 <a href="https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center">Original source</a>
 
 **Resolution rule:** Check IBM technical evidence of inter&#45;module entanglement through this architecture&#46;
-
-</details>
-
-<a name="ff0b716fe571f8dfd5c4e67f2d8835bfa02fe8e488e4c9a9dc92dc517b0b8fdd"></a>
-
-#### IBM targets Kookaburra in 2026 as a modular processor for storing and processing encoded information&#46;
-
-IBM · 2025-06-10 · target 2026-12-31 · target · **Pending** · [Permalink](#ff0b716fe571f8dfd5c4e67f2d8835bfa02fe8e488e4c9a9dc92dc517b0b8fdd)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> IBM Quantum Kookaburra, expected in 2026, will be IBM's first modular processor designed to store and process encoded information&#46;
-
-<a href="https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center">Original source</a>
-
-**Resolution rule:** Check IBM's dated hardware disclosures for Kookaburra's demonstrated encoded memory and processing&#46;
-
-</details>
-
-<a name="75cbaf312595bbbf6123e3adfeaf570a85bf7ae876b30d6585e4b58512e4af6c"></a>
-
-#### IBM targets a 2027 Cockatoo demonstration entangling two Kookaburra modules through L&#45;couplers&#46;
-
-IBM · 2025-06-10 · target 2027-12-31 · target · **Pending** · [Permalink](#75cbaf312595bbbf6123e3adfeaf570a85bf7ae876b30d6585e4b58512e4af6c)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> IBM Quantum Cockatoo, expected in 2027, will entangle two Kookaburra modules using "L&#45;couplers&#46;"
-
-<a href="https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center">Original source</a>
-
-**Resolution rule:** Check dated hardware results for inter&#45;module entanglement, not a roadmap update&#46;
 
 </details>
 
@@ -2567,7 +1998,7 @@ IEA · 2025-05-14 · target 2025-12-31 · projection · **True** · [Permalink](
 
 **Resolution rule:** Use IEA annual global new electric&#45;car sales, including battery&#45;electric and plug&#45;in hybrid&#46;
 
-<a href="https://www.iea.org/reports/global-ev-outlook-2026/executive-summary">Evidence</a> · The subsequent outlook reports over 20 million&#46; — Initial ledger editor
+<a href="https://www.iea.org/reports/global-ev-outlook-2026/executive-summary">Evidence</a> · The subsequent outlook reports over 20 million&#46; — Initial ledger editor (true)
 
 </details>
 
@@ -2586,7 +2017,7 @@ IEA · 2025-05-14 · target 2025-12-31 · projection · **False** · [Permalink]
 
 **Resolution rule:** Compare to the IEA next&#45;year share, using ±3 percentage points for ‘around’&#46;
 
-<a href="https://www.iea.org/reports/global-ev-outlook-2026/executive-summary">Evidence</a> · The IEA reports nearly 55%, outside the stated tolerance&#46; — Initial ledger editor
+<a href="https://www.iea.org/reports/global-ev-outlook-2026/executive-summary">Evidence</a> · The IEA reports nearly 55%, outside the stated tolerance&#46; — Initial ledger editor (false)
 
 </details>
 
@@ -2624,23 +2055,6 @@ IEA · 2025-04-10 · target 2030-12-31 · projection · **Pending** · [Permalin
 
 </details>
 
-<a name="2740ba747eac5ff1176bcc06bed94837533b8986748cf037c9b913b99dfd6645"></a>
-
-#### IEA projects that renewable generation meeting data centre demand rises by more than 450 TWh through 2035&#46;
-
-IEA · 2025-04-10 · target 2035-12-31 · projection · **Pending** · [Permalink](#2740ba747eac5ff1176bcc06bed94837533b8986748cf037c9b913b99dfd6645)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Renewables generation is projected to grow by over 450 TWh to meet data centre demand to 2035
-
-<a href="https://www.iea.org/reports/energy-and-ai/executive-summary">Original source</a>
-
-**Resolution rule:** Check IEA's 2035 estimate on its original accounting basis&#46; Separate electricity attributed to data centres from all renewable generation&#46;
-
-</details>
-
 <a name="c0668586c36278807884a5c8d7684550310f9251da3083f94bb4f5011fdc03c1"></a>
 
 #### IEA projects that data centres account for nearly half of U&#46;S&#46; electricity demand growth from its 2024 baseline through 2030&#46;
@@ -2655,6 +2069,23 @@ IEA · 2025-04-10 · target 2030-12-31 · projection · **Pending** · [Permalin
 <a href="https://www.iea.org/reports/energy-and-ai/executive-summary">Original source</a>
 
 **Resolution rule:** Compare data&#45;centre demand growth with total US electricity demand growth, using matched definitions and the published base year&#46;
+
+</details>
+
+<a name="f422c7375ddeb11283c9573236ef9a3f6c8d8f0ca5710c3cf6c45753ea645f68"></a>
+
+#### IEA projects that renewable generation meeting data centre demand rises by more than 450 TWh through 2035&#46;
+
+IEA · 2025-04-10 · target 2035-12-31 · projection · **Pending** · [Permalink](#f422c7375ddeb11283c9573236ef9a3f6c8d8f0ca5710c3cf6c45753ea645f68)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Renewables generation is projected to grow by over 450 TWh to meet data centre demand to 2035, building on short lead times, economic competitiveness and the procurement strategies of tech companies&#46;
+
+<a href="https://www.iea.org/reports/energy-and-ai/executive-summary">Original source</a>
+
+**Resolution rule:** Check IEA's 2035 estimate on its original accounting basis&#46; Separate electricity attributed to data centres from all renewable generation&#46;
 
 </details>
 
@@ -2726,16 +2157,16 @@ Mohammad Alkhadra · 2025-11-14 · target 2029-12-31 · target · **Pending** ·
 
 </details>
 
-<a name="c1be9125e0c6bb4eab3d91ffe491deee8bbd799d141f90a1442becad8cdde2d8"></a>
+<a name="f6a25397607ad99e75b80813930dc98899ad4953dbc43bb5c436bf4e89217960"></a>
 
 #### NASA targets delivery of VIPER to the Moon on the second Blue Moon MK1 by end of 2027, conditional on exercising the contracted option&#46;
 
-NASA · 2025-09-19 · target 2027-12-31 · target · **Pending** · [Permalink](#c1be9125e0c6bb4eab3d91ffe491deee8bbd799d141f90a1442becad8cdde2d8)
+NASA · 2025-09-19 · target 2027-12-31 · target · **Pending** · [Permalink](#f6a25397607ad99e75b80813930dc98899ad4953dbc43bb5c436bf4e89217960)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> Blue Origin will deliver VIPER to the lunar surface in late 2027, using a second Blue Moon MK1 lander
+> With this new award, Blue Origin will deliver VIPER to the lunar surface in late 2027, using a second Blue Moon MK1 lander, which is in production&#46;
 
 <a href="https://www.nasa.gov/news-release/nasa-selects-blue-origin-to-deliver-viper-rover-to-moons-south-pole/">Original source</a>
 
@@ -2758,7 +2189,7 @@ NASA · 2025-02-25 · target 2025-08-31 · target · **Partial** · [Permalink](
 
 **Resolution rule:** Use end of August 2025 as an editorial cutoff for the mission’s planned summer lunar arrival&#46; Check launch, deployment and lunar orbit separately&#46;
 
-<a href="https://www.nasa.gov/missions/small-satellite-missions/lunar-trailblazer/nasas-lunar-trailblazer-moon-mission-ends/">Evidence</a> · The February 26 rideshare and separation succeeded&#46; NASA ended the mission in July without lunar orbit insertion&#46; — Ledger editor
+<a href="https://www.nasa.gov/missions/small-satellite-missions/lunar-trailblazer/nasas-lunar-trailblazer-moon-mission-ends/">Evidence</a> · The February 26 rideshare and separation succeeded&#46; NASA ended the mission in July without lunar orbit insertion&#46; — Ledger editor (partial)
 
 </details>
 
@@ -2794,7 +2225,7 @@ NVIDIA · 2025-03-18 · target 2025-12-31 · target · **True** · [Permalink](#
 
 **Resolution rule:** Check public repository history for source and an open&#45;source license during 2025&#46;
 
-<a href="https://github.com/NVIDIA/cuopt">Evidence</a> · NVIDIA's public cuOpt repository contains source under Apache&#45;2&#46;0, with its release history beginning in 2025&#46; — Ledger editor
+<a href="https://github.com/NVIDIA/cuopt">Evidence</a> · NVIDIA's public cuOpt repository contains source under Apache&#45;2&#46;0, with its release history beginning in 2025&#46; — Ledger editor (true)
 
 </details>
 
@@ -2815,16 +2246,16 @@ OpenAI · 2025-11-06 · target 2026-12-31 · forecast · **Pending** · [Permali
 
 </details>
 
-<a name="4769a50e4f9ec9e22bb0e88faaaef54e6b67a2e8e679f745d28b0df98dde49f8"></a>
+<a name="e9e9933f4111841a5dbe81d132d69b2d33cbe74a1cbab214560cfb9344a331ec"></a>
 
 #### OpenAI expects AI systems capable of more significant original discoveries from 2028 onward&#46;
 
-OpenAI · 2025-11-06 · target 2028-12-31 · forecast · **Pending** · [Permalink](#4769a50e4f9ec9e22bb0e88faaaef54e6b67a2e8e679f745d28b0df98dde49f8)
+OpenAI · 2025-11-06 · target 2028-12-31 · forecast · **Pending** · [Permalink](#e9e9933f4111841a5dbe81d132d69b2d33cbe74a1cbab214560cfb9344a331ec)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> In 2028 and beyond, we are pretty confident we will have systems that can make more significant discoveries
+> In 2028 and beyond, we are pretty confident we will have systems that can make more significant discoveries &#40;though we could of course be wrong, this is what our research progress appears to indicate&#41;&#46;
 
 <a href="https://openai.com/index/ai-progress-and-recommendations/">Original source</a>
 
@@ -2832,39 +2263,20 @@ OpenAI · 2025-11-06 · target 2028-12-31 · forecast · **Pending** · [Permali
 
 </details>
 
-<a name="434fbe2504eedf2c8440ae5d7d4ffc8cf67c3754895c8ee2f99e2599dc05ea92"></a>
+<a name="bcd5e10aca308069f87aa76f99b6ff848949ca1e46153652e1fbc6a3a10789f0"></a>
 
 #### Stargate Norway targets 100,000 NVIDIA GPUs delivered by year&#45;end 2026&#46;
 
-OpenAI · 2025-07-31 · target 2026-12-31 · target · **Pending** · [Permalink](#434fbe2504eedf2c8440ae5d7d4ffc8cf67c3754895c8ee2f99e2599dc05ea92)
+OpenAI · 2025-07-31 · target 2026-12-31 · target · **Pending** · [Permalink](#bcd5e10aca308069f87aa76f99b6ff848949ca1e46153652e1fbc6a3a10789f0)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> The facility will target to deliver 100,000 NVIDIA GPUs by the end of 2026
+> The facility will target to deliver 100,000 NVIDIA GPUs by the end of 2026, with the intention to expand significantly in the years ahead&#46;
 
 <a href="https://openai.com/index/introducing-stargate-norway/">Original source</a>
 
 **Resolution rule:** Use operator disclosures about physical GPUs delivered at the Norway site, not equivalent performance or future commitments&#46;
-
-</details>
-
-<a name="b2e469827d8955871b55026a9e49aa5696dbfbb053c54ffda0923892e8d88cf1"></a>
-
-#### OpenAI plans to expand Codex availability to ChatGPT Plus and Edu shortly after launch&#46;
-
-OpenAI · 2025-05-16 · target 2025-07-31 · target · **Partial** · [Permalink](#b2e469827d8955871b55026a9e49aa5696dbfbb053c54ffda0923892e8d88cf1)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> with support for Plus and Edu coming soon&#46;
-
-<a href="https://openai.com/index/introducing-codex/">Original source</a>
-
-**Resolution rule:** July 31 is an editorial review cutoff for 'soon'&#46; Check dated availability for each tier; score partial if only one is verified by that date&#46;
-
-<a href="https://openai.com/index/introducing-codex/">Evidence</a> · OpenAI’s June 3 update confirms Plus availability&#46; The source does not establish that Edu rolled out by the editorial cutoff&#46; — Ledger editor
 
 </details>
 
@@ -2885,16 +2297,16 @@ Orbit Fab · 2025-12-18 · target 2026-12-31 · target · **Pending** · [Permal
 
 </details>
 
-<a name="8083f0aa6269a2996c941df0ae473857a0539a280e00553571ca6e57b7a2c563"></a>
+<a name="295d5ee59a42ed1a1e6ab83267c006189b88bf363ca0e99d43422e51a93e3b0e"></a>
 
 #### Orbit Fab targets an early&#45;2027 launch for its first commercial fuel shuttle&#46;
 
-Orbit Fab · 2025-12-18 · target 2027-03-31 · target · **Pending** · [Permalink](#8083f0aa6269a2996c941df0ae473857a0539a280e00553571ca6e57b7a2c563)
+Orbit Fab · 2025-12-18 · target 2027-03-31 · target · **Pending** · [Permalink](#295d5ee59a42ed1a1e6ab83267c006189b88bf363ca0e99d43422e51a93e3b0e)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> its first commercial fuel shuttle, scheduled to launch in early 2027&#46;
+> Orbit Fab is also progressing toward flight qualification of its first commercial fuel shuttle, scheduled to launch in early 2027&#46;
 
 <a href="https://www.orbitfab.com/news/jeff-lints-appointed-cco-to-drive-adoption-of-orbit-fabs-rafti-refueling-port-and-in-space-fuel-supply-services/">Original source</a>
 
@@ -2917,7 +2329,7 @@ Sam Altman · 2025-06-10 · target 2025-08-31 · target · **True** · [Permalin
 
 **Resolution rule:** TechCrunch embeds the June 10 public X post; use June 30 and August 31 as the boundaries of the editor's summer window&#46; Confirm public weights, not a preview&#46;
 
-<a href="https://openai.com/index/introducing-gpt-oss/">Evidence</a> · OpenAI released the gpt&#45;oss open weights on August 5, in the stated window&#46; — Initial ledger editor
+<a href="https://openai.com/index/introducing-gpt-oss/">Evidence</a> · OpenAI released the gpt&#45;oss open weights on August 5, in the stated window&#46; — Initial ledger editor (true)
 
 </details>
 
@@ -2935,110 +2347,6 @@ Sam Altman · 2025-06-10 · target 2026-12-31 · forecast · **Pending** · [Per
 <a href="https://blog.samaltman.com/the-gentle-singularity">Original source</a>
 
 **Resolution rule:** Look for a 2026 public report with a novel result attributable to the AI system and independent confirmation of both novelty and correctness&#46; Reproducing a known result does not qualify&#46;
-
-</details>
-
-<a name="dbfabc2413a3177837f8a1e5161836182ee468dec618505333eeabf89c8498d8"></a>
-
-#### Altman identifies 2027 as a possible arrival date for robots that carry out real&#45;world tasks&#46;
-
-Sam Altman · 2025-06-10 · target 2027-12-31 · forecast · **Pending** · [Permalink](#dbfabc2413a3177837f8a1e5161836182ee468dec618505333eeabf89c8498d8)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> 2027 may see the arrival of robots that can do tasks in the real world&#46;
-
-<a href="https://blog.samaltman.com/the-gentle-singularity">Original source</a>
-
-**Resolution rule:** Check a documented 2027 operational deployment of a newly available AI&#45;enabled robot performing useful physical work outside a lab; do not count teleoperation or a staged demonstration&#46; This rules on the milestone, not the defensibility of the word 'may'&#46;
-
-</details>
-
-<a name="d46ecad2b09b36124d82a49bdfe3ead5473468a4aa6a03ec1c92b0baa59f9e55"></a>
-
-#### Nvidia's Vera Rubin rack&#45;scale platform becomes available in 2026 with major design changes from GB200/GB300&#46;
-
-SemiAnalysis authors · 2025-09-10 · target 2026-12-31 · forecast · **Pending** · [Permalink](#d46ecad2b09b36124d82a49bdfe3ead5473468a4aa6a03ec1c92b0baa59f9e55)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Available in 2026, less than three years after the debut of the Oberon rack&#45;scale form factor, VR will see significant design changes and upgrades from GB200/GB300&#46;
-
-<a href="https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/">Original source</a>
-
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
-
-</details>
-
-<a name="d711bdf8b8e078a6621e2b7236d24493822d78b9f9b2119e43e03adf86707315"></a>
-
-#### SMIC's 7nm&#45;and&#45;below capacity rises to 80,000 wafer starts per month during 2027&#46;
-
-SemiAnalysis authors · 2025-09-08 · target 2027-12-31 · forecast · **Pending** · [Permalink](#d711bdf8b8e078a6621e2b7236d24493822d78b9f9b2119e43e03adf86707315)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> For reference, a conservative estimate of SMIC’s total advanced node capacity &#40;7nm and below&#41; is 45k wspm by end of 2025, increasing to 60k wspm in 2026 and 80k wspm in 2027&#46;
-
-<a href="https://semianalysis.com/2025/09/08/huawei-ascend-production-ramp/">Original source</a>
-
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
-
-</details>
-
-<a name="341d2dec02c77b9aa40de1e6bff327b7d026ac98c2ff7973b43c72994bededf1"></a>
-
-#### CXMT reaches 257,000 DRAM wafers per month in 2026, just under 15% of global output&#46;
-
-SemiAnalysis authors · 2025-09-08 · target 2026-12-31 · forecast · **Pending** · [Permalink](#341d2dec02c77b9aa40de1e6bff327b7d026ac98c2ff7973b43c72994bededf1)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> In 2026, we expect them to be producing 257k WPM, which would be just under 15% of global DRAM production&#46;
-
-<a href="https://semianalysis.com/2025/09/08/huawei-ascend-production-ramp/">Original source</a>
-
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
-
-</details>
-
-<a name="e7a6b5675cb73c469c5c910e8a258d2e36ea88485edb908f04f2a5b01c340f8d"></a>
-
-#### AWS revenue growth exceeds 20% year over year at 2025 year&#45;end and three new campuses are a meaningful contributor&#46;
-
-SemiAnalysis authors · 2025-09-03 · target 2025-12-31 · forecast · **Partial** · [Permalink](#e7a6b5675cb73c469c5c910e8a258d2e36ea88485edb908f04f2a5b01c340f8d)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> We think the three large AWS campuses will meaningfully contribute to AWS’ top line by the end of 2025 and jack up growth above the 20% YoY threshold&#46;
-
-<a href="https://semianalysis.com/2025/09/03/amazons-ai-resurgence-aws-anthropics-multi-gigawatt-trainium-expansion/">Original source</a>
-
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
-
-<a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx">Evidence</a> · AWS posted 24% fourth&#45;quarter growth; the release does not isolate the causal contribution of the three campuses&#46; — agent
-
-</details>
-
-<a name="fab5a36e4f60dabcf7c2eed9e513d275ac8ca930b5db19baa797604391f01aae"></a>
-
-#### Nvidia accounts for the largest share of HBM demand in 2027, supported by high HBM capacity per Rubin Ultra GPU&#46;
-
-SemiAnalysis authors · 2025-08-12 · target 2027-12-31 · forecast · **Pending** · [Permalink](#fab5a36e4f60dabcf7c2eed9e513d275ac8ca930b5db19baa797604391f01aae)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Despite the rapid rise of custom ASICs, Nvidia will still command the lion’s share of HBM demand in 2027, driven by its aggressive roadmap, where Rubin Ultra alone pushes per GPU capacity to 1 TB&#46;
-
-<a href="https://semianalysis.com/2025/08/12/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm/">Original source</a>
-
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
 
 </details>
 
@@ -3076,16 +2384,16 @@ TSMC · 2025-04-24 · target 2028-12-31 · target · **Pending** · [Permalink](
 
 </details>
 
-<a name="2ff7b6f0d137b494b152d2c6cac863201ac66d342dc357ef4fe98375915929c4"></a>
+<a name="c8a15d5141e6a64cd9fba8c78bad27010ed538d5588376de6a1cc589941f57f6"></a>
 
 #### TSMC targets volume production of 9&#46;5&#45;reticle CoWoS packaging in 2027&#46;
 
-TSMC · 2025-04-24 · target 2027-12-31 · target · **Pending** · [Permalink](#2ff7b6f0d137b494b152d2c6cac863201ac66d342dc357ef4fe98375915929c4)
+TSMC · 2025-04-24 · target 2027-12-31 · target · **Pending** · [Permalink](#c8a15d5141e6a64cd9fba8c78bad27010ed538d5588376de6a1cc589941f57f6)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> The company plans to bring 9&#46;5 reticle size CoWoS to volume production in 2027
+> The company plans to bring 9&#46;5 reticle size CoWoS to volume production in 2027, enabling integration of 12 HBM stacks or more in a package together with TSMC’s leading&#45;edge logic technology&#46;
 
 <a href="https://pr.tsmc.com/english/news/3228">Original source</a>
 
@@ -3108,7 +2416,7 @@ TSMC · 2025-04-17 · target 2025-12-31 · target · **True** · [Permalink](#7e
 
 **Resolution rule:** Use TSMC's reported start of volume production for the N2 process, not a risk&#45;production milestone&#46;
 
-<a href="https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch5.pdf">Evidence</a> · TSMC confirms in the 2025 report that N2 volume production started in 2025 as planned&#46; — Ledger editor
+<a href="https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch5.pdf">Evidence</a> · TSMC confirms in the 2025 report that N2 volume production started in 2025 as planned&#46; — Ledger editor (true)
 
 </details>
 
@@ -3127,7 +2435,7 @@ TSMC · 2025-04-17 · target 2025-12-31 · target · **True** · [Permalink](#d3
 
 **Resolution rule:** Check all three achievements in TSMC's next annual report&#46;
 
-<a href="https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch5.pdf">Evidence</a> · TSMC confirms qualification, the ADEP offering and release of the v1&#46;0 PDK in its 2025 report&#46; — Ledger editor
+<a href="https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch5.pdf">Evidence</a> · TSMC confirms qualification, the ADEP offering and release of the v1&#46;0 PDK in its 2025 report&#46; — Ledger editor (true)
 
 </details>
 
@@ -3148,16 +2456,16 @@ Waymo · 2025-12-10 · target 2026-12-31 · target · **Pending** · [Permalink]
 
 </details>
 
-<a name="d47659527f5b6855d8ce9a488ff1ad2e46405afa29e154dccc04b582ac6979be"></a>
+<a name="4f14b20a8ecfe352bf89dde4f9048e6a400a6af9107045b9edcab93f664f5f09"></a>
 
 #### Waymo targets rider openings in Miami, Dallas, Houston, San Antonio and Orlando in 2026&#46;
 
-Waymo · 2025-11-18 · target 2026-12-31 · target · **Pending** · [Permalink](#d47659527f5b6855d8ce9a488ff1ad2e46405afa29e154dccc04b582ac6979be)
+Waymo · 2025-11-18 · target 2026-12-31 · target · **Pending** · [Permalink](#4f14b20a8ecfe352bf89dde4f9048e6a400a6af9107045b9edcab93f664f5f09)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> ahead of opening our doors to riders next year&#46;
+> Operations start today in Miami, and will begin in the remaining four cities over the coming weeks, ahead of opening our doors to riders next year&#46;
 
 <a href="https://www.waymo.com/blog/2025/11/safe-routine-ready-autonomous-driving-in-new-cities/?draft=live">Original source</a>
 
@@ -3165,16 +2473,16 @@ Waymo · 2025-11-18 · target 2026-12-31 · target · **Pending** · [Permalink]
 
 </details>
 
-<a name="96f3b79e049480823a4e67c0b21bf0a5174f00ef9f5c232d57d164986508d4ad"></a>
+<a name="cb504fa4aff9f1a779f3253c23eed0a08a033f61bd6ab819cfc6b30590ebcfe8"></a>
 
 #### Waymo intends to offer fully driverless rides in London in 2026&#46;
 
-Waymo · 2025-10-15 · target 2026-12-31 · target · **Pending** · [Permalink](#96f3b79e049480823a4e67c0b21bf0a5174f00ef9f5c232d57d164986508d4ad)
+Waymo · 2025-10-15 · target 2026-12-31 · target · **Pending** · [Permalink](#cb504fa4aff9f1a779f3253c23eed0a08a033f61bd6ab819cfc6b30590ebcfe8)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> where we intend to offer rides – with no human behind the wheel – in 2026&#46;
+> We’re bringing our fully autonomous ride&#45;hailing service across the pond, where we intend to offer rides – with no human behind the wheel – in 2026&#46;
 
 <a href="https://waymo.com/blog/2025/10/hello-london-your-waymo-ride-is-arriving/">Original source</a>
 
@@ -3182,45 +2490,7 @@ Waymo · 2025-10-15 · target 2026-12-31 · target · **Pending** · [Permalink]
 
 </details>
 
-<a name="e806ad9cdb6bbf9f611119daed6875ee620ee6aaa7aa9de4b7ad6212a0a86d56"></a>
-
-#### YC runs winter, spring, summer and fall batches in calendar 2025&#46;
-
-Y Combinator · 2025-01-20 · target 2025-12-31 · target · **True** · [Permalink](#e806ad9cdb6bbf9f611119daed6875ee620ee6aaa7aa9de4b7ad6212a0a86d56)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Y Combinator is now running four batches per year&#58; Winter, Spring, Summer and Fall&#46;
-
-<a href="https://www.ycombinator.com/blog/announcing-yc-x25/">Original source</a>
-
-**Resolution rule:** Check official directory for listed W25, X25, S25 and F25 cohorts&#46;
-
-<a href="https://www.ycombinator.com/companies">Evidence</a> · YC's directory lists companies across the four 2025 batches&#46; — Initial ledger editor
-
-</details>
-
-### 2024 (33)
-
-<a name="3644539404dabd50aa73487300fdacb4c7a64fce8a6bd1769dc9b674e267dfa2"></a>
-
-#### Anthropic targets a Claude 3&#46;5 Haiku release in October 2024&#46;
-
-Anthropic · 2024-10-22 · target 2024-10-31 · target · **False** · [Permalink](#3644539404dabd50aa73487300fdacb4c7a64fce8a6bd1769dc9b674e267dfa2)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> The new Claude 3&#46;5 Haiku will be released later this month&#46;
-
-<a href="https://www.anthropic.com/news/3-5-models-and-computer-use">Original source</a>
-
-**Resolution rule:** Use first public commercial availability, not private tests&#46;
-
-<a href="https://aws.amazon.com/about-aws/whats-new/2024/11/anthropics-claude-3-5-haiku-model-amazon-bedrock/">Evidence</a> · First documented commercial availability was November 4, four days after the October cutoff&#46; — Initial ledger editor
-
-</details>
+### 2024 (31)
 
 <a name="0c9c5b8dc272625d3ad1bdcedeaea642ada90dbd4f2a7ae99498e940e41a498a"></a>
 
@@ -3237,7 +2507,7 @@ Apple · 2024-06-10 · target 2024-06-28 · target · **True** · [Permalink](#0
 
 **Resolution rule:** Read Apple's announcement after the product actually arrives in the four markets&#46;
 
-<a href="https://www.apple.com/newsroom/2024/06/apple-vision-pro-arrives-in-china-mainland-hong-kong-japan-and-singapore/">Evidence</a> · The subsequent newsroom story shows retail customers at launch in those markets&#46; — Initial ledger editor
+<a href="https://www.apple.com/newsroom/2024/06/apple-vision-pro-arrives-in-china-mainland-hong-kong-japan-and-singapore/">Evidence</a> · The subsequent newsroom story shows retail customers at launch in those markets&#46; — Initial ledger editor (true)
 
 </details>
 
@@ -3256,26 +2526,26 @@ Bryan Kim and Justine Moore · 2024-11-15 · target 2025-12-31 · forecast · **
 
 **Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
 
-<a href="https://blog.google/innovation-and-ai/products/google-flow-veo-ai-filmmaking-tool/">Evidence</a> · Google shipped Flow with a filmmaking&#45;specific workflow, concrete evidence of use&#45;case specialization&#46; — agent
+<a href="https://blog.google/innovation-and-ai/products/google-flow-veo-ai-filmmaking-tool/">Evidence</a> · Google shipped Flow with a filmmaking&#45;specific workflow, concrete evidence of use&#45;case specialization&#46; — agent (true)
 
 </details>
 
-<a name="ccb1f854332372bb04acf7fdd858fa3aba359a88f4db44d1d08252347e068560"></a>
+<a name="3e82dd09b2f7a9297a15595e91f37b5c8f54301fc3c60784bc31d030582a0124"></a>
 
 #### U&#46;S&#46; crude oil production averages over 13&#46;4 million barrels a day in 2025&#46;
 
-EIA · 2024-01-09 · target 2025-12-31 · projection · **True** · [Permalink](#ccb1f854332372bb04acf7fdd858fa3aba359a88f4db44d1d08252347e068560)
+EIA · 2024-01-09 · target 2025-12-31 · projection · **True** · [Permalink](#3e82dd09b2f7a9297a15595e91f37b5c8f54301fc3c60784bc31d030582a0124)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> over 13&#46;4 million barrels per day in 2025
+> Despite slower growth, our forecast shows U&#46;S&#46; crude oil production will establish new records of 13&#46;2 million barrels per day in 2024 and over 13&#46;4 million barrels per day in 2025&#46;
 
 <a href="https://www.eia.gov/pressroom/releases/press549.php">Original source</a>
 
 **Resolution rule:** Check annual average U&#46;S&#46; crude production in the next EIA historical release&#46;
 
-<a href="https://www.eia.gov/TodayinEnergy/detail.php?id=67045">Evidence</a> · EIA reports 13&#46;6 million barrels per day in 2025&#46; — Initial ledger editor
+<a href="https://www.eia.gov/TodayinEnergy/detail.php?id=67045">Evidence</a> · EIA reports 13&#46;6 million barrels per day in 2025&#46; — Initial ledger editor (true)
 
 </details>
 
@@ -3296,41 +2566,41 @@ Epoch AI · 2024-08-20 · target 2030-12-31 · projection · **Pending** · [Per
 
 </details>
 
-<a name="2a3927a964dd2aed25c0cab1e110fa5e68f3ca6f0899eda378276cfef5bd1748"></a>
+<a name="e7d7e52db6664b0c8139943e6a8f2bd9ecb81b990e3c6a10aae7aa77640c420e"></a>
 
 #### ESA targets a Hera launch on October 7, 2024 aboard Falcon 9&#46;
 
-ESA · 2024-10-04 · target 2024-10-07 · target · **True** · [Permalink](#2a3927a964dd2aed25c0cab1e110fa5e68f3ca6f0899eda378276cfef5bd1748)
+ESA · 2024-10-04 · target 2024-10-07 · target · **True** · [Permalink](#e7d7e52db6664b0c8139943e6a8f2bd9ecb81b990e3c6a10aae7aa77640c420e)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> Hera is scheduled for launch on a SpaceX Falcon 9 rocket from Cape Canaveral Space Force Station in Florida, USA
+> Hera is scheduled for launch on a SpaceX Falcon 9 rocket from Cape Canaveral Space Force Station in Florida, USA, today, Monday 7 October, at 16&#58;52 CEST / 15&#58;52 BST&#46;
 
 <a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-launch-how-to-watch">Original source</a>
 
 **Resolution rule:** Use the target date stated in the surrounding launch schedule and check actual liftoff&#46;
 
-<a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/esa-s-hera-targets-early-arrival-at-didymos-asteroids">Evidence</a> · ESA's retrospective reports Hera launched October 7, 2024&#46; — Ledger editor
+<a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/esa-s-hera-targets-early-arrival-at-didymos-asteroids">Evidence</a> · ESA's retrospective reports Hera launched October 7, 2024&#46; — Ledger editor (true)
 
 </details>
 
-<a name="910946addae19d45584cb1fec61c9684925200b9d50d5c62009d4abb2f4710e4"></a>
+<a name="66f750b4e242270e0b7dc8d703018329119b3b15f0df428bd9e2fbded7b15e4e"></a>
 
 #### ESA targets a Hera flyby of Mars and observations of Deimos in March 2025&#46;
 
-ESA · 2024-10-04 · target 2025-03-31 · target · **True** · [Permalink](#910946addae19d45584cb1fec61c9684925200b9d50d5c62009d4abb2f4710e4)
+ESA · 2024-10-04 · target 2025-03-31 · target · **True** · [Permalink](#66f750b4e242270e0b7dc8d703018329119b3b15f0df428bd9e2fbded7b15e4e)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> a Mars flyby that offers a rare and exciting view of Mars’s moon Deimos in March 2025&#46;
+> An initial deep space manoeuvre in November 2024 will be followed by a Mars flyby that offers a rare and exciting view of Mars’s moon Deimos in March 2025&#46;
 
 <a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-launch-how-to-watch">Original source</a>
 
 **Resolution rule:** Check mission reporting for execution during March and actual images of Deimos&#46;
 
-<a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-spies-mars-s-deimos-moon%20">Evidence</a> · ESA published Hera's Deimos observations following its March flyby&#46; — Ledger editor
+<a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-spies-mars-s-deimos-moon%20">Evidence</a> · ESA published Hera's Deimos observations following its March flyby&#46; — Ledger editor (true)
 
 </details>
 
@@ -3351,16 +2621,16 @@ ESA · 2024-07-16 · target 2029-04-13 · target · **Pending** · [Permalink](#
 
 </details>
 
-<a name="7dc5444778560f924eb035813a09eb3e0c5d34ef6512cb944c056c6b807497e6"></a>
+<a name="0f83cda459f24992a0290c5bb829de5c061c1cb6b4716af49f60524083b6c107"></a>
 
 #### ESA expects NASA's OSIRIS&#45;APEX to arrive at Apophis roughly a month after April 13, 2029&#46;
 
-ESA · 2024-07-16 · target 2029-05-31 · target · **Pending** · [Permalink](#7dc5444778560f924eb035813a09eb3e0c5d34ef6512cb944c056c6b807497e6)
+ESA · 2024-07-16 · target 2029-05-31 · target · **Pending** · [Permalink](#0f83cda459f24992a0290c5bb829de5c061c1cb6b4716af49f60524083b6c107)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> the renamed OSIRIS&#45;APEX spacecraft will arrive at Apophis roughly one month after the asteroid’s Earth flyby&#46;
+> Due to the limits of orbital mechanics, the renamed OSIRIS&#45;APEX spacecraft will arrive at Apophis roughly one month after the asteroid’s Earth flyby&#46;
 
 <a href="https://www.esa.int/Space_Safety/Planetary_Defence/Ramses_ESA_s_mission_to_asteroid_Apophis">Original source</a>
 
@@ -3400,20 +2670,20 @@ Google · 2024-12-12 · target 2025-12-31 · target · **True** · [Permalink](#
 
 **Resolution rule:** Confirm Samsung's retail launch of the headset, not an early developer preview&#46;
 
-<a href="https://news.samsung.com/global/introducing-galaxy-xr-opening-new-worlds">Evidence</a> · Samsung announced Galaxy XR availability in the US and Korea in October 2025&#46; — Ledger editor
+<a href="https://news.samsung.com/global/introducing-galaxy-xr-opening-new-worlds">Evidence</a> · Samsung announced Galaxy XR availability in the US and Korea in October 2025&#46; — Ledger editor (true)
 
 </details>
 
-<a name="6c0f9268db340803308a673e7225486f41df45da71da4921c331ee3d8285f1d1"></a>
+<a name="82917ae01638931c5cce294ccb4d8f6926eebc59f3c24ac8bbc0692948e2cfc7"></a>
 
 #### The Google–Kairos agreement targets bringing a first SMR online by 2030&#46;
 
-Google · 2024-10-14 · target 2030-12-31 · target · **Pending** · [Permalink](#6c0f9268db340803308a673e7225486f41df45da71da4921c331ee3d8285f1d1)
+Google · 2024-10-14 · target 2030-12-31 · target · **Pending** · [Permalink](#82917ae01638931c5cce294ccb4d8f6926eebc59f3c24ac8bbc0692948e2cfc7)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> The initial phase of work is intended to bring Kairos Power’s first SMR online quickly and safely by 2030
+> The initial phase of work is intended to bring Kairos Power’s first SMR online quickly and safely by 2030, followed by additional reactor deployments through 2035&#46;
 
 <a href="https://blog.google/company-news/outreach-and-initiatives/sustainability/google-kairos-power-nuclear-energy-agreement/">Original source</a>
 
@@ -3421,16 +2691,16 @@ Google · 2024-10-14 · target 2030-12-31 · target · **Pending** · [Permalink
 
 </details>
 
-<a name="a608ff43370c53036431128647d658fb5c9ebd368ee1d58dc64ca4262e511279"></a>
+<a name="250afe6539f25c150399f83cd64493a6ffe6b9263751d4eaf165d898a7f45ffd"></a>
 
 #### The Google–Kairos agreement targets additional reactor deployments by 2035&#46;
 
-Google · 2024-10-14 · target 2035-12-31 · target · **Pending** · [Permalink](#a608ff43370c53036431128647d658fb5c9ebd368ee1d58dc64ca4262e511279)
+Google · 2024-10-14 · target 2035-12-31 · target · **Pending** · [Permalink](#250afe6539f25c150399f83cd64493a6ffe6b9263751d4eaf165d898a7f45ffd)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> followed by additional reactor deployments through 2035&#46;
+> The initial phase of work is intended to bring Kairos Power’s first SMR online quickly and safely by 2030, followed by additional reactor deployments through 2035&#46;
 
 <a href="https://blog.google/company-news/outreach-and-initiatives/sustainability/google-kairos-power-nuclear-energy-agreement/">Original source</a>
 
@@ -3470,24 +2740,7 @@ IEA · 2024-04-23 · target 2024-12-31 · projection · **True** · [Permalink](
 
 **Resolution rule:** Use next IEA annual outlook; accept rounded volume within 1 million, compare share to 20%&#46;
 
-<a href="https://www.iea.org/reports/global-ev-outlook-2025/trends-in-electric-car-markets-2">Evidence</a> · Sales topped 17 million and share topped 20%&#46; — Initial ledger editor
-
-</details>
-
-<a name="b8c0cd8f57d710c551c83394567224d8c610fa642f3a728e18f117d713ea8bdc"></a>
-
-#### The July 2024 working baseline places ITER's Start of Research Operation in 2034&#46;
-
-ITER Organization · 2024-07-03 · target 2034-12-31 · target · **Pending** · [Permalink](#b8c0cd8f57d710c551c83394567224d8c610fa642f3a728e18f117d713ea8bdc)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> The new baseline envisions the Start of Research Operation &#40;SRO&#41; in 2034
-
-<a href="https://www.iter.org/sites/default/files/media/2024-07/baseline_press_conference_summary_july-2024_b.pdf">Original source</a>
-
-**Resolution rule:** Use the ITER Council or mission milestone record for actual SRO, not the prior baseline's First Plasma milestone&#46;
+<a href="https://www.iea.org/reports/global-ev-outlook-2025/trends-in-electric-car-markets-2">Evidence</a> · Sales topped 17 million and share topped 20%&#46; — Initial ledger editor (true)
 
 </details>
 
@@ -3525,6 +2778,23 @@ ITER Organization · 2024-07-03 · target 2039-12-31 · target · **Pending** ·
 
 </details>
 
+<a name="6419ccedba83047f734c8483d9a3b874ff3430d34d2e43c70b626a04a55f8cc3"></a>
+
+#### The July 2024 working baseline places ITER's Start of Research Operation in 2034&#46;
+
+ITER Organization · 2024-07-03 · target 2034-12-31 · target · **Pending** · [Permalink](#6419ccedba83047f734c8483d9a3b874ff3430d34d2e43c70b626a04a55f8cc3)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> The new baseline envisions the Start of Research Operation &#40;SRO&#41; in 2034, featuring a more complete machine, to be followed by 27 months of substantive research&#46;
+
+<a href="https://www.iter.org/sites/default/files/media/2024-07/baseline_press_conference_summary_july-2024_b.pdf">Original source</a>
+
+**Resolution rule:** Use the ITER Council or mission milestone record for actual SRO, not the prior baseline's First Plasma milestone&#46;
+
+</details>
+
 <a name="df944f5936cf7e6720cf8466518ea281a891cb57080446e615363c250aade3d7"></a>
 
 #### Healthcare providers begin deploying specialist AI to take on staffing&#45;intensive workflows during 2025&#46;
@@ -3540,7 +2810,7 @@ Julie Yoo · 2024-11-15 · target 2025-12-31 · forecast · **Partial** · [Perm
 
 **Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
 
-<a href="https://www.northwell.edu/news/the-latest/ambient-ai-tech-abridge-to-ease-clinician-note-taking">Evidence</a> · Northwell selected and began rolling out specialist AI for documentation; this does not establish broader staffing substitution&#46; — agent
+<a href="https://www.northwell.edu/news/the-latest/ambient-ai-tech-abridge-to-ease-clinician-note-taking">Evidence</a> · Northwell selected and began rolling out specialist AI for documentation; this does not establish broader staffing substitution&#46; — agent (partial)
 
 </details>
 
@@ -3559,7 +2829,7 @@ Justine Moore and Olivia Moore · 2024-11-15 · target 2025-12-31 · forecast ·
 
 **Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
 
-<a href="https://openai.com/index/memory-and-new-controls-for-chatgpt/">Evidence</a> · ChatGPT expanded access to memory that uses past chats; feature availability does not measure actual use for personal decisions&#46; — agent
+<a href="https://openai.com/index/memory-and-new-controls-for-chatgpt/">Evidence</a> · ChatGPT expanded access to memory that uses past chats; feature availability does not measure actual use for personal decisions&#46; — agent (partial)
 
 </details>
 
@@ -3580,16 +2850,16 @@ Lawrence Berkeley National Laboratory · 2024-12-20 · target 2028-12-31 · proj
 
 </details>
 
-<a name="96bef55da3f17ef923b5d5ee589c401641f6331a6bde81bd06a78f0a5fc779e8"></a>
+<a name="8bea083bfe42a8c82dcd93a0f10f44410e5a7070029d3a71788e20e0c083ea1a"></a>
 
 #### U&#46;S&#46; data centers consume 325–580 TWh in 2028&#46;
 
-Lawrence Berkeley National Laboratory · 2024-12-20 · target 2028-12-31 · projection · **Pending** · [Permalink](#96bef55da3f17ef923b5d5ee589c401641f6331a6bde81bd06a78f0a5fc779e8)
+Lawrence Berkeley National Laboratory · 2024-12-20 · target 2028-12-31 · projection · **Pending** · [Permalink](#8bea083bfe42a8c82dcd93a0f10f44410e5a7070029d3a71788e20e0c083ea1a)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> estimates an increase between 325 to 580 TWh by 2028&#46;
+> The report indicates that total data center electricity usage climbed from 58 TWh in 2014 to 176 TWh in 2023 and estimates an increase between 325 to 580 TWh by 2028&#46;
 
 <a href="https://www.energy.gov/articles/doe-releases-new-report-evaluating-increase-electricity-demand-data-centers">Original source</a>
 
@@ -3614,22 +2884,22 @@ Marc Andrusko · 2024-11-15 · target 2025-12-31 · forecast · **Pending** · [
 
 </details>
 
-<a name="0839f3bd5f905b95e9fb5567c7499c0db034a62501023d186f43a6d9e2df8489"></a>
+<a name="59ee062f486a0b352eeb6fc8d5e98cd185096210b9d263aa717f278d240dd3be"></a>
 
 #### Meta will soon publicly demonstrate its first holographic AR glasses prototype&#46;
 
-Mark Zuckerberg · 2024-09-18 · target 2024-12-31 · target · **True** · [Permalink](#0839f3bd5f905b95e9fb5567c7499c0db034a62501023d186f43a6d9e2df8489)
+Mark Zuckerberg · 2024-09-18 · target 2024-12-31 · target · **True** · [Permalink](#59ee062f486a0b352eeb6fc8d5e98cd185096210b9d263aa717f278d240dd3be)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> we're pretty close to being able to show off the first prototype that we have of that
+> We've been working on that for a while, and we're pretty close to being able to show off the first prototype that we have of that, and I'm really excited about that&#46;
 
 <a href="https://www.acquired.fm/episodes/the-mark-zuckerberg-interview">Original source</a>
 
 **Resolution rule:** Year&#45;end is an editorial review date for 'pretty close'; count a public prototype demo, not a commercial release&#46;
 
-<a href="https://www.theverge.com/2024/9/25/24254284/here-is-orion-metas-first-ar-glasses-prototype">Evidence</a> · Meta publicly revealed the Orion AR glasses prototype on September 25, 2024&#46; — Ledger editor
+<a href="https://www.theverge.com/2024/9/25/24254284/here-is-orion-metas-first-ar-glasses-prototype">Evidence</a> · Meta publicly revealed the Orion AR glasses prototype on September 25, 2024&#46; — Ledger editor (true)
 
 </details>
 
@@ -3648,7 +2918,7 @@ Meta · 2024-04-18 · target 2024-10-18 · target · **True** · [Permalink](#25
 
 **Resolution rule:** Use six months from publication; confirm an additional release size and longer supported context&#46;
 
-<a href="https://ai.meta.com/blog/meta-llama-3-1/">Evidence</a> · July 23's Llama 3&#46;1 release introduced a 405B model and 128K&#45;token context&#46; — Initial ledger editor
+<a href="https://ai.meta.com/blog/meta-llama-3-1/">Evidence</a> · July 23's Llama 3&#46;1 release introduced a 405B model and 128K&#45;token context&#46; — Initial ledger editor (true)
 
 </details>
 
@@ -3667,7 +2937,7 @@ NASA · 2024-12-10 · target 2025-03-31 · target · **True** · [Permalink](#e0
 
 **Resolution rule:** Use end of Q1 2025 as an editorial deadline for the scheduled mission&#46; Check NASA’s landing report and payload count&#46;
 
-<a href="https://www.nasa.gov/news-release/nasa-science-continues-after-fireflys-first-moon-mission-concludes/">Evidence</a> · NASA confirmed Blue Ghost landed on March 2 and all ten instruments activated on the lunar surface&#46; — Ledger editor
+<a href="https://www.nasa.gov/news-release/nasa-science-continues-after-fireflys-first-moon-mission-concludes/">Evidence</a> · NASA confirmed Blue Ghost landed on March 2 and all ten instruments activated on the lunar surface&#46; — Ledger editor (true)
 
 </details>
 
@@ -3686,7 +2956,7 @@ NASA · 2024-12-05 · target 2026-04-30 · target · **True** · [Permalink](#93
 
 **Resolution rule:** Use the NASA launch date for the crewed Artemis II flight&#46;
 
-<a href="https://www.nasa.gov/news-release/liftoff-nasa-launches-astronauts-on-historic-artemis-moon-mission/">Evidence</a> · NASA reports the crewed flight launched April 1, 2026&#46; — Ledger editor
+<a href="https://www.nasa.gov/news-release/liftoff-nasa-launches-astronauts-on-historic-artemis-moon-mission/">Evidence</a> · NASA reports the crewed flight launched April 1, 2026&#46; — Ledger editor (true)
 
 </details>
 
@@ -3724,16 +2994,16 @@ NASA · 2024-04-16 · target 2028-07-31 · target · **Pending** · [Permalink](
 
 </details>
 
-<a name="d9314e188fcf936329a2c8c144c50c4f7f228cd9495c660e19e38cd8a65c30e6"></a>
+<a name="49c8b9709c5c8df6c2e551211b71b41986f1bbacb2ce106f091fce19aa3cae69"></a>
 
 #### NASA targets Dragonfly arrival at Titan in 2034&#46;
 
-NASA · 2024-04-16 · target 2034-12-31 · target · **Pending** · [Permalink](#d9314e188fcf936329a2c8c144c50c4f7f228cd9495c660e19e38cd8a65c30e6)
+NASA · 2024-04-16 · target 2034-12-31 · target · **Pending** · [Permalink](#49c8b9709c5c8df6c2e551211b71b41986f1bbacb2ce106f091fce19aa3cae69)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> The rotorcraft, targeted to arrive at Titan in 2034
+> The rotorcraft, targeted to arrive at Titan in 2034, will fly to dozens of promising locations on the moon, looking for prebiotic chemical processes common on both Titan and the early Earth before life developed&#46;
 
 <a href="https://science.nasa.gov/missions/dragonfly/nasas-dragonfly-rotorcraft-mission-to-saturns-moon-titan-confirmed/">Original source</a>
 
@@ -3756,26 +3026,7 @@ Peter Bowman&#45;Davis · 2024-11-15 · target 2025-12-31 · forecast · **Parti
 
 **Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
 
-<a href="https://starlink.com/public-files/starlinkProgressReport_2025.pdf">Evidence</a> · The report documents operational laser links at scale; it does not establish the broader causal claim or year&#45;over&#45;year industry improvement&#46; — agent
-
-</details>
-
-<a name="855df2a9852ab15b50a4c1d5a3bd93ee218073c3011eee3ec3f83c458653df1f"></a>
-
-#### OpenAI releases a new model in 2024, without committing to a name&#46;
-
-Sam Altman · 2024-03-18 · target 2024-12-31 · target · **True** · [Permalink](#855df2a9852ab15b50a4c1d5a3bd93ee218073c3011eee3ec3f83c458653df1f)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> We will release an amazing new model this year&#46; I don’t know what we’ll call it&#46;
-
-<a href="https://lexfridman.com/sam-altman-2-transcript/">Original source</a>
-
-**Resolution rule:** Check public release of a new OpenAI model before year&#45;end&#46; 'Amazing' is subjective and not part of the verified milestone&#46;
-
-<a href="https://openai.com/index/hello-gpt-4o/">Evidence</a> · OpenAI publicly announced and began rolling out its new GPT&#45;4o model in May 2024; the verdict does not assess how impressive it was&#46; — Ledger editor
+<a href="https://starlink.com/public-files/starlinkProgressReport_2025.pdf">Evidence</a> · The report documents operational laser links at scale; it does not establish the broader causal claim or year&#45;over&#45;year industry improvement&#46; — agent (partial)
 
 </details>
 
@@ -3794,87 +3045,11 @@ Waymo and Uber · 2024-09-13 · target 2025-03-31 · target · **Partial** · [P
 
 **Resolution rule:** Interpret early 2025 as Q1; check publicly announced service availability in each city&#46;
 
-<a href="https://www.uber.com/us/en/newsroom/waymo-on-uber-atl/">Evidence</a> · Austin started March 4, but Uber's Atlanta launch was June 24, after the cutoff&#46; — Initial ledger editor
+<a href="https://www.uber.com/us/en/newsroom/waymo-on-uber-atl/">Evidence</a> · Austin started March 4, but Uber's Atlanta launch was June 24, after the cutoff&#46; — Initial ledger editor (partial)
 
 </details>
 
-### 2023 (14)
-
-<a name="6f7b1b6eb3edc057e97885b0c2f7d7729e6ad007f56a74c627c3cc527f9071a4"></a>
-
-#### Neo targets 20 teams for its 2023 accelerator cohort&#46;
-
-Ali Partovi and Emily Cohen · 2023-01-31 · target 2023-12-31 · target · **Unresolvable** · [Permalink](#6f7b1b6eb3edc057e97885b0c2f7d7729e6ad007f56a74c627c3cc527f9071a4)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> We will welcome 20 teams with at least 1 strong technical founder
-
-<a href="https://neo.substack.com/p/neo-accelerator-2023-apply-now">Original source</a>
-
-**Resolution rule:** Count distinct admitted teams in the cohort announcement; the verdict concerns cohort size, not subjective founder strength&#46;
-
-<a href="https://startupintros.com/news/2023-06-01-neo-accelerator-2023">Evidence</a> · The public batch listing puts the cohort at approximately 20; it does not provide a complete roster or confirm the founder criterion&#46; — Ledger editor
-
-</details>
-
-<a name="aad36512486deda7daaf7fd13f95e94e1b12e8df772b1d821b1b026502095c69"></a>
-
-#### Financial institutions' AI adoption in 2024 concentrates on engineering, procurement, legal, compliance and risk workflows&#46;
-
-Andreessen Horowitz section contributor · 2023-11-29 · target 2024-12-31 · forecast · **Partial** · [Permalink](#aad36512486deda7daaf7fd13f95e94e1b12e8df772b1d821b1b026502095c69)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> While the opportunity set spans both revenue generating and middle&#45; to back&#45;office functions, adoption in 2024 will be focused on use cases throughout engineering, procurement, legal, compliance, and risk management&#46;
-
-<a href="https://a16z.com/big-ideas-in-tech-2024/">Original source</a>
-
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
-
-<a href="https://www.cnbc.com/2024/08/09/jpmorgan-chase-ai-artificial-intelligence-assistant-chatgpt-openai.html">Evidence</a> · JPMorgan rolled out an internal assistant, but the report does not establish the industry&#45;wide distribution across functions&#46; — agent
-
-</details>
-
-<a name="eb43b1f8fcc6825fe87c36d12a7dd64c279c2f2722ce4bbb09af79cd3855e022"></a>
-
-#### Anime's audience or market expands further during 2024&#46;
-
-Andreessen Horowitz section contributor · 2023-11-29 · target 2024-12-31 · forecast · **True** · [Permalink](#eb43b1f8fcc6825fe87c36d12a7dd64c279c2f2722ce4bbb09af79cd3855e022)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> In 2024, I expect anime’s momentum to continue&#46;
-
-<a href="https://a16z.com/big-ideas-in-tech-2024/">Original source</a>
-
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
-
-<a href="https://aja.gr.jp/info/2579">Evidence</a> · The industry association measured sustained global market growth to around 3&#46;84 trillion yen&#46; — agent
-
-</details>
-
-<a name="cd23bf027ab743e8f48143043061beca24d3768af041250ab29bb029db1c9bc9"></a>
-
-#### Business AI products move away from chat&#45;first interfaces during 2024&#46;
-
-Andreessen Horowitz section contributor · 2023-11-29 · target 2024-12-31 · forecast · **Partial** · [Permalink](#cd23bf027ab743e8f48143043061beca24d3768af041250ab29bb029db1c9bc9)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> In tandem, within B2B products I expect to see a shift away from the chat UX&#46;
-
-<a href="https://a16z.com/big-ideas-in-tech-2024/">Original source</a>
-
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
-
-<a href="https://techcommunity.microsoft.com/blog/excelblog/unlock-the-power-of-copilot-in-excel-now-generally-available/4242810">Evidence</a> · Excel embedded AI within the spreadsheet workflow, but still featured a conversational prompt interface&#46; — agent
-
-</details>
+### 2023 (9)
 
 <a name="af621bce36adc436798df78ea15b622cc6af54bcee3c7f80f6cbb86b80b3a6ae"></a>
 
@@ -3891,7 +3066,7 @@ Anish Acharya · 2023-11-29 · target 2024-12-31 · forecast · **Partial** · [
 
 **Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
 
-<a href="https://techcrunch.com/2024/09/24/openai-rolls-out-advanced-voice-mode-with-more-voices-and-a-new-look/">Evidence</a> · Advanced Voice shipped to paying users; rollout does not establish integration across consumer life&#46; — agent
+<a href="https://techcrunch.com/2024/09/24/openai-rolls-out-advanced-voice-mode-with-more-voices-and-a-new-look/">Evidence</a> · Advanced Voice shipped to paying users; rollout does not establish integration across consumer life&#46; — agent (partial)
 
 </details>
 
@@ -3910,7 +3085,7 @@ Apple · 2023-06-05 · target 2024-03-31 · target · **True** · [Permalink](#3
 
 **Resolution rule:** Use March 31 as the editorial interpretation of early 2024; confirm release, not announcement&#46;
 
-<a href="https://www.apple.com/newsroom/2024/02/apple-vision-pro-arrives-in-apple-store-locations-across-the-us/">Evidence</a> · Apple documents U&#46;S&#46; launch and in&#45;store sales on February 2&#46; — Initial ledger editor
+<a href="https://www.apple.com/newsroom/2024/02/apple-vision-pro-arrives-in-apple-store-locations-across-the-us/">Evidence</a> · Apple documents U&#46;S&#46; launch and in&#45;store sales on February 2&#46; — Initial ledger editor (true)
 
 </details>
 
@@ -3929,7 +3104,7 @@ European Space Agency · 2023-06-07 · target 2023-07-31 · target · **True** �
 
 **Resolution rule:** Use July 31 as the editorial review cutoff, not a stated upper bound; check actual vehicle, site and date&#46;
 
-<a href="https://www.esa.int/articles/about-us/directorates/science/euclid/esa-s-euclid-lifts-off-on-quest-to-unravel-the-cosmic-mystery-of-dark-matter-and-dark-energy">Evidence</a> · Lift&#45;off occurred at Cape Canaveral aboard Falcon 9 on July 1&#46; — Initial ledger editor
+<a href="https://www.esa.int/articles/about-us/directorates/science/euclid/esa-s-euclid-lifts-off-on-quest-to-unravel-the-cosmic-mystery-of-dark-matter-and-dark-energy">Evidence</a> · Lift&#45;off occurred at Cape Canaveral aboard Falcon 9 on July 1&#46; — Initial ledger editor (true)
 
 </details>
 
@@ -3967,25 +3142,6 @@ Helion Energy · 2023-05-10 · target 2029-12-31 · target · **Pending** · [Pe
 
 </details>
 
-<a name="9b92a1657e4022bd887d3d0abef1607ad5ee7d1b98e2dc9423e39acbe849b9c0"></a>
-
-#### Xbox Cloud Gaming comes to Meta Quest in December 2023&#46;
-
-Meta · 2023-09-27 · target 2023-12-31 · target · **True** · [Permalink](#9b92a1657e4022bd887d3d0abef1607ad5ee7d1b98e2dc9423e39acbe849b9c0)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> And with Xbox Cloud Gaming coming to Quest in December
-
-<a href="https://www.meta.com/blog/connect-2023-quest-3-ai-ray-ban-smart-glasses-metaverse/">Original source</a>
-
-**Resolution rule:** Check official dated store availability for the Quest app&#46;
-
-<a href="https://news.xbox.com/en-us/2023/12/13/play-xbox-game-pass-with-meta-quest-3-today/">Evidence</a> · Xbox announced immediate availability on supported Quest headsets December 13&#46; — Ledger editor
-
-</details>
-
 <a name="4b61be6c7930c4f962b6cd5e754acd91d7d24db987759d31472418d7b2c10667"></a>
 
 #### Microsoft 365 Copilot becomes generally available to enterprise customers on Nov&#46; 1, 2023&#46;
@@ -4001,7 +3157,7 @@ Microsoft · 2023-09-21 · target 2023-11-01 · target · **True** · [Permalink
 
 **Resolution rule:** Check the dated general&#45;availability release notice&#46;
 
-<a href="https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/microsoft-365-copilot-is-generally-available/3969331">Evidence</a> · Microsoft reported enterprise general availability on November 1&#46; — Initial ledger editor
+<a href="https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/microsoft-365-copilot-is-generally-available/3969331">Evidence</a> · Microsoft reported enterprise general availability on November 1&#46; — Initial ledger editor (true)
 
 </details>
 
@@ -4020,7 +3176,7 @@ NASA · 2023-12-08 · target 2024-04-08 · projection · **True** · [Permalink]
 
 **Resolution rule:** Check documented ground observations of the path of totality&#46;
 
-<a href="https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/">Evidence</a> · NASA records the April 8 total eclipse and path through the three countries&#46; — Initial ledger editor
+<a href="https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/">Evidence</a> · NASA records the April 8 total eclipse and path through the three countries&#46; — Initial ledger editor (true)
 
 </details>
 
@@ -4039,7 +3195,7 @@ Olivia Moore · 2023-11-29 · target 2024-12-31 · forecast · **True** · [Perm
 
 **Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
 
-<a href="https://blog.github.com/changelog/2024-02-27-copilot-enterprise-is-now-generally-available/">Evidence</a> · At least one concrete release&#58; Copilot Enterprise added organization&#45;specific developer workflows&#46; — agent
+<a href="https://blog.github.com/changelog/2024-02-27-copilot-enterprise-is-now-generally-available/">Evidence</a> · At least one concrete release&#58; Copilot Enterprise added organization&#45;specific developer workflows&#46; — agent (true)
 
 </details>
 
@@ -4058,11 +3214,11 @@ Troy Kirwin · 2023-11-29 · target 2024-12-31 · forecast · **True** · [Perma
 
 **Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
 
-<a href="https://www.theverge.com/24216748/replika-ceo-eugenia-kuyda-ai-companion-chatbots-dating-friendship-decoder-podcast-interview">Evidence</a> · Replika offered a 3D avatar with spoken interaction by August 2024, although users still mostly used text&#46; — agent
+<a href="https://www.theverge.com/24216748/replika-ceo-eugenia-kuyda-ai-companion-chatbots-dating-friendship-decoder-podcast-interview">Evidence</a> · Replika offered a 3D avatar with spoken interaction by August 2024, although users still mostly used text&#46; — agent (true)
 
 </details>
 
-### 2022 (5)
+### 2022 (4)
 
 <a name="72df2427768374727b47580a6d24e5d84511d3351ea8e52512245537a7ca0128"></a>
 
@@ -4074,23 +3230,6 @@ Alex Immerman and Justin Kahl · 2022-12-15 · target 2023-12-31 · forecast · 
 <summary>Exact quote, resolution rule and evidence</summary>
 
 > In 2023, we expect more digitally native lenders to pursue bank charters&#46;
-
-<a href="https://a16z.com/big-ideas-in-tech-for-2023-an-a16z-omnibus/">Original source</a>
-
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
-
-</details>
-
-<a name="f8507c2fff8148d77c73778411000dcbddaf2d52793b6215ca6e70597b56f1f4"></a>
-
-#### The US space industrial base grows in 2023 and produces new companies serving US government needs&#46;
-
-Andreessen Horowitz section contributor · 2022-12-15 · target 2023-12-31 · forecast · **Pending** · [Permalink](#f8507c2fff8148d77c73778411000dcbddaf2d52793b6215ca6e70597b56f1f4)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> In 2023, the Space Industrial Base will continue to grow in size, birthing critical companies serving our nation’s interests&#46;
 
 <a href="https://a16z.com/big-ideas-in-tech-for-2023-an-a16z-omnibus/">Original source</a>
 
@@ -4113,7 +3252,7 @@ Connie Chan · 2022-12-15 · target 2023-12-31 · forecast · **True** · [Perma
 
 **Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
 
-<a href="https://newsroom.tiktok.com/introducing-tiktok-shop?lang=en">Evidence</a> · TikTok Shop launched in the US in 2023 with shoppable videos and integrated checkout&#46; — agent
+<a href="https://newsroom.tiktok.com/introducing-tiktok-shop?lang=en">Evidence</a> · TikTok Shop launched in the US in 2023 with shoppable videos and integrated checkout&#46; — agent (true)
 
 </details>
 
@@ -4151,43 +3290,24 @@ Olivia Moore · 2022-12-15 · target 2023-12-31 · forecast · **Pending** · [P
 
 </details>
 
-### 2021 (2)
+### 2021 (1)
 
-<a name="9c6520d609d59840512e4689d13cb28672f79174a22344782d39bb0b42a0de79"></a>
+<a name="414313eaba651376082d8b91467c4458e2fd96d3a2d3e8c977f2beb2bcc11b41"></a>
 
 #### Webb launches December 25, 2021&#46;
 
-NASA · 2021-12-22 · target 2021-12-25 · target · **True** · [Permalink](#9c6520d609d59840512e4689d13cb28672f79174a22344782d39bb0b42a0de79)
+NASA · 2021-12-22 · target 2021-12-25 · target · **True** · [Permalink](#414313eaba651376082d8b91467c4458e2fd96d3a2d3e8c977f2beb2bcc11b41)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> The observatory is scheduled to launch Dec&#46; 25
+> The observatory is scheduled to launch Dec&#46; 25 and will study every phase of cosmic history—from within our solar system to the most distant observable galaxies in the early universe&#46;
 
 <a href="https://science.nasa.gov/blogs/webb/2021/12/22/nasa-partners-confirm-webb-launch-on-dec-25/">Original source</a>
 
 **Resolution rule:** Check NASA's recorded launch date, not deployment or first images&#46;
 
-<a href="https://science.nasa.gov/mission/webb/launch/">Evidence</a> · NASA records launch on December 25 aboard Ariane 5&#46; — Ledger editor
-
-</details>
-
-<a name="6e47fb39c139bf80843010c43101c98d46cadb42ba52eab9a3644138e96379bc"></a>
-
-#### Sweetgreen runs about 160 US restaurants at the end of 2021&#46;
-
-Patrick O'Shaughnessy &#40;episode summary&#41; · 2021-03-11 · target 2021-12-31 · forecast · **Partial** · [Permalink](#6e47fb39c139bf80843010c43101c98d46cadb42ba52eab9a3644138e96379bc)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> Today, Sweetgreen operates in 11 markets and will have about 160 restaurants across the US by the end of 2021&#46;
-
-<a href="https://www.joincolossus.com/episodes/94245865/neman-building-the-modern-restaurant">Original source</a>
-
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
-
-<a href="https://www.sec.gov/Archives/edgar/data/1477815/000162828022005116/sweetgreeninc10k.htm">Evidence</a> · The closest audited year&#45;end count was 150 on December 26, ten fewer than forecast; the source did not specify a tolerance for about&#46; — agent
+<a href="https://science.nasa.gov/mission/webb/launch/">Evidence</a> · NASA records launch on December 25 aboard Ariane 5&#46; — Ledger editor (true)
 
 </details>
 
@@ -4227,16 +3347,16 @@ Google · 2020-09-14 · target 2030-12-31 · target · **Pending** · [Permalink
 
 </details>
 
-<a name="ca3860f9db4ab50e0beaf17e5bd79e1345e06c36593670c19bc1c286c323c42d"></a>
+<a name="0491d1561abf0e60518c6e9abc3d4cbc0b3481b50d4ca43855c6a51411b1c61d"></a>
 
 #### Microsoft targets companywide carbon negativity by 2030&#46;
 
-Microsoft · 2020-01-16 · target 2030-12-31 · target · **Pending** · [Permalink](#ca3860f9db4ab50e0beaf17e5bd79e1345e06c36593670c19bc1c286c323c42d)
+Microsoft · 2020-01-16 · target 2030-12-31 · target · **Pending** · [Permalink](#0491d1561abf0e60518c6e9abc3d4cbc0b3481b50d4ca43855c6a51411b1c61d)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> By 2030 Microsoft will be carbon negative
+> By 2030 Microsoft will be carbon negative, and by 2050 Microsoft will remove from the environment all the carbon the company has emitted either directly or by electrical consumption since it was founded in 1975&#46;
 
 <a href="https://blogs.microsoft.com/blog/2020/01/16/microsoft-will-be-carbon-negative-by-2030/">Original source</a>
 
@@ -4244,16 +3364,16 @@ Microsoft · 2020-01-16 · target 2030-12-31 · target · **Pending** · [Permal
 
 </details>
 
-<a name="dbed5d638b0d91937431eb068f3e64392a08b42aa148fa2ac4204c38c3db7ad4"></a>
+<a name="40b9ed9443bf35145ffd0b321a3e59b78994d0d63104d20e0bf6ff53f266cade"></a>
 
 #### Microsoft targets removal by 2050 of cumulative direct and electricity emissions since 1975&#46;
 
-Microsoft · 2020-01-16 · target 2050-12-31 · target · **Pending** · [Permalink](#dbed5d638b0d91937431eb068f3e64392a08b42aa148fa2ac4204c38c3db7ad4)
+Microsoft · 2020-01-16 · target 2050-12-31 · target · **Pending** · [Permalink](#40b9ed9443bf35145ffd0b321a3e59b78994d0d63104d20e0bf6ff53f266cade)
 
 <details>
 <summary>Exact quote, resolution rule and evidence</summary>
 
-> by 2050 Microsoft will remove from the environment all the carbon the company has emitted either directly or by electrical consumption since it was founded in 1975&#46;
+> By 2030 Microsoft will be carbon negative, and by 2050 Microsoft will remove from the environment all the carbon the company has emitted either directly or by electrical consumption since it was founded in 1975&#46;
 
 <a href="https://blogs.microsoft.com/blog/2020/01/16/microsoft-will-be-carbon-negative-by-2030/">Original source</a>
 
@@ -4278,27 +3398,6 @@ Ford Motor Company · 2016-10-27 · target 2021-12-31 · target · **False** · 
 
 **Resolution rule:** Check whether Ford put a high&#45;volume Level 4 vehicle into commercial operation by the cutoff, not pilots or competitors&#46;
 
-<a href="https://www.reuters.com/business/autos-transportation/ford-reports-net-loss-decision-shift-spending-argo-ai-2022-10-26/">Evidence</a> · The commercial deadline passed without the planned rollout; Ford then wound down Argo AI in 2022&#46; — Initial ledger editor
-
-</details>
-
-### 2011 (1)
-
-<a name="38d6904e5f31a9366b52c9657d1c5ca3ab0d9a8c781a3ec9d12b8a73969df69e"></a>
-
-#### 3D printing goes mainstream in 2011; Fred Wilson endorses JWT's forecast while disclosing an investment in Shapeways&#46;
-
-Fred Wilson · 2011-01-02 · target 2011-12-31 · forecast · **Partial** · [Permalink](#38d6904e5f31a9366b52c9657d1c5ca3ab0d9a8c781a3ec9d12b8a73969df69e)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> That's why I like this deck from JWT&#46; I also like that prediction number one, that 3D printing goes mainstream this year, is a bet we made with our investment in Shapeways&#46;
-
-<a href="https://avc.com/2011/01/predictions-and-prognostications/">Original source</a>
-
-**Resolution rule:** Evaluate the statement by its target date, preserving the quoted qualifiers&#46;
-
-<a href="https://www.digitalengineering247.com/article/rapid-2012-day-three">Evidence</a> · The cited industry retrospective reported rapid expansion but a small personal&#45;printer market, not clear mass adoption&#46; — agent
+<a href="https://www.reuters.com/business/autos-transportation/ford-reports-net-loss-decision-shift-spending-argo-ai-2022-10-26/">Evidence</a> · The commercial deadline passed without the planned rollout; Ford then wound down Argo AI in 2022&#46; — Initial ledger editor (false)
 
 </details>

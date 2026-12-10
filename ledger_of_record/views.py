@@ -1,7 +1,7 @@
 import re
 from collections import Counter, defaultdict
 
-from .ledger import by_speaker
+from .ledger import by_speaker, retractions
 from .timeline import STATUSES, link
 from .topics import claim_topics
 
@@ -36,7 +36,7 @@ def nav(current):
     return " · ".join(f"[{label}]({name})" for name, label in pages.items() if name != current)
 
 
-def card(row, prefix="", heading="###"):
+def card(row, prefix="", heading="###", withdrawn=None):
     code, claim, judgment, replacement = row
     anchor = prefix + code
     lines = [
@@ -45,7 +45,7 @@ def card(row, prefix="", heading="###"):
         f"{heading} {plain(claim['statement'])}",
         "",
         f"{plain(claim['speaker'])} · {claim['published_on']} · target {claim['target_on']} "
-        f"· {claim['kind']} · **{status(row).title()}** · [Permalink](#{anchor})",
+        f"· {claim['kind']} · **{'Retracted' if withdrawn else status(row).title()}** · [Permalink](#{anchor})",
         "",
         "<details>",
         "<summary>Exact quote, resolution rule and evidence</summary>",
@@ -54,13 +54,15 @@ def card(row, prefix="", heading="###"):
         "",
         link(claim["source_url"], "Original source"),
     ]
+    if withdrawn:
+        lines += ["", f"**Retraction reason:** {plain(withdrawn)}"]
     if "probability_pct" in claim:
         lines[-1] += f" · {claim['probability_pct']:g}% stated probability"
     lines += ["", f"**Resolution rule:** {plain(claim['resolution_rule'])}"]
     if judgment:
         record = judgment["payload"]
         lines += ["", f"{link(record['evidence_url'], 'Evidence')} · "
-                  f"{plain(record['reason'])} — {plain(record['judge'])}"]
+                  f"{plain(record['reason'])} — {plain(record['judge'])} ({record['verdict']})"]
     if replacement:
         lines += ["", f"[Revised claim](by-speaker.md#{replacement}); judgments do not carry over."]
     lines += ["", "</details>"]
@@ -68,7 +70,11 @@ def card(row, prefix="", heading="###"):
 
 
 def render_views(events):
-    speakers = by_speaker(events)
+    all_speakers = by_speaker(events)
+    withdrawn = retractions(events)
+    speakers = {speaker: [row for row in claims if row[0] not in withdrawn]
+                for speaker, claims in all_speakers.items()}
+    speakers = {speaker: claims for speaker, claims in speakers.items() if claims}
     rows = [row for claims in speakers.values() for row in claims]
     counts = Counter(map(status, rows))
     topics, statuses, issued, due = (defaultdict(list) for _ in range(4))
@@ -103,7 +109,7 @@ def render_views(events):
         f"and **{len({row[1]['source_url'] for row in rows})} original claim sources**.",
         "| Status | Count |\n| --- | ---: |\n" + "\n".join(
             f"| {label.title()} | {counts[label]} |" for label in STATUSES),
-        "Counts include superseded versions. Pending means no judgment is recorded; "
+        "Counts exclude retracted versions. Pending means no judgment is recorded; "
         "it does not mean wrong. These selected claims are not a ranking.",
         "[Raw JSONL](../data/events.jsonl) · [Source registry](../data/source-registry.csv) "
         "· [Live HTML timeline](https://bayzhan8.github.io/ledger-of-record/)",
@@ -121,6 +127,17 @@ def render_views(events):
         ]),
     }
     pages = {"README.md": "Ledger views", **PAGES}
+    if withdrawn:
+        archive = "\n\n".join(
+            card(row, withdrawn=withdrawn[row[0]])
+            for claims in all_speakers.values() for row in claims if row[0] in withdrawn
+        )
+        bodies["by-speaker.md"] += (f'\n\n<details id="retracted">\n'
+                                   f'<summary>Show {len(withdrawn)} retracted claims</summary>\n\n'
+                                   f'{archive}\n\n</details>')
+        overview.insert(-1, f"[Retracted claims ({len(withdrawn)})](by-speaker.md#retracted) "
+                            "are available under a disclosure in the speaker view.")
+        bodies["README.md"] = "\n\n".join(overview)
     summary = " · ".join(f"{label.title()} {counts[label]}" for label in STATUSES)
     return {page: f"{GENERATED}\n# {pages[page]}\n\n{nav(page)}\n\n"
             + (f"{INTRO[page]}\n\n**{len(rows)} claim versions** · {summary}\n\n" if page in INTRO else "")

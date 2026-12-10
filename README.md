@@ -32,6 +32,12 @@ After appending events, regenerate both the HTML timeline and Markdown views. To
 
 ## Contribute
 
+### Inclusion standard
+
+Include a **substantive, consequential forward-looking claim by a named, high-signal speaker**. Attribute it to someone with relevant responsibility or expertise, not a host summarizing a guest or an unnamed contributor. For official projections, the named issuer is the accountable source. The outcome should matter beyond routine administration or release logistics: exclude comment-period deadlines, event dates, minor feature previews, and undated aspirations without a checkable window.
+
+Quote a **full sentence** verbatim from the public source. Include enough context to preserve conditions and uncertainty; don't turn a possibility into a confident forecast. A statement can be interesting but still unsuitable if there is no defensible deadline or no way to tell what happened. Repair an incomplete quotation with a revision from the same source; retract a record with an editorial reason when it does not qualify. The timeline and speaker view offer a disclosure for retracted records; default totals exclude them.
+
 - Start with a signed or bylined essay, original interview transcript, technical roadmap, or statistical release. Choose a concrete claim with an attributable speaker and a testable outcome. A source can be worth following without having made a claim that belongs here. Keep a short exact excerpt and the original URL; no bulk transcripts, paywall bypass, or private material. Keep raw working material in ignored `archive-data/`.
 - Use the actual publication date and write down how the outcome can be checked. Document inferred target dates and preserve conditions. Separate predictions, targets, and projections. Don't infer private motives.
 - A probability is optional and must be explicitly stated by the speaker for the claim. Other percentages and extraction confidence are not probabilities. Read the source and judgment evidence before appending. If the evidence is missing, leave the claim pending; if permanent ambiguity prevents a verdict, document why.
@@ -43,6 +49,7 @@ Drafts are JSONL with `kind` and `payload`. The CLI adds a UTC recording timesta
 
 - **claim:** `speaker`, `speaker_type`, `source_url`, `published_on`, `target_on`, `quote` (maximum 280 characters), `statement`, `resolution_rule`, and `kind` (`forecast`, `target`, or `projection`). Optional: `target_basis` and a paired `probability_pct` and `probability_quote`.
 - **revision:** `replaces` (prior claim hash), a complete replacement `claim`, and `reason`. Old verdicts remain attached to the version they judged.
+- **retraction:** `claim` (the claim version's hash) and `reason`. Retraction withdraws the record from default presentation without deleting the quote or earlier judgments. It is not a verdict.
 - **judgment:** `claim` (claim hash), `verdict` (`true`, `false`, `partial`, or `unresolvable`), `judge`, `evidence_url`, and `reason`. Record judgments only after the target day ends in UTC. A revised judgment also supplies `replaces` (the latest judgment hash). No judgment means pending, even after the target date.
 
 An optional `suggest` command sends a local public excerpt to a model you specify via OpenRouter only if `OPENROUTER_API_KEY` is set. It returns draft notes, never writes the ledger, and requires manual fact checking.
