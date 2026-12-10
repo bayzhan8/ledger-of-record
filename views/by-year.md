@@ -5,7 +5,7 @@
 
 The target year is when a claim can be checked; the publication year is when it was made.
 
-**211 claim versions** · True 31 · Partial 9 · False 4 · Pending 166 · Unresolvable 1
+**221 claim versions** · True 31 · Partial 10 · False 4 · Pending 175 · Unresolvable 1
 
 ## Target year
 
@@ -62,7 +62,7 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2024-12-31 | [About 17 million electric cars sold worldwide in 2024, over 20% of all cars&#46;](#8ca15bbf26755028cd2cea24f658688409b002e2642f54f50416f935e28511f7) | True |
 | 2024-12-31 | [Meta will soon publicly demonstrate its first holographic AR glasses prototype&#46;](#59ee062f486a0b352eeb6fc8d5e98cd185096210b9d263aa717f278d240dd3be) | True |
 
-### 2025 (23)
+### 2025 (24)
 
 | Target | Claim | Status |
 | --- | --- | --- |
@@ -76,6 +76,7 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2025-12-31 | [Consumer use of AI as long&#45;term personal memory broadens in 2025&#46;](#262c1a5463ee18fe31852e406555464b90d983ead476c07b2b6c515177779692) | Partial |
 | 2025-12-31 | [Free&#45;space optical communications advance during 2025 as bandwidth demand drives deployment&#46;](#4043fe0d2ae449f7806198f8887d3a444cba593e1e211e3087fe8a32b20e426a) | Partial |
 | 2025-12-31 | [Enterprise customers start adopting AI tools that combine a system of record with execution and human review&#46;](#5862a861f1ea58c2917c15bf1567e02ebafc22f8da457e5262b6d6a49cb437f9) | Pending |
+| 2025-12-31 | [Ulevitch expects a surge in demand for nuclear energy, including orders for new reactors&#46;](#bad04daa4e0810a8453b6c2f4586e3b7c0ea6da2964a73f6a95499b1d5739394) | Partial |
 | 2025-12-31 | [Healthcare providers begin deploying specialist AI to take on staffing&#45;intensive workflows during 2025&#46;](#df944f5936cf7e6720cf8466518ea281a891cb57080446e615363c250aade3d7) | Partial |
 | 2025-12-31 | [Separate AI&#45;video tool workflows emerge for specific creator use cases in 2025&#46;](#fab5643a2f63bfee48bd08bf0b82c16e6ee2b07711cbe4c76ed48cc9de8464b3) | True |
 | 2025-12-31 | [LeCun does not expect human&#45;level AI to arrive in 2025&#46;](#a1681c90a1931208ff6164a6d73c93a9308658019b95ed6383961b396d837c02) | True |
@@ -90,7 +91,7 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2025-12-31 | [BNEF expects nearly 22 million global battery&#45;electric and plug&#45;in hybrid passenger vehicle sales in 2025&#46;](#c3b31210dd1d9b16745bb2577793c23c49985051fe3772f988b6a4e479346a65) | Pending |
 | 2025-12-31 | [Global 2025 data&#45;centre investment reaches approximately USD 580 billion&#46;](#8d4c074efc216728bd2b81e97e1c3af3a12c44dfadc18f303108ad4fbb203155) | Pending |
 
-### 2026 (37)
+### 2026 (42)
 
 | Target | Claim | Status |
 | --- | --- | --- |
@@ -110,15 +111,20 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2026-12-31 | [OpenAI expects AI to make small novel discoveries by the end of 2026&#46;](#0e075630345acae7dca8b4ef35c58757069b7e72abd6d9111c4dcc1a7cba19af) | Pending |
 | 2026-12-31 | [IBM expects at least one quantum advantage result independently verified by the wider research community by the end of 2026&#46;](#883c8d292193dfa76364d76333b5f56ac2163902704da3c506273d85eb05ec7e) | Pending |
 | 2026-12-31 | [Waymo targets rider openings in Miami, Dallas, Houston, San Antonio and Orlando in 2026&#46;](#4f14b20a8ecfe352bf89dde4f9048e6a400a6af9107045b9edcab93f664f5f09) | Pending |
+| 2026-12-31 | [Cahn expects the shift toward 2030s&#45;or&#45;later AGI timelines to spread beyond Silicon Valley in 2026&#46;](#057954578249810ace11df43ae9c6d017c23fbecb03cbfc955dc915571ad27be) | Pending |
 | 2026-12-31 | [Cahn expects many AI data&#45;center buildouts to fall behind schedule and AGI timelines to slip in 2026&#46;](#6204fe4e1568011f1462eaea47fcdd550306a86dc7b0edf09e42c7eb9a101f0d) | Pending |
 | 2026-12-31 | [Cahn expects AI adoption to continue rising through 2026 despite delays in infrastructure&#46;](#7dc1da6329a5ec5f99584eb61fcd71b9da3a4ca7832742712570e2bc28e33dd1) | Pending |
+| 2026-12-31 | [Cahn expects a group of young AI companies to reach a billion dollars in revenue unusually quickly&#46;](#8a047ab93d72d63d73b278d04652c0174c96f37c780b7e6c4d648adb5d447642) | Pending |
 | 2026-12-31 | [Cahn expects TSMC manufacturing constraints could materially limit AI chip supply in 2026&#46;](#d3c9704a36b2dc47f2acb3fcf7ae939a9bccc9164720951a67d79970a0bf0253) | Pending |
 | 2026-12-31 | [Li expects interactive AI video experiences rather than only one&#45;way generated clips in 2026&#46;](#648a6fda27011c95bc234f3229b0e76eda251960dd51e04d5c438bfd0bb7f6c4) | Pending |
+| 2026-12-31 | [Immerman expects vertical AI applications to support joint workflows across stakeholders, not just individual reasoning&#46;](#9ca5846d25971d4aa61ed31aac67256403829b6b5105f6b17bd2f467b373a366) | Pending |
 | 2026-12-31 | [De la Garza expects AI automation of routine cybersecurity duties to narrow cybersecurity hiring gaps in 2026&#46;](#f4f1cff6691221e5d96304e4baa7b6f9c1bd7dc6611204ca9199f932112741a7) | Pending |
 | 2026-12-31 | [Wang expects systems of record to start losing primacy to workflow execution layers during 2026&#46;](#ffd20135e4751ff5452e6cbd5808baddfbcad60f2f5b169ab1ea51ab767c6d92) | Pending |
+| 2026-12-31 | [Bitsky expects startups to build the data coordination tools needed to train industrial AI&#46;](#35509b3454cb58cfedb1b8082f12b6d8ebce818f2530927181c56c57a261bc1a) | Pending |
 | 2026-12-31 | [Waymo reaches one million fully autonomous rides in a week by year&#45;end 2026&#46;](#4100eff5e61d8315dee3311f871ddbfd602da5eaf2bf7385938c9179dd0fdafc) | Pending |
 | 2026-12-31 | [Haber expects AI products across industries to increase their customers’ revenue, not just lower costs&#46;](#5594d85d8fa89d63028fc5b0dbf81a25e3e30643f30742835f11f3b22499b223) | Pending |
 | 2026-12-31 | [Hsu expects autonomous laboratories to link hypothesis generation, experiments and iteration as multimodal AI and robotics improve&#46;](#62c434f9a7a78bcc0094c528e877c7ac2429d17014f90a68485ddc6b64fd22b6) | Pending |
+| 2026-12-31 | [Elmgren expects connected physical observability to become infrastructure for autonomous machines&#46;](#7d1a72cad927444f6911b3375dd8112624aae852eb8e56a760f28a516c46f466) | Pending |
 | 2026-12-31 | [Bitsky expects industrial operators to exploit their operational data for AI in 2026&#46;](#c3304f926b519ea026e81a35670c97c3e009c6e81029faed7ad10821e37a115a) | Pending |
 | 2026-12-31 | [Aubakirova expects new infrastructure built specifically to coordinate concurrent AI agents to emerge in 2026&#46;](#c8fa0092215ca32e6a130d4b681a1c960e8491e3aaf7adbc7cc07b1392987a8f) | Pending |
 | 2026-12-31 | [Price&#45;Wright expects factory&#45;style modular methods to spread across physical industries during 2026&#46;](#e3f0b8865839ef56175d59d5695e980324a20add499bf57445f5dba9ec4aa140) | Pending |
@@ -132,7 +138,7 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2026-12-31 | [An AI system exceeds the 51&#46;1% human baseline on PostTrainBench v1&#46;1 before the end of 2026&#46;](#60b1c6f174aaad6138102c85d7b77a7a7facb9f3e7620d97a5b8c2cd9f61805c) | Pending |
 | 2026-12-31 | [ESA targets flying Hera within approximately 13 km of the Didymos pair during December 2026&#46;](#8a9710a98a232ac27deb4b5a4e0c99d86e0c13325423a45779b5725403831fd8) | Pending |
 
-### 2027 (36)
+### 2027 (37)
 
 | Target | Claim | Status |
 | --- | --- | --- |
@@ -145,6 +151,7 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2027-06-30 | [NVIDIA expects Unimicron's KF substrate expansion in Taiwan to begin adding capacity in Q2 2027&#46;](#86aab817862b29f9a615848c81e26e4a93b3ab23388935925462dbaa1a9194b5) | Pending |
 | 2027-06-30 | [NVIDIA reports SPIL targets 15× optical&#45;engine capacity by mid&#45;2027&#46;](#c9337a24abf1a3211a868da8d32f5b21b4dd4c96a85c7849389c1bb9b296a6d3) | Pending |
 | 2027-07-31 | [The Artemis III mission envisioned in December 2024 is targeted for mid&#45;2027&#46;](#8f7d12f8d443099b2b853241ec7206be824d5a388d34af15ba3f75705f620cc8) | Pending |
+| 2027-10-26 | [Thiel expects growth in major technology companies to be geographically less concentrated in Silicon Valley over the next decade&#46;](#ebd7eca87a6ca021c62aa8bccc45c38d4d71342c20eb80b1980b6467d1f7cc1d) | Pending |
 | 2027-12-02 | [The Commission announces a December 2, 2027 applicability date for the specified categories of high&#45;risk AI&#46;](#4567165b6df44190549ae7dae31f68126efdf5fda6bbad0d5e2d152cae290a45) | Pending |
 | 2027-12-31 | [NIST expects to publish a final post&#45;quantum HQC encryption standard in 2027&#46;](#c40b5cc34871e6805ecb0f16fc607710efb1fa1a3e818cb8bc95443c21fdfab2) | Pending |
 | 2027-12-31 | [TSMC targets volume production of 9&#46;5&#45;reticle CoWoS packaging in 2027&#46;](#c8a15d5141e6a64cd9fba8c78bad27010ed538d5588376de6a1cc589941f57f6) | Pending |
@@ -173,7 +180,7 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2027-12-31 | [Three U&#46;S&#46; Gulf Coast facilities start producing LNG in 2027&#46;](#c112d309e14334974ed29a57848d9fd19ff9203250f2aef90b3ec1926e91e523) | Pending |
 | 2027-12-31 | [EIA projects U&#46;S&#46; LNG gross exports average about 19 billion cubic feet per day in 2027&#46;](#c4a10c3e9d005931f1e2bb6d9d8d393111739b72b281021f759013c1b470c79d) | Pending |
 
-### 2028 (18)
+### 2028 (20)
 
 | Target | Claim | Status |
 | --- | --- | --- |
@@ -195,6 +202,8 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2028-12-31 | [AWS targets deploying two million additional NVIDIA GPUs from the named generations over 2027–2028&#46;](#51cd8fad1f60aabc38606d86b8f6b4445919697e71c447c864d50af18f6df11b) | Pending |
 | 2028-12-31 | [Boeing targets a crewed Starliner&#45;2 flight in 2028&#46;](#8d535cfd9cd55bd75294da8f75f353bd2f9cb376b8cdee80e22418a5763f83a0) | Pending |
 | 2028-12-31 | [NVIDIA reports Amkor targets increasing advanced packaging capacity by more than 300% by end&#45;2028&#46;](#51879e5341352f8096ffc77d48448f8124115483c3dc4ffce93bb1681953f1d9) | Pending |
+| 2028-12-31 | [Chahal expects high&#45;bandwidth memory for AI chips to remain supply constrained through 2028&#46;](#7669c32950794f9576a4f1605e659c699585ad992beb7c6f8bda28df0dc452bd) | Pending |
+| 2028-12-31 | [Chahal expects memory&#45;efficient systems to set the inference price frontier through 2028&#46;](#7abbd9c2017ccbd09cafbff855fd69d2c70e641471d224110d16970db5233104) | Pending |
 
 ### 2029 (7)
 
@@ -208,11 +217,12 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2029-12-31 | [IBM targets a 200&#45;logical&#45;qubit Starling system supporting 100 million quantum operations by 2029&#46;](#7205b9e9c279b3c586e00d31c21a7eca396c8cb1bc446957520dd638f0991fe4) | Pending |
 | 2029-12-31 | [Alkhadra targets a kiloton&#45;per&#45;year commercial Lithios facility before 2030&#46;](#5c8a6b1ab895e297e1b86620b1dee61b4c502f98ef2469af5359b9a6f51f4823) | Pending |
 
-### 2030 (17)
+### 2030 (18)
 
 | Target | Claim | Status |
 | --- | --- | --- |
 | 2030-01-23 | [Hassabis estimates three to five years for systems that exhibit the full range of human cognitive capabilities&#46;](#088d29c7969bc453c165843f35d18779bb823d2d5e7f69fee19ded226f1664bb) | Pending |
+| 2030-07-23 | [Hassabis puts roughly even odds on AI meeting his high, cross&#45;domain AGI bar within five years&#46;](#d0831b62c6d9896e7275a300975e8c0a7a9cc4adb5b4fcf394c652fd9b3be726) | Pending |
 | 2030-12-31 | [Microsoft targets companywide carbon negativity by 2030&#46;](#0491d1561abf0e60518c6e9abc3d4cbc0b3481b50d4ca43855c6a51411b1c61d) | Pending |
 | 2030-12-31 | [Google targets enabling 5 GW of new carbon&#45;free generating capacity across its key manufacturing regions by 2030&#46;](#394b990af128b5c5d71db68b92d5a1793720e049e612ed853ebbb1a7193aa22f) | Pending |
 | 2030-12-31 | [Google targets 24/7 carbon&#45;free energy at all its data centers and campuses worldwide by 2030&#46;](#3ce763c0aa5debedbaca5fc048b07d4d6c99da30bee81daf0649bf20e1ac0df2) | Pending |
@@ -352,7 +362,7 @@ The target year is when a claim can be checked; the publication year is when it 
 
 ## Publication year
 
-### 2026 (87)
+### 2026 (89)
 
 <a name="fce920eca2e43af3041ceafb599dac0bb7ee1a485b33dbdde4280dc434cbfd16"></a>
 
@@ -1219,6 +1229,40 @@ Google · 2026-05-19 · target 2027-12-31 · target · **Pending** · [Permalink
 
 </details>
 
+<a name="7669c32950794f9576a4f1605e659c699585ad992beb7c6f8bda28df0dc452bd"></a>
+
+#### Chahal expects high&#45;bandwidth memory for AI chips to remain supply constrained through 2028&#46;
+
+Guru Chahal · 2026-12-07 · target 2028-12-31 · forecast · **Pending** · [Permalink](#7669c32950794f9576a4f1605e659c699585ad992beb7c6f8bda28df0dc452bd)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Fast memory for AI chips will stay scarce through 2028, and the industry is redesigning inference around it&#46;
+
+<a href="https://guruchahal.com/p/decode-is-becoming-its-own-market/">Original source</a>
+
+**Resolution rule:** Use producer and buyer disclosures to check whether high&#45;bandwidth memory remains allocation&#45;constrained and leads to extended lead times at year&#45;end 2028; a price increase by itself is insufficient&#46;
+
+</details>
+
+<a name="7abbd9c2017ccbd09cafbff855fd69d2c70e641471d224110d16970db5233104"></a>
+
+#### Chahal expects memory&#45;efficient systems to set the inference price frontier through 2028&#46;
+
+Guru Chahal · 2026-12-07 · target 2028-12-31 · forecast · **Pending** · [Permalink](#7abbd9c2017ccbd09cafbff855fd69d2c70e641471d224110d16970db5233104)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> The companies that answer that question well, whether by splitting the work, shrinking the working memory or building new kinds of chips, will set the cost of inference through 2028&#46;
+
+<a href="https://guruchahal.com/p/decode-is-becoming-its-own-market/">Original source</a>
+
+**Resolution rule:** Compare published cost per output token at matched model accuracy, context length and latency; check whether frontier systems separate prefill and decode, reduce working memory or rely on decode&#45;specific silicon&#46;
+
+</details>
+
 <a name="d6b3563483b5ae4f8cd0e72a24d8eb1a6457384fed8b6f2cbfc03b764a58c383"></a>
 
 #### HiGHS v1&#46;15 includes initial multithreaded MIP solving&#46;
@@ -1866,7 +1910,24 @@ Vinod Khosla · 2026-01-20 · target 2030-12-31 · forecast · **Pending** · [P
 
 </details>
 
-### 2025 (62)
+### 2025 (68)
+
+<a name="9ca5846d25971d4aa61ed31aac67256403829b6b5105f6b17bd2f467b373a366"></a>
+
+#### Immerman expects vertical AI applications to support joint workflows across stakeholders, not just individual reasoning&#46;
+
+Alex Immerman · 2025-12-09 · target 2026-12-31 · forecast · **Pending** · [Permalink](#9ca5846d25971d4aa61ed31aac67256403829b6b5105f6b17bd2f467b373a366)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> 2026 unlocks multiplayer mode&#46;
+
+<a href="https://a16z.com/newsletter/big-ideas-2026-part-1/">Original source</a>
+
+**Resolution rule:** Check whether vertical AI tools are used in production by both sides of a cross&#45;organization workflow, such as service provider and customer; shared access within one team alone is insufficient&#46;
+
+</details>
 
 <a name="1adc8a6c16dfb755f136615769684f95c8ce21dd28c77e4c5cc912a1b0c386be"></a>
 
@@ -2043,6 +2104,40 @@ David Cahn · 2025-12-03 · target 2026-12-31 · forecast · **Pending** · [Per
 
 </details>
 
+<a name="8a047ab93d72d63d73b278d04652c0174c96f37c780b7e6c4d648adb5d447642"></a>
+
+#### Cahn expects a group of young AI companies to reach a billion dollars in revenue unusually quickly&#46;
+
+David Cahn · 2025-12-03 · target 2026-12-31 · forecast · **Pending** · [Permalink](#8a047ab93d72d63d73b278d04652c0174c96f37c780b7e6c4d648adb5d447642)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> In 2026, we’re going to see the emergence of a $0 to $1B club&#46;
+
+<a href="https://sequoiacap.com/article/ai-in-2026-the-tale-of-two-ais">Original source</a>
+
+**Resolution rule:** Check disclosed revenues and founding dates&#46; Require more than one example; label annualized run rates separately rather than comparing them to booked annual revenue&#46;
+
+</details>
+
+<a name="057954578249810ace11df43ae9c6d017c23fbecb03cbfc955dc915571ad27be"></a>
+
+#### Cahn expects the shift toward 2030s&#45;or&#45;later AGI timelines to spread beyond Silicon Valley in 2026&#46;
+
+David Cahn · 2025-12-03 · target 2026-12-31 · forecast · **Pending** · [Permalink](#057954578249810ace11df43ae9c6d017c23fbecb03cbfc955dc915571ad27be)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> In the coming year, I expect this “update” to filter outside of Silicon Valley&#46;
+
+<a href="https://sequoiacap.com/article/ai-in-2026-the-tale-of-two-ais">Original source</a>
+
+**Resolution rule:** Compare dated AGI predictions outside Bay Area technology firms with the same institutions or speakers in 2025; look for actual timeline revisions, not isolated new quotes&#46;
+
+</details>
+
 <a name="fe648770d9a67f92274ffebc9ab0ff034630c8eae9aa498dc11ba27c265eed58"></a>
 
 #### George and Rodriguez report a projection of more than $3 trillion in cumulative investment in AI compute capacity by 2030&#46;
@@ -2074,6 +2169,23 @@ David Haber · 2025-12-10 · target 2026-12-31 · forecast · **Pending** · [Pe
 <a href="https://a16z.com/newsletter/big-ideas-2026-part-2/">Original source</a>
 
 **Resolution rule:** Seek measured revenue effects attributed to AI deployments in multiple industries, with a baseline or comparator&#46; Vendor growth is not evidence about its customers’ revenue&#46;
+
+</details>
+
+<a name="d0831b62c6d9896e7275a300975e8c0a7a9cc4adb5b4fcf394c652fd9b3be726"></a>
+
+#### Hassabis puts roughly even odds on AI meeting his high, cross&#45;domain AGI bar within five years&#46;
+
+Demis Hassabis · 2025-07-23 · target 2030-07-23 · forecast · **Pending** · [Permalink](#d0831b62c6d9896e7275a300975e8c0a7a9cc4adb5b4fcf394c652fd9b3be726)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> My estimate is sort of 50% chance by in the next five years&#46;
+
+<a href="https://whipscribe.com/transcript-pages/demis-hassabis-on-ai-and-intelligence.html">Original source</a> · 50% stated probability
+
+**Resolution rule:** Require broadly consistent performance across tasks testing human cognitive abilities and evidence of genuinely novel invention, not just exceptional performance in selected domains&#46;
 
 </details>
 
@@ -2940,6 +3052,23 @@ Will Bitsky · 2025-12-10 · target 2026-12-31 · forecast · **Pending** · [Pe
 
 </details>
 
+<a name="35509b3454cb58cfedb1b8082f12b6d8ebce818f2530927181c56c57a261bc1a"></a>
+
+#### Bitsky expects startups to build the data coordination tools needed to train industrial AI&#46;
+
+Will Bitsky · 2025-12-10 · target 2026-12-31 · forecast · **Pending** · [Permalink](#35509b3454cb58cfedb1b8082f12b6d8ebce818f2530927181c56c57a261bc1a)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> Startups will deliver the coordination stack&#58; software tools for collection, annotation, and consent; sensor hardware and SDKs; RL environments and training pipelines; and eventually, their own intelligent machines&#46;
+
+<a href="https://a16z.com/newsletter/big-ideas-2026-part-2/">Original source</a>
+
+**Resolution rule:** Require deployed tools spanning collection and training for multiple industrial customers&#46; Treat startup&#45;built machines as the later, separately qualified outcome, not a 2026 deadline&#46;
+
+</details>
+
 <a name="648a6fda27011c95bc234f3229b0e76eda251960dd51e04d5c438bfd0bb7f6c4"></a>
 
 #### Li expects interactive AI video experiences rather than only one&#45;way generated clips in 2026&#46;
@@ -2957,7 +3086,24 @@ Yoko Li · 2025-12-09 · target 2026-12-31 · forecast · **Pending** · [Permal
 
 </details>
 
-### 2024 (37)
+<a name="7d1a72cad927444f6911b3375dd8112624aae852eb8e56a760f28a516c46f466"></a>
+
+#### Elmgren expects connected physical observability to become infrastructure for autonomous machines&#46;
+
+Zabie Elmgren · 2025-12-10 · target 2026-12-31 · forecast · **Pending** · [Permalink](#7d1a72cad927444f6911b3375dd8112624aae852eb8e56a760f28a516c46f466)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> This new layer of perception will also enable the next frontier of robotics and autonomy, where machines depend on a common fabric that renders the physical world as observable as code&#46;
+
+<a href="https://a16z.com/newsletter/big-ideas-2026-part-2/">Original source</a>
+
+**Resolution rule:** Look for production robotic systems in multiple infrastructure settings using shared external sensor data, not just each machine’s own cameras&#46;
+
+</details>
+
+### 2024 (38)
 
 <a name="d1e4f64c17e400cb01df70c3b693ad47d941e1a33132dde9c0ecb76e6efe0052"></a>
 
@@ -3028,6 +3174,25 @@ Dario Amodei · 2024-10-31 · target 2026-12-31 · forecast · **Pending** · [P
 <a href="https://darioamodei.com/essay/machines-of-loving-grace">Original source</a>
 
 **Resolution rule:** Check for independently replicated evidence of super&#45;expert performance across multiple fields, sustained autonomous work, and the range of digital interfaces specified in the essay&#46; No arrival in 2026 would not falsify the longer scenarios&#46;
+
+</details>
+
+<a name="bad04daa4e0810a8453b6c2f4586e3b7c0ea6da2964a73f6a95499b1d5739394"></a>
+
+#### Ulevitch expects a surge in demand for nuclear energy, including orders for new reactors&#46;
+
+David Ulevitch · 2024-11-15 · target 2025-12-31 · forecast · **Partial** · [Permalink](#bad04daa4e0810a8453b6c2f4586e3b7c0ea6da2964a73f6a95499b1d5739394)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> In 2025, I believe we’ll see a surge in demand for nuclear energy&#46;
+
+<a href="https://a16z.com/big-ideas-in-tech-2025/">Original source</a>
+
+**Resolution rule:** Compare new reactor orders and nuclear offtake commitments with the prior year&#46; Do not treat letters of intent as completed orders&#46;
+
+<a href="https://blog.google/company-news/outreach-and-initiatives/sustainability/google-first-advanced-nuclear-reactor-project-with-kairos-power-and-tennessee-valley-authority/">Evidence</a> · TVA signed a power purchase agreement for the planned Hermes 2 reactor in 2025; this supports new advanced&#45;reactor demand but is not a market&#45;wide series or proof of a broad spike in firm reactor orders&#46; — Ledger editor (partial)
 
 </details>
 
@@ -3979,6 +4144,25 @@ Vijay Pande · 2020-01-06 · target 2070-12-31 · forecast · **Pending** · [Pe
 <a href="https://a16z.com/life-and-death-in-the-future-healthier-and-better/">Original source</a>
 
 **Resolution rule:** Compare population life expectancy and old&#45;age survival with a 2020 baseline; a small number of lifespan records alone is insufficient&#46; State which population was assessed&#46;
+
+</details>
+
+### 2017 (1)
+
+<a name="ebd7eca87a6ca021c62aa8bccc45c38d4d71342c20eb80b1980b6467d1f7cc1d"></a>
+
+#### Thiel expects growth in major technology companies to be geographically less concentrated in Silicon Valley over the next decade&#46;
+
+Peter Thiel · 2017-10-26 · target 2027-10-26 · forecast · **Pending** · [Permalink](#ebd7eca87a6ca021c62aa8bccc45c38d4d71342c20eb80b1980b6467d1f7cc1d)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> And what I would tend to think is that it will be more diversified from just Silicon Valley&#46;
+
+<a href="https://www.cnbc.com/make-it/2017/10/26/peter-thiel-silicon-valleys-monopoly-on-tech-companies-is-over.html">Original source</a>
+
+**Resolution rule:** Compare Silicon Valley's share of new large technology companies in matched ten&#45;year cohorts using stable metro boundaries and a consistent inflation&#45;adjusted revenue or market&#45;value threshold&#46;
 
 </details>
 
