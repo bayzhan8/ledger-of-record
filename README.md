@@ -2,6 +2,8 @@
 
 What did someone predict, when did they say it, and what happened? Keep the exact words and a public link, then append an evidence-linked judgment when the target date passes. If a prediction or judgment needs correcting, preserve the earlier version. [Balaji's proposal and its limits](docs/balaji-accountability.md) explain the inspiration.
 
+Browse the [static speaker timeline](timeline.html), [published JSONL events](data/events.jsonl), or [source registry](data/source-registry.csv). See the [collection notes](docs/collection.md) for what the initial sample includes and how to extend it.
+
 ## Run locally
 
 Python 3.11+, no runtime dependencies, no model key needed. From this repository:

@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 
 import pytest
 
@@ -57,3 +58,12 @@ def test_cli_rejects_unquoted_probability_and_keyless_suggestions(tmp_path, monk
     monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
     with pytest.raises(SystemExit, match="2"):
         main(["suggest", str(tmp_path / "nope"), "--model", "a/b"])
+
+
+def test_published_ledger_and_timeline_agree():
+    root = Path(__file__).resolve().parents[1]
+    events = read(root / "data/events.jsonl")
+    assert any(event["kind"] == "judgment" for event in events)
+    speakers = by_speaker(events)
+    assert any(judgment is None for claims in speakers.values() for _, _, judgment, _ in claims)
+    assert (root / "timeline.html").read_text(encoding="utf-8") == render(events)
