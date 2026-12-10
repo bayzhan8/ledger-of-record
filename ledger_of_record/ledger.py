@@ -71,6 +71,7 @@ def validate_claim(row):
 
 def check(events):
     claims, known, superseded, judgments, withdrawn = {}, set(), set(), {}, set()
+    unchanged = set()
     for event in events:
         if set(event) != {"kind", "recorded_at", "payload", "sha256"}:
             raise ValueError("Invalid event envelope")
@@ -86,9 +87,12 @@ def check(events):
                 if set(record) != {"claim", "replaces", "reason"} or not record["reason"].strip():
                     raise ValueError("A revision requires the replacement claim and a reason")
                 previous = record["replaces"]
-                if previous not in claims or previous in superseded or previous in withdrawn:
+                if previous not in claims or previous in superseded or previous in withdrawn or previous in unchanged:
                     raise ValueError("Revision must reference an earlier, unrevised and unretracted claim")
-                superseded.add(previous)
+                if claim == claims[previous]:
+                    unchanged.add(code)
+                else:
+                    superseded.add(previous)
             validate_claim(claim)
             if day(claim["published_on"]) > at.date():
                 raise ValueError("Publication cannot follow the ledger timestamp")
@@ -113,6 +117,8 @@ def check(events):
             judgments[target] = code
         else:
             raise ValueError(f"Unknown event kind: {kind}")
+    if unchanged - withdrawn:
+        raise ValueError("A revision must change the claim")
     return claims
 
 
@@ -151,7 +157,7 @@ def by_speaker(events):
         code, record = event["sha256"], event["payload"]
         if event["kind"] == "judgment":
             latest[record["claim"]] = event
-        elif event["kind"] == "revision":
+        elif event["kind"] == "revision" and record["claim"] != claims[record["replaces"]]:
             replaced[record["replaces"]] = code
     for code, claim in sorted(claims.items(), key=lambda pair: pair[1]["published_on"], reverse=True):
         groups[claim["speaker"]].append((code, claim, latest.get(code), replaced.get(code)))

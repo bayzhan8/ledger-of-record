@@ -20,10 +20,12 @@ def select(name, caption, choices):
 def render(events):
     groups = by_speaker(events)
     withdrawn = retractions(events)
+    superseded = {row[0] for rows in groups.values() for row in rows if row[3] and row[0] not in withdrawn}
+    archived_count = len(withdrawn) + len(superseded)
     cards, index, topics, years, sources = [], [], set(), set(), set()
     counts = Counter()
     for speaker, claims in groups.items():
-        active = [row for row in claims if row[0] not in withdrawn]
+        active = [row for row in claims if row[0] not in withdrawn and row[0] not in superseded]
         outcomes = Counter(row[2]["payload"]["verdict"] if row[2] else "pending" for row in active)
         summary = " · ".join(f"{outcomes[s]} {s}" for s in STATUSES if outcomes[s])
         if active:
@@ -35,7 +37,7 @@ def render(events):
             year = claim["published_on"][:4]
             topics.update(tags)
             years.add(year)
-            if code not in withdrawn:
+            if code not in withdrawn and code not in superseded:
                 sources.add(claim["source_url"])
                 counts[status] += 1
             details = (f'<p>{link(record["evidence_url"], "Evidence")} · {escape(record["reason"])} '
@@ -45,7 +47,10 @@ def render(events):
             archived = ' data-retracted hidden' if code in withdrawn else ''
             reason = (f'<p><strong>Retraction reason:</strong> {escape(withdrawn[code])}</p>'
                       if archived else '')
-            label = f"retracted · previously {status}" if archived else status
+            if code in superseded:
+                archived = ' data-superseded hidden'
+            label = (f"retracted · previously {status}" if code in withdrawn
+                     else f"superseded · previously {status}" if code in superseded else status)
             confidence = (f'{claim["probability_pct"]:g}% stated probability'
                           if "probability_pct" in claim else "No explicit probability on record")
             cards.append((claim["published_on"],
@@ -70,7 +75,7 @@ def render(events):
         f'<li><span class="dot {s}"></span>{s.title()} <strong>{counts[s]}</strong></li>' for s in STATUSES
     )
     stats = "".join(f'<div><strong>{value}</strong><span>{label}</span></div>' for value, label in [
-        (len(cards) - len(withdrawn), "Claim versions"), (len(index), "Speaker labels"), (len(sources), "Original sources")
+        (len(cards) - archived_count, "Claim versions"), (len(index), "Speaker labels"), (len(sources), "Original sources")
     ])
     controls = (
         '<label class="search">Search<input id="search" type="search" placeholder="Search the ledger…"></label>'
@@ -111,9 +116,10 @@ def render(events):
 </details>
 <section id="explore" aria-labelledby="explore-title">
 <div class="section-head"><h2 id="explore-title">Explore the ledger</h2>
-<p id="result-count" aria-live="polite">{len(cards) - len(withdrawn)} shown</p></div>
+<p id="result-count" aria-live="polite">{len(cards) - archived_count} shown</p></div>
 <form id="filter-form" hidden>{controls}<button type="reset">Clear</button>
-<label class="archive-toggle"><input id="include-retracted" type="checkbox"> Show retracted ({len(withdrawn)})</label></form>
+<label class="archive-toggle"><input id="include-retracted" type="checkbox"> Show retracted ({len(withdrawn)})</label>
+<label class="archive-toggle"><input id="include-superseded" type="checkbox"> Show superseded ({len(superseded)})</label></form>
 <p id="empty" hidden>No matching claims. Try clearing the filters.</p>
 <div class="cards">{"".join(card for _, card in sorted(cards, key=lambda entry: entry[0], reverse=True))}</div>
 </section>
@@ -196,6 +202,7 @@ const cards = [...document.querySelectorAll('article')];
 const filters = ['speaker', 'topic', 'status', 'year'];
 const search = document.querySelector('#search');
 const archive = document.querySelector('#include-retracted');
+const history = document.querySelector('#include-superseded');
 const entries = cards.map(card => [card, [
     card.dataset.speaker, card.dataset.topics, ...[...card.children].map(child => child.textContent),
 ].join(' ').toLowerCase()]);
@@ -207,6 +214,7 @@ function apply() {
         const matched = criteria.every(([name, value]) => !value ||
             (name === 'topic' ? card.dataset.topics.split('|').includes(value) : card.dataset[name] === value));
         card.hidden = !(matched && (archive.checked || !card.hasAttribute('data-retracted')) &&
+                        (history.checked || !card.hasAttribute('data-superseded')) &&
                         terms.every(term => content.includes(term)));
         if (!card.hidden) shown++;
     }
@@ -223,6 +231,7 @@ function revealAnchor() {
     if (card?.matches('article[hidden]')) {
         form.reset();
         archive.checked = card.hasAttribute('data-retracted');
+        history.checked = card.hasAttribute('data-superseded');
         apply();
         card.scrollIntoView();
     }

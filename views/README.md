@@ -5,18 +5,18 @@
 
 A record of what people said about the future, with the original wording and evidence for each published judgment.
 
-**206 claim versions** from **79 speaker labels** and **124 original claim sources**.
+**204 claim versions** from **79 speaker labels** and **124 original claim sources**.
 
 | Status | Count |
 | --- | ---: |
 | True | 30 |
 | Partial | 8 |
 | False | 3 |
-| Pending | 164 |
+| Pending | 162 |
 | Unresolvable | 1 |
 
-Counts exclude retracted versions. Pending means no judgment is recorded; it does not mean wrong. These selected claims are not a ranking.
+Counts exclude retracted and superseded versions. Pending means no judgment is recorded; it does not mean wrong. These selected claims are not a ranking.
 
-[Retracted claims (101)](by-speaker.md#retracted) are available under a disclosure in the speaker view.
+[Retracted claims (103)](by-speaker.md#retracted) are available under a disclosure in the speaker view.
 
 [Raw JSONL](../data/events.jsonl) · [Source registry](../data/source-registry.csv) · [Live HTML timeline](https://bayzhan8.github.io/ledger-of-record/)

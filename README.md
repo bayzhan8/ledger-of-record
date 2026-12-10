@@ -48,7 +48,7 @@ Quote a **full sentence** verbatim from the public source. Include enough contex
 Drafts are JSONL with `kind` and `payload`. The CLI adds a UTC recording timestamp and hashes the envelope (minus `sha256`) using SHA-256 of sorted, compact UTF-8 JSON.
 
 - **claim:** `speaker`, `speaker_type`, `source_url`, `published_on`, `target_on`, `quote` (maximum 280 characters), `statement`, `resolution_rule`, and `kind` (`forecast`, `target`, or `projection`). Optional: `target_basis` and a paired `probability_pct` and `probability_quote`.
-- **revision:** `replaces` (prior claim hash), a complete replacement `claim`, and `reason`. Old verdicts remain attached to the version they judged.
+- **revision:** `replaces` (prior claim hash), a changed replacement `claim`, and `reason`. Only the latest version appears by default. Old versions and their verdicts remain available in the speaker view and timeline archives.
 - **retraction:** `claim` (the claim version's hash) and `reason`. Retraction withdraws the record from default presentation without deleting the quote or earlier judgments. It is not a verdict.
 - **judgment:** `claim` (claim hash), `verdict` (`true`, `false`, `partial`, or `unresolvable`), `judge`, `evidence_url`, and `reason`. Record judgments only after the target day ends in UTC. A revised judgment also supplies `replaces` (the latest judgment hash). No judgment means pending, even after the target date.
 

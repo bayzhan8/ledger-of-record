@@ -5,7 +5,7 @@
 
 The target year is when a claim can be checked; the publication year is when it was made.
 
-**206 claim versions** · True 30 · Partial 8 · False 3 · Pending 164 · Unresolvable 1
+**204 claim versions** · True 30 · Partial 8 · False 3 · Pending 162 · Unresolvable 1
 
 ## Target year
 
@@ -159,7 +159,7 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2027-12-31 | [Three U&#46;S&#46; Gulf Coast facilities start producing LNG in 2027&#46;](#c112d309e14334974ed29a57848d9fd19ff9203250f2aef90b3ec1926e91e523) | Pending |
 | 2027-12-31 | [EIA projects U&#46;S&#46; LNG gross exports average about 19 billion cubic feet per day in 2027&#46;](#c4a10c3e9d005931f1e2bb6d9d8d393111739b72b281021f759013c1b470c79d) | Pending |
 
-### 2028 (19)
+### 2028 (18)
 
 | Target | Claim | Status |
 | --- | --- | --- |
@@ -173,7 +173,6 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2028-12-31 | [TSMC targets entering production of the A14 logic process in 2028&#46;](#ea57096f5b7b2b8250abbddca5f9832d214006f7c3aea375bbf62128f9997ec2) | Pending |
 | 2028-12-31 | [OpenAI expects AI systems capable of more significant original discoveries from 2028 onward&#46;](#e9e9933f4111841a5dbe81d132d69b2d33cbe74a1cbab214560cfb9344a331ec) | Pending |
 | 2028-12-31 | [Atlas humanoids begin deployment in validated Hyundai factory processes in 2028&#46;](#c4a980e0f721d5ac4b18f39268bab4288675961d90907dd2a00325a35d3f3021) | Pending |
-| 2028-12-31 | [Extrapolating METR's task horizon trend, Grady and Huang project agents will reliably complete tasks that take human experts a full day by the end of 2028&#46;](#0fcc5edfec0c0abd7ee500fd89559abf9241d6422609bcb32da573ad775f200e) | Pending |
 | 2028-12-31 | [Extrapolating METR's task horizon trend, Grady and Huang project agents will reliably complete tasks that take human experts a full day by the end of 2028&#46;](#80f63770ff48ecaf3cba051735e7821ff7a13c42cc52da066d84821468dd4991) | Pending |
 | 2028-12-31 | [ESA targets launching Ramses in 2028&#46;](#59dc1f2ee96986f593db24f83e9808e9916144f240e50d57eeddc93178928562) | Pending |
 | 2028-12-31 | [NASA targets an Artemis IV lunar landing in 2028 under the revised architecture&#46;](#281fcfdb296d5d6fb018d1f445fd9c864b192005191ead77e0b3879eaab4525f) | Pending |
@@ -239,7 +238,7 @@ The target year is when a claim can be checked; the publication year is when it 
 | --- | --- | --- |
 | 2033-12-31 | [CFS expects its Virginia ARC station to supply the grid in the early 2030s&#46;](#695e6c045c41a90155b63c75abd08967493e8ca19dd8ac3dca15a16ca0f2b057) | Pending |
 
-### 2034 (7)
+### 2034 (6)
 
 | Target | Claim | Status |
 | --- | --- | --- |
@@ -248,7 +247,6 @@ The target year is when a claim can be checked; the publication year is when it 
 | 2034-12-31 | [NASA targets Dragonfly arrival at Titan in 2034&#46;](#49c8b9709c5c8df6c2e551211b71b41986f1bbacb2ce106f091fce19aa3cae69) | Pending |
 | 2034-12-31 | [The July 2024 working baseline places ITER's Start of Research Operation in 2034&#46;](#6419ccedba83047f734c8483d9a3b874ff3430d34d2e43c70b626a04a55f8cc3) | Pending |
 | 2034-12-31 | [BLS projects U&#46;S&#46; employment in computer and mathematical occupations grows 10&#46;1% from 2024 to 2034&#46;](#ca9c9e4b60e84ebb2e0f4a217deb3f2e6ea841770c2e5be87d956cd469f102f2) | Pending |
-| 2034-12-31 | [Extrapolating METR's trend, Grady and Huang project agents will reliably complete tasks that take a human expert a year by the end of 2034&#46;](#333d4d5a0dc1e03f90daf81bfa28e762ca09e7a3a20ceaa285ceca4b3f55d4f8) | Pending |
 | 2034-12-31 | [Extrapolating METR's trend, Grady and Huang project agents will reliably complete tasks that take a human expert a year by the end of 2034&#46;](#fcf9d6f5311b5fbd223e3f21c085a3c11b7cb639d3effdd96e62097d34622d30) | Pending |
 
 ### 2035 (25)
@@ -327,7 +325,7 @@ The target year is when a claim can be checked; the publication year is when it 
 
 ## Publication year
 
-### 2026 (89)
+### 2026 (87)
 
 <a name="fce920eca2e43af3041ceafb599dac0bb7ee1a485b33dbdde4280dc434cbfd16"></a>
 
@@ -1676,8 +1674,6 @@ Pat Grady and Sonya Huang · 2026-01-14 · target 2028-12-31 · projection · **
 
 **Resolution rule:** Check METR's published AI time&#45;horizon evaluations through 2028 for a 50%&#45;success horizon at or above eight hours of expert task time; this is a benchmark proxy, not a claim about reliability across all domains&#46;
 
-[Revised claim](by-speaker.md#0fcc5edfec0c0abd7ee500fd89559abf9241d6422609bcb32da573ad775f200e); judgments do not carry over.
-
 </details>
 
 <a name="fcf9d6f5311b5fbd223e3f21c085a3c11b7cb639d3effdd96e62097d34622d30"></a>
@@ -1694,8 +1690,6 @@ Pat Grady and Sonya Huang · 2026-01-14 · target 2034-12-31 · projection · **
 <a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
 
 **Resolution rule:** Check a benchmark comparable to METR with a human expert time baseline of at least one full work year and a 50%&#45;success horizon&#46; Do not infer this milestone from an extrapolated curve alone&#46;
-
-[Revised claim](by-speaker.md#333d4d5a0dc1e03f90daf81bfa28e762ca09e7a3a20ceaa285ceca4b3f55d4f8); judgments do not carry over.
 
 </details>
 
@@ -1730,40 +1724,6 @@ Pat Grady and Sonya Huang · 2026-01-14 · target 2027-12-31 · forecast · **Pe
 <a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
 
 **Resolution rule:** Seek independent user research or telemetry describing adoption of persistent, parallel agent runs in regular professional workflows&#46; Running multiple chat sessions manually does not qualify&#46;
-
-</details>
-
-<a name="0fcc5edfec0c0abd7ee500fd89559abf9241d6422609bcb32da573ad775f200e"></a>
-
-#### Extrapolating METR's task horizon trend, Grady and Huang project agents will reliably complete tasks that take human experts a full day by the end of 2028&#46;
-
-Pat Grady and Sonya Huang · 2026-01-14 · target 2028-12-31 · projection · **Pending** · [Permalink](#0fcc5edfec0c0abd7ee500fd89559abf9241d6422609bcb32da573ad775f200e)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> If we trace out the exponential, agents should be able to work reliably to complete tasks that take human experts a full day by 2028, a full year by 2034, and a full century by 2037&#46;
-
-<a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
-
-**Resolution rule:** Check METR's published AI time&#45;horizon evaluations through 2028 for a 50%&#45;success horizon at or above eight hours of expert task time; this is a benchmark proxy, not a claim about reliability across all domains&#46;
-
-</details>
-
-<a name="333d4d5a0dc1e03f90daf81bfa28e762ca09e7a3a20ceaa285ceca4b3f55d4f8"></a>
-
-#### Extrapolating METR's trend, Grady and Huang project agents will reliably complete tasks that take a human expert a year by the end of 2034&#46;
-
-Pat Grady and Sonya Huang · 2026-01-14 · target 2034-12-31 · projection · **Pending** · [Permalink](#333d4d5a0dc1e03f90daf81bfa28e762ca09e7a3a20ceaa285ceca4b3f55d4f8)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> If we trace out the exponential, agents should be able to work reliably to complete tasks that take human experts a full day by 2028, a full year by 2034, and a full century by 2037&#46;
-
-<a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
-
-**Resolution rule:** Check a benchmark comparable to METR with a human expert time baseline of at least one full work year and a 50%&#45;success horizon&#46; Do not infer this milestone from an extrapolated curve alone&#46;
 
 </details>
 

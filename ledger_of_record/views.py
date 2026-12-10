@@ -45,7 +45,7 @@ def card(row, prefix="", heading="###", withdrawn=None):
         f"{heading} {plain(claim['statement'])}",
         "",
         f"{plain(claim['speaker'])} · {claim['published_on']} · target {claim['target_on']} "
-        f"· {claim['kind']} · **{'Retracted' if withdrawn else status(row).title()}** · [Permalink](#{anchor})",
+        f"· {claim['kind']} · **{'Retracted' if withdrawn else 'Superseded' if replacement else status(row).title()}** · [Permalink](#{anchor})",
         "",
         "<details>",
         "<summary>Exact quote, resolution rule and evidence</summary>",
@@ -72,7 +72,7 @@ def card(row, prefix="", heading="###", withdrawn=None):
 def render_views(events):
     all_speakers = by_speaker(events)
     withdrawn = retractions(events)
-    speakers = {speaker: [row for row in claims if row[0] not in withdrawn]
+    speakers = {speaker: [row for row in claims if row[0] not in withdrawn and not row[3]]
                 for speaker, claims in all_speakers.items()}
     speakers = {speaker: claims for speaker, claims in speakers.items() if claims}
     rows = [row for claims in speakers.values() for row in claims]
@@ -109,7 +109,7 @@ def render_views(events):
         f"and **{len({row[1]['source_url'] for row in rows})} original claim sources**.",
         "| Status | Count |\n| --- | ---: |\n" + "\n".join(
             f"| {label.title()} | {counts[label]} |" for label in STATUSES),
-        "Counts exclude retracted versions. Pending means no judgment is recorded; "
+        "Counts exclude retracted and superseded versions. Pending means no judgment is recorded; "
         "it does not mean wrong. These selected claims are not a ranking.",
         "[Raw JSONL](../data/events.jsonl) · [Source registry](../data/source-registry.csv) "
         "· [Live HTML timeline](https://bayzhan8.github.io/ledger-of-record/)",
@@ -138,6 +138,11 @@ def render_views(events):
         overview.insert(-1, f"[Retracted claims ({len(withdrawn)})](by-speaker.md#retracted) "
                             "are available under a disclosure in the speaker view.")
         bodies["README.md"] = "\n\n".join(overview)
+    superseded = [row for claims in all_speakers.values() for row in claims if row[3] and row[0] not in withdrawn]
+    if superseded:
+        archive = "\n\n".join(map(card, superseded))
+        bodies["by-speaker.md"] += (f'\n\n<details>\n<summary>Show {len(superseded)} superseded versions</summary>'
+                                   f'\n\n{archive}\n\n</details>')
     summary = " · ".join(f"{label.title()} {counts[label]}" for label in STATUSES)
     return {page: f"{GENERATED}\n# {pages[page]}\n\n{nav(page)}\n\n"
             + (f"{INTRO[page]}\n\n**{len(rows)} claim versions** · {summary}\n\n" if page in INTRO else "")

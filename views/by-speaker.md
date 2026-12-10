@@ -5,7 +5,7 @@
 
 Find the record for a person or institution. These are selected claims, not a scorecard.
 
-**206 claim versions** · True 30 · Partial 8 · False 3 · Pending 164 · Unresolvable 1
+**204 claim versions** · True 30 · Partial 8 · False 3 · Pending 162 · Unresolvable 1
 
 ## Adrian Radu (1)
 
@@ -3214,7 +3214,7 @@ Orbit Fab · 2025-12-18 · target 2027-03-31 · target · **Pending** · [Permal
 
 </details>
 
-## Pat Grady and Sonya Huang (6)
+## Pat Grady and Sonya Huang (4)
 
 <a name="80f63770ff48ecaf3cba051735e7821ff7a13c42cc52da066d84821468dd4991"></a>
 
@@ -3230,8 +3230,6 @@ Pat Grady and Sonya Huang · 2026-01-14 · target 2028-12-31 · projection · **
 <a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
 
 **Resolution rule:** Check METR's published AI time&#45;horizon evaluations through 2028 for a 50%&#45;success horizon at or above eight hours of expert task time; this is a benchmark proxy, not a claim about reliability across all domains&#46;
-
-[Revised claim](by-speaker.md#0fcc5edfec0c0abd7ee500fd89559abf9241d6422609bcb32da573ad775f200e); judgments do not carry over.
 
 </details>
 
@@ -3249,8 +3247,6 @@ Pat Grady and Sonya Huang · 2026-01-14 · target 2034-12-31 · projection · **
 <a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
 
 **Resolution rule:** Check a benchmark comparable to METR with a human expert time baseline of at least one full work year and a 50%&#45;success horizon&#46; Do not infer this milestone from an extrapolated curve alone&#46;
-
-[Revised claim](by-speaker.md#333d4d5a0dc1e03f90daf81bfa28e762ca09e7a3a20ceaa285ceca4b3f55d4f8); judgments do not carry over.
 
 </details>
 
@@ -3285,40 +3281,6 @@ Pat Grady and Sonya Huang · 2026-01-14 · target 2027-12-31 · forecast · **Pe
 <a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
 
 **Resolution rule:** Seek independent user research or telemetry describing adoption of persistent, parallel agent runs in regular professional workflows&#46; Running multiple chat sessions manually does not qualify&#46;
-
-</details>
-
-<a name="0fcc5edfec0c0abd7ee500fd89559abf9241d6422609bcb32da573ad775f200e"></a>
-
-### Extrapolating METR's task horizon trend, Grady and Huang project agents will reliably complete tasks that take human experts a full day by the end of 2028&#46;
-
-Pat Grady and Sonya Huang · 2026-01-14 · target 2028-12-31 · projection · **Pending** · [Permalink](#0fcc5edfec0c0abd7ee500fd89559abf9241d6422609bcb32da573ad775f200e)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> If we trace out the exponential, agents should be able to work reliably to complete tasks that take human experts a full day by 2028, a full year by 2034, and a full century by 2037&#46;
-
-<a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
-
-**Resolution rule:** Check METR's published AI time&#45;horizon evaluations through 2028 for a 50%&#45;success horizon at or above eight hours of expert task time; this is a benchmark proxy, not a claim about reliability across all domains&#46;
-
-</details>
-
-<a name="333d4d5a0dc1e03f90daf81bfa28e762ca09e7a3a20ceaa285ceca4b3f55d4f8"></a>
-
-### Extrapolating METR's trend, Grady and Huang project agents will reliably complete tasks that take a human expert a year by the end of 2034&#46;
-
-Pat Grady and Sonya Huang · 2026-01-14 · target 2034-12-31 · projection · **Pending** · [Permalink](#333d4d5a0dc1e03f90daf81bfa28e762ca09e7a3a20ceaa285ceca4b3f55d4f8)
-
-<details>
-<summary>Exact quote, resolution rule and evidence</summary>
-
-> If we trace out the exponential, agents should be able to work reliably to complete tasks that take human experts a full day by 2028, a full year by 2034, and a full century by 2037&#46;
-
-<a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
-
-**Resolution rule:** Check a benchmark comparable to METR with a human expert time baseline of at least one full work year and a 50%&#45;success horizon&#46; Do not infer this milestone from an extrapolated curve alone&#46;
 
 </details>
 
@@ -3756,7 +3718,7 @@ Yoko Li · 2025-12-09 · target 2026-12-31 · forecast · **Pending** · [Permal
 </details>
 
 <details id="retracted">
-<summary>Show 101 retracted claims</summary>
+<summary>Show 103 retracted claims</summary>
 
 <a name="6f7b1b6eb3edc057e97885b0c2f7d7729e6ad007f56a74c627c3cc527f9071a4"></a>
 
@@ -5426,6 +5388,44 @@ Pat Grady and Sonya Huang · 2026-01-14 · target 2034-12-31 · projection · **
 **Resolution rule:** Check a benchmark comparable to METR with a human expert time baseline of at least one full work year and a 50%&#45;success horizon&#46; Do not infer this milestone from an extrapolated curve alone&#46;
 
 [Revised claim](by-speaker.md#fcf9d6f5311b5fbd223e3f21c085a3c11b7cb639d3effdd96e62097d34622d30); judgments do not carry over.
+
+</details>
+
+<a name="0fcc5edfec0c0abd7ee500fd89559abf9241d6422609bcb32da573ad775f200e"></a>
+
+### Extrapolating METR's task horizon trend, Grady and Huang project agents will reliably complete tasks that take human experts a full day by the end of 2028&#46;
+
+Pat Grady and Sonya Huang · 2026-01-14 · target 2028-12-31 · projection · **Retracted** · [Permalink](#0fcc5edfec0c0abd7ee500fd89559abf9241d6422609bcb32da573ad775f200e)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> If we trace out the exponential, agents should be able to work reliably to complete tasks that take human experts a full day by 2028, a full year by 2034, and a full century by 2037&#46;
+
+<a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
+
+**Retraction reason:** This revision is identical to the earlier corrected version and does not supersede it&#46;
+
+**Resolution rule:** Check METR's published AI time&#45;horizon evaluations through 2028 for a 50%&#45;success horizon at or above eight hours of expert task time; this is a benchmark proxy, not a claim about reliability across all domains&#46;
+
+</details>
+
+<a name="333d4d5a0dc1e03f90daf81bfa28e762ca09e7a3a20ceaa285ceca4b3f55d4f8"></a>
+
+### Extrapolating METR's trend, Grady and Huang project agents will reliably complete tasks that take a human expert a year by the end of 2034&#46;
+
+Pat Grady and Sonya Huang · 2026-01-14 · target 2034-12-31 · projection · **Retracted** · [Permalink](#333d4d5a0dc1e03f90daf81bfa28e762ca09e7a3a20ceaa285ceca4b3f55d4f8)
+
+<details>
+<summary>Exact quote, resolution rule and evidence</summary>
+
+> If we trace out the exponential, agents should be able to work reliably to complete tasks that take human experts a full day by 2028, a full year by 2034, and a full century by 2037&#46;
+
+<a href="https://sequoiacap.com/article/2026-this-is-agi">Original source</a>
+
+**Retraction reason:** This revision is identical to the earlier corrected version and does not supersede it&#46;
+
+**Resolution rule:** Check a benchmark comparable to METR with a human expert time baseline of at least one full work year and a 50%&#45;success horizon&#46; Do not infer this milestone from an extrapolated curve alone&#46;
 
 </details>
 

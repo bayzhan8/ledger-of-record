@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 from ledger_of_record.__main__ import main
-from ledger_of_record.ledger import append, by_speaker, check, read, retractions
+from ledger_of_record.ledger import append, by_speaker, check, fingerprint, read, retractions
 from ledger_of_record.timeline import render
 from ledger_of_record.topics import claim_topics
 from ledger_of_record.views import render_views
@@ -72,10 +72,28 @@ def test_claim_revision_preserves_original_judgment(tmp_path):
     assert 'data-status="partial" data-year="2020" data-speaker="A &lt; B"' in page
     assert 'id="filter-form"' in page
     assert 'id="search"' in page
-    assert 'id="speakers"' in page and '>1 partial · 1 pending<' in page
+    assert 'id="speakers"' in page and '>1 pending<' in page
+    assert 'data-superseded hidden' in page and 'Show superseded (1)' in page
+    views = render_views(events)
+    assert old[0] not in views["by-status.md"] and new[0] in views["upcoming.md"]
+    default, archive = views["by-speaker.md"].split("<summary>Show 1 superseded versions</summary>")
+    assert old[0] not in default and old[0] in archive
     assert 'card.dataset.speaker, card.dataset.topics' in page
     assert r'.split(/\s+/)' in page
     assert 'terms.every(term => content.includes(term))' in page
+
+
+def test_no_op_revision_requires_retraction_and_does_not_hide_original(tmp_path):
+    path = tmp_path / "events.jsonl"
+    original, = append(path, [("claim", CLAIM)], recorded_at=STAMP)
+    payload = dict(replaces=original["sha256"], claim=CLAIM, reason="No change.")
+    with pytest.raises(ValueError, match="must change"):
+        append(path, [("revision", payload)], recorded_at=STAMP)
+    code = fingerprint(dict(kind="revision", recorded_at=STAMP, payload=payload))
+    append(path, [("revision", payload), ("retraction", {"claim": code, "reason": "Duplicate."})],
+           recorded_at=STAMP)
+    assert original["sha256"] in render_views(read(path))["upcoming.md"]
+    assert code not in render_views(read(path))["upcoming.md"]
 
 
 def test_judgment_requires_the_full_utc_target_day_to_pass(tmp_path):

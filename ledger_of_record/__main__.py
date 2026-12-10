@@ -42,7 +42,7 @@ def main(argv=None):
             withdrawn = retractions(events)
             speakers = {}
             for speaker, claims in by_speaker(events).items():
-                visible = [row for row in claims if row[0] not in withdrawn]
+                visible = [row for row in claims if row[0] not in withdrawn and not row[3]]
                 if visible:
                     speakers[speaker] = visible
             print(json.dumps(speakers, ensure_ascii=False, indent=2))
